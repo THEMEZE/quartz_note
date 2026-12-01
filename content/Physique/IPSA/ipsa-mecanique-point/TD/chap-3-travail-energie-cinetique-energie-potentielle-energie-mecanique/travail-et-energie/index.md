@@ -7,14 +7,11 @@ tags:
 
 [[physique/IPSA/ipsa-mecanique-point/index|⬅ Mécanique du point — IPSA]]
 
-
 > [!info] ℹ️ Chap. 3 — Travail, énergie cinétique, énergie potentielle, énergie mécanique
 > Séance 5
 
 
-
-<a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
-
+<a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
 
 > [!question]- 🪝 Accroche
 > **Sans calculer l'accélération : la hauteur d'une montagne russe**
@@ -24,8 +21,6 @@ tags:
 > *Un wagon est lâché sans vitesse du haut d'une descente. **Quelle est sa vitesse en bas ?** Dépend-elle de la forme de la descente ? Et de la masse ? Existe-t-il **une hauteur minimale** pour passer le looping ?*
 >
 > **Idée clé : $E_c+E_p=\text{cte}$ quand les seules forces qui travaillent sont conservatives.** Le travail d'une force de liaison est nul ; le travail du poids ne dépend que de la différence d'altitude. D'où $v=\sqrt{2g\,\Delta h}$ quelle que soit la forme du rail, indépendamment de la masse.
-
-
 
 > [!abstract]- 🧠 À savoir avant
 > **Les lois de Newton et la méthode du TD4**
@@ -44,8 +39,6 @@ tags:
 >
 > Poids, réaction normale ($N\ge0$), tension d'un fil, rappel élastique $-k(\ell-\ell_0)\vec u$, frottement solide de Coulomb. Il faut savoir dire **lesquelles travaillent**.
 
-
-
 > [!info]- 🎯 Ce que tu sauras faire
 > **Calculer un travail**
 >
@@ -62,8 +55,6 @@ tags:
 > **Articuler énergie et dynamique**
 >
 > Savoir utiliser l'énergie pour la vitesse, puis la loi de Newton projetée (radialement) pour la réaction, et en déduire des conditions de décollage ($N=0$), de passage ou de glissement.
-
-
 
 > [!tip]- 📖 Rappel de cours
 > **Travail d'une force**
@@ -100,8 +91,6 @@ tags:
 >
 > Pour un point sur un rail lisse ou une sphère lisse : $E_m$ conservée ; projection de $m\vec a=m\vec g+\vec N$ sur la normale $\vec n$ (vers le centre de courbure) : $m\dfrac{v^2}{\rho}=N_n+mg_n$ (composantes algébriques selon $\vec n$). Le contact est maintenu tant que $N\ge0$ : **le décollage a lieu à l'instant où $N$ s'annule**.
 
-
-
 > [!note]- 🧮 Outils mathématiques
 > **Produit scalaire et intégrale curviligne**
 >
@@ -128,7 +117,6 @@ tags:
 > $1~\mathrm{km/h}=\dfrac1{3{,}6}~\mathrm{m/s}$ ; $1~\mathrm{kWh}=3{,}6~\mathrm{MJ}$ ; $1~\mathrm{eV}=1{,}6\times10^{-19}~\mathrm J$.
 
 
-
 ## Exercices
 
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/ex1-travail-d-une-force-constante|Exercice 1 — Travail d'une force constante]]
@@ -138,3 +126,30 @@ tags:
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/ex5-bille-sur-une-sphere-angle-de-decollage|Exercice 5 — (*) Bille sur une sphère : angle de décollage]]
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/ex6-chaine-qui-glisse-d-une-table|Exercice 6 — (*) Chaîne qui glisse d'une table]]
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/ex7-puits-de-potentiel-de-lennard-jones|Exercice 7 — (*) Puits de potentiel de Lennard-Jones]]
+
+> [!note]- 🔗 Liens avec d'autres disciplines
+> **Génie mécanique**
+>
+> Puissance et couple moteur, rendement ; freinage : l'énergie cinétique est dissipée en chaleur dans les disques ($d\propto v^2$).
+>
+> **Chimie et physique moléculaire**
+>
+> Potentiel de Lennard-Jones : modèle des liaisons faibles entre atomes de gaz rares ; énergie de liaison, longueur de liaison, vibration.
+>
+> **Parcs d'attractions et sécurité**
+>
+> Dimensionnement d'un looping non circulaire (clothoïde) pour limiter l'accélération verticale ; hauteur minimale de la première descente.
+>
+> **Énergétique**
+>
+> Énergie hydraulique : $E=mgh$ ; puissance d'un barrage $P=\rho\,Q\,g\,h\,\eta$.
+
+> [!question]- 🔭 Aller plus loin — CPGE : Portrait de phase d'un oscillateur
+> Tracer dans le plan $(x,\dot x)$ les courbes à $E_m$ constante pour l'oscillateur harmonique (ellipses) et pour le pendule simple (ellipses déformées, séparatrice, mouvement de rotation). Relier la séparatrice à l'énergie $E_m=2mgL$.
+
+> [!question]- 🔭 Aller plus loin — Licence : Formalisme de Lagrange
+> Pour un système à une coordonnée généralisée $q$ : $L=T-V$, équation d'Euler--Lagrange $\dfrac{\mathrm d}{\mathrm dt}\dfrac{\partial L}{\partial\dot q}-\dfrac{\partial L}{\partial q}=0$. Retrouver le pendule simple ($L=\tfrac12mR^2\dot\theta^2+mgR\cos\theta$) et le ressort. Avec une liaison $f(q)=0$ ajouter un multiplicateur $\lambda$ : $\lambda$ s'identifie à la réaction (voir exercice 5).
+
+> [!question]- 🔭 Aller plus loin — Master : Énergie et invariance par translation du temps
+> L'énergie $H=\sum p\dot q-L$ est conservée quand $L$ ne dépend pas explicitement du temps (théorème de Noether). Discuter pourquoi l'énergie d'un oscillateur dont la raideur dépend du temps n'est pas conservée.
+

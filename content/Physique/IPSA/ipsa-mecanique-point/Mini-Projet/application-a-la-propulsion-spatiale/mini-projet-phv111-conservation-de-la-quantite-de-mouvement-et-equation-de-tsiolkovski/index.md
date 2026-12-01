@@ -7,14 +7,11 @@ tags:
 
 [[physique/IPSA/ipsa-mecanique-point/index|⬅ Mécanique du point — IPSA]]
 
-
 > [!info] ℹ️ Application à la propulsion spatiale
 > Séance 1
 
 
-
 <a href="/pdfs/projet1_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/projet1_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/Phv111_MP_Falcon9_Launch.xlsx" target="_blank" rel="noopener">📊 Fichier Excel – Falcon 9</a>
-
 
 > [!info]- 🗓️ Organisation
 > **Séance 1 (choc et quantité de mouvement)**
@@ -29,8 +26,6 @@ tags:
 >
 > **Compte rendu final** à déposer avant le **vendredi 10 décembre** : démarches, résultats numériques avec incertitudes, discussion critique.
 
-
-
 > [!question]- 🪝 Accroche
 > **Du billard à la fusée : une seule loi**
 >
@@ -39,8 +34,6 @@ tags:
 > *Deux boules de billard qui s'entrechoquent et une fusée qui accélère dans le vide : quel point commun ? Quelle grandeur se conserve dans les deux cas, et pourquoi ?*
 >
 > **Idée clé : la quantité de mouvement totale d'un système isolé est conservée.** Dans un choc, elle se redistribue entre deux mobiles ; dans une fusée, entre la fusée et son gaz d'éjection. La 3\textsuperscript{e} loi de Newton garantit que ce que l'un gagne, l'autre le perd.
-
-
 
 > [!abstract]- 🧠 À savoir avant
 > **Cinématique du point**
@@ -59,8 +52,6 @@ tags:
 >
 > Tableur (formules, graphique), logarithme népérien, incertitudes de mesure.
 
-
-
 > [!info]- 🎯 Ce que tu sauras faire
 > **Comprendre la conservation de la quantité de mouvement**
 >
@@ -77,8 +68,6 @@ tags:
 > **Rédiger un compte rendu scientifique**
 >
 > Structurer un rapport (introduction, méthode, résultats, discussion), justifier les approximations, présenter les résultats avec leurs unités et incertitudes.
-
-
 
 > [!tip]- 📖 Rappel de cours
 > **Quantité de mouvement et deuxième loi**
@@ -97,8 +86,6 @@ tags:
 >
 > Les $\Delta V$ des étages s'ajoutent ; un étage unique est limité à $v_e\ln(1/\varepsilon)$ ($\varepsilon$ : coefficient de structure).
 
-
-
 > [!note]- 🧮 Outils mathématiques
 > **Vecteurs**
 >
@@ -115,7 +102,6 @@ tags:
 > **Tableur**
 >
 > Formules, références absolues, graphique $v(t)$ ; comparaison de plusieurs jeux de paramètres.
-
 
 
 ## Exercices

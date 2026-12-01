@@ -5,14 +5,13 @@ tags:
   - chap-4-quantite-de-mouvement-systemes-de-points-collisions
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
 
 ### Exercice 7. (*) Modération des neutrons et chaîne de billes *(facultatif)*
 
 *Difficulté ●●●●● · ⏱ 70 min · Type : Exercice non guidé / Physique nucléaire et optimisation*
 
 Dans un réacteur nucléaire, les neutrons de fission sont émis avec une énergie de l'ordre de $E_0=2~\mathrm{MeV}$ ; pour entretenir la réaction en chaîne dans l'uranium $235$, il faut les ralentir jusqu'à l'énergie d'agitation thermique $E_f=0{,}025~\mathrm{eV}$ : c'est le rôle du **modérateur**. Le ralentissement se fait par chocs **élastiques** successifs sur des noyaux au repos de nombre de masse $A$ (masse $Am$, $m$ masse du neutron). On étudie d'abord un choc frontal, puis le cas général (diffusion isotrope dans le référentiel du centre de masse), puis un problème voisin, l'optimisation du transfert de vitesse dans une chaîne de billes.
-
 
 > [!question]- 🪝 Accroche
 > **Pourquoi l'eau et le graphite, pas le plomb ?**
@@ -22,8 +21,6 @@ Dans un réacteur nucléaire, les neutrons de fission sont émis avec une énerg
 > *Pour ralentir un neutron rapide, on a le choix entre de l'eau, du graphite (carbone) ou du plomb. **Lequel est le plus efficace ?** Intuitivement, un mur de plomb « arrête tout »... est-ce vrai pour des **chocs élastiques** ?*
 >
 > **Idée clé : un choc élastique fait perdre d'autant plus d'énergie à la particule incidente que la cible a une masse voisine de la sienne.** $\alpha=\Big(\dfrac{A-1}{A+1}\Big)^2\to0$ pour $A=1$, $\to1$ pour $A\gg1$ : un noyau lourd renvoie le neutron sans le ralentir.
-
-
 
 
 > [!abstract]- 🧠 À savoir avant
@@ -44,14 +41,10 @@ Dans un réacteur nucléaire, les neutrons de fission sont émis avec une énerg
 > $\ln(E_0/E_f)=\ln(2\times10^6/0{,}025)=\ln(8\times10^7)=18{,}2$.
 
 
-
-
 > [!info]- 🎯 Ce que tu sauras faire
 > **Quantifier un ralentissement par chocs successifs**
 >
 > Savoir exprimer la perte d'énergie d'un choc élastique avec cible immobile, passer à la moyenne sur les angles de diffusion (décrément logarithmique $\xi$), en déduire le nombre de chocs pour ralentir une particule, comparer plusieurs modérateurs et résoudre un problème d'optimisation de masses.
-
-
 
 
 > [!tip]- 📖 Rappel de cours
@@ -66,8 +59,6 @@ Dans un réacteur nucléaire, les neutrons de fission sont émis avec une énerg
 > **Transfert maximal d'énergie**
 >
 > Fraction transférée à la cible en choc frontal : $\dfrac{4m_1m_2}{(m_1+m_2)^2}$, maximale pour $m_1=m_2$ (le neutron ralenti à l'arrêt par un proton).
-
-
 
 
 > [!note]- 🧮 Outils mathématiques
@@ -88,25 +79,64 @@ Dans un réacteur nucléaire, les neutrons de fission sont émis avec une énerg
 > Maximiser $\dfrac{m_2}{(m_1+m_2)(m_2+m_3)}$ : dériver par rapport à $m_2$ ; la dérivée s'annule en $m_2^2=m_1m_3$.
 
 
-
 **q1.** - [(a)] Un neutron de masse $m$ et de vitesse $v$ heurte **de plein fouet** un noyau de masse $Am$ au repos (choc élastique). Exprimer le rapport $E'/E$ des énergies cinétiques du neutron après et avant le choc, en fonction de $A$. Calculer-le pour l'hydrogène ($A=1$), le deutérium ($A=2$), le carbone ($A=12$), le fer ($A=56$) et le plomb ($A=207$).
 - [(b)] Quel modérateur ralentit le mieux un neutron en un seul choc frontal ? Pourquoi un noyau lourd est-il un mauvais modérateur ?
 - [(c)] Pourquoi le choc frontal ne suffit-il pas à décrire le ralentissement réel ?
 
-
 > [!tip]- 💡 Coup de pouce
 > Utiliser les formules de l'exercice 1 avec $m_1=m$, $m_2=Am$, $v_2=0$ : $v'=\dfrac{1-A}{1+A}v$.
 
+
+> [!success]- ✅ Correction
+> $E'/E=\Big(\dfrac{A-1}{A+1}\Big)^2=\alpha$ : H $0$ ; D $0{,}111$ ; C $0{,}716$ ; Fe $0{,}931$ ; Pb $0{,}981$ ; l'hydrogène est optimal ; en réalité les chocs ne sont pas tous frontaux.
+
+
+> [!example]- 📝 Solution détaillée
+> **(a) Rapport d'énergie, choc frontal**
+>
+> Avec $m_1=m$, $m_2=Am$, $v_2=0$ : $v'=\dfrac{m-Am}{m+Am}v=\dfrac{1-A}{1+A}v$, donc
+> $$\boxed{\frac{E'}E=\Big(\frac{v'}v\Big)^2=\alpha=\Big(\frac{A-1}{A+1}\Big)^2}.$$
+> Valeurs : $A=1$ : $\alpha=0$ ; $A=2$ : $\big(\tfrac13\big)^2=0{,}111$ ; $A=12$ : $\big(\tfrac{11}{13}\big)^2=0{,}716$ ; $A=56$ : $\big(\tfrac{55}{57}\big)^2=0{,}931$ ; $A=207$ : $\big(\tfrac{206}{208}\big)^2=0{,}981$.
+>
+> **(b) Meilleur modérateur et noyau lourd**
+>
+> L'hydrogène ($A=1$, proton de masse voisine de celle du neutron) arrête le neutron **en un seul choc frontal** (échange total de vitesse, $\alpha=0$). Plus $A$ est grand, plus $\alpha\to1$ : le neutron **rebondit** sur le noyau lourd presque sans perte d'énergie (comme une balle de ping-pong sur un mur, exercice 1, question (g)). Le plomb ne perd que $2~\%$ de l'énergie par choc frontal.
+>
+> **(c) Limite du modèle frontal**
+>
+> Dans la réalité, les neutrons heurtent les noyaux avec un paramètre d'impact quelconque : le choc est **rasant** dans la plupart des cas. La perte d'énergie moyenne est donc inférieure à la perte maximale ; il faut moyenner sur la distribution des angles de diffusion (question suivante).
 
 
 **q2.** - [(d)] Choc quelconque. Se placer dans $\mathcal R^*$ (centre de masse) : montrer que la vitesse du neutron après le choc, dans $\mathcal R$, vérifie $\dfrac{E'}E=\dfrac{1+A^2+2A\cos\chi}{(1+A)^2}$ où $\chi$ est l'angle de déviation dans $\mathcal R^*$. Retrouver le cas frontal ($\chi=\pi$).
 - [(e)] Si la diffusion est isotrope dans $\mathcal R^*$, montrer que $E'/E$ est uniformément distribué entre $\alpha$ et $1$, puis que la perte logarithmique moyenne $\xi=\langle\ln(E/E')\rangle$ vaut $1+\dfrac{\alpha\ln\alpha}{1-\alpha}$.
 - [(f)] En déduire le nombre moyen de chocs nécessaires pour ralentir un neutron de $2$ MeV à $0{,}025$ eV pour $A=1$, $2$, $12$, $56$ et $207$. Commenter.
 
-
 > [!tip]- 💡 Coup de pouce
 > (d) $\vec v_G=\dfrac{\vec v}{1+A}$, vitesse du neutron dans $\mathcal R^*$ : $\vec v^*=\dfrac A{1+A}\vec v$ ; après le choc, $\vec v'=\vec v_G+\vec v^{*\prime}$ avec $\|\vec v^{*\prime}\|=\|\vec v^*\|$. (e) $\cos\chi$ uniforme dans $[-1,1]$ pour une diffusion isotrope (angle solide $2\pi\,\mathrm d\cos\chi$). (f) $\ln(E_0/E_n)=n\xi$.
 
+
+> [!success]- ✅ Correction
+> (d) $\dfrac{E'}E=\dfrac12[(1+\alpha)+(1-\alpha)\cos\chi]$ ; (e) $\xi=1+\dfrac{\alpha\ln\alpha}{1-\alpha}$ ; (f) $n=\dfrac{18{,}2}\xi$ : $18$ ; $25$ ; $115$ ; $516$ ; $1\,890$.
+
+
+> [!example]- 📝 Solution détaillée
+> **(d) Énergie après le choc quelconque**
+>
+> Neutron : $\vec v_1=\vec v$ ; noyau : $\vec v_2=\vec0$. Vitesse du centre de masse : $\vec v_G=\dfrac{m\vec v}{(1+A)m}=\dfrac{\vec v}{1+A}$. Vitesse du neutron dans $\mathcal R^*$ : $\vec v^*=\vec v-\vec v_G=\dfrac A{1+A}\vec v$. Choc élastique : en $\mathcal R^*$, $\|\vec v^{*\prime}\|=\|\vec v^*\|=\dfrac{Av}{1+A}$, direction déviée de $\chi$. Retour à $\mathcal R$ :
+> $$v'^2=v_G^2+v^{*2}+2v_Gv^*\cos\chi=\frac{v^2}{(1+A)^2}\big(1+A^2+2A\cos\chi\big)\ \Rightarrow\ \boxed{\frac{E'}E=\frac{1+A^2+2A\cos\chi}{(1+A)^2}}.$$
+> **Frontal** : $\chi=\pi$ (le neutron revient en arrière dans $\mathcal R^*$) : $\dfrac{(A-1)^2}{(A+1)^2}=\alpha$ $\surd$ ; **pas de choc** : $\chi=0$, $E'/E=1$ $\surd$. En posant $\alpha=\Big(\dfrac{A-1}{A+1}\Big)^2$ : $1+\alpha=\dfrac{2(A^2+1)}{(A+1)^2}$ et $1-\alpha=\dfrac{4A}{(A+1)^2}$, donc $\dfrac{E'}E=\tfrac12\big[(1+\alpha)+(1-\alpha)\cos\chi\big]$.
+>
+> **(e) Distribution isotrope et décrément logarithmique**
+>
+> Diffusion isotrope dans $\mathcal R^*$ : l'élément d'angle solide est $2\pi\sin\chi\,\mathrm d\chi=-2\pi\,\mathrm d(\cos\chi)$ : $\cos\chi$ est uniforme sur $[-1,1]$. Comme $E'/E=u$ est une fonction **affine** de $\cos\chi$, de $\alpha$ (pour $\cos\chi=-1$) à $1$ (pour $\cos\chi=+1$), $u$ est uniforme sur $[\alpha,1]$ (densité $\dfrac1{1-\alpha}$). Donc
+> $$\xi=\Big\langle\ln\frac1u\Big\rangle=\frac1{1-\alpha}\int_\alpha^1(-\ln u)\,\mathrm du=\frac{\big[u-u\ln u\big]_\alpha^1}{1-\alpha}=\frac{1-\alpha+\alpha\ln\alpha}{1-\alpha}=\boxed{1+\frac{\alpha\ln\alpha}{1-\alpha}}.$$
+> Cas $A=1$ : $\alpha=0$, $\alpha\ln\alpha\to0$, $\xi=1$ $\surd$.
+>
+> **(f) Nombre de chocs**
+>
+> À chaque choc, $\ln E$ diminue en moyenne de $\xi$ (indépendamment de $E$, car $u$ ne dépend pas de $E$) : $\ln\dfrac{E_0}{E_f}=n\xi\Rightarrow n=\dfrac{\ln(8\times10^7)}{\xi}=\dfrac{18{,}2}\xi$.
+> $$\begin{array}{c|ccccc}A&1&2&12&56&207\\\hline\alpha&0&0{,}111&0{,}716&0{,}931&0{,}981\\\xi&1&0{,}725&0{,}158&0{,}035&0{,}0096\\\hline n&18&25&115&516&1\,890\end{array}$$
+> **Commentaire** : l'eau (hydrogène) ralentit en $\approx18$ chocs ; le graphite en $\approx115$ (d'où la taille des piles à graphite) ; le plomb ne modère pratiquement pas ($>1\,800$ chocs, pendant lesquels le neutron serait absorbé). Chaque choc sur le carbone ne divise l'énergie que par $\mathrm e^{0{,}158}\approx1{,}17$ en moyenne : il en faut $\approx115$ pour thermaliser le neutron.
 
 
 **q3.** **Empiler pour accélérer.** Trois billes $1,2,3$ de masses $m_1>m_2>m_3$ sont alignées sur une table lisse. La bille $1$ arrive à la vitesse $v_1$ sur la bille $2$ au repos ; la bille $2$ frappe ensuite la bille $3$ au repos. Chocs frontaux **élastiques**.
@@ -115,14 +145,56 @@ Dans un réacteur nucléaire, les neutrons de fission sont émis avec une énerg
 - [(g)] Exprimer $v_3'$ en fonction de $v_1$ et des masses. Pour $m_1$ et $m_3$ fixées, quelle masse $m_2$ maximise $v_3'$ ? Calculer $v_3'/v_1$ pour $m_1=1$ kg, $m_3=10$ g, et comparer au choc direct $1\to3$.
 - [(h)] **Balle de tennis sur un ballon de basket.** Un ballon de basket ($M=600$ g) surmonté d'une balle de tennis ($m=57$ g) est lâché de $h_0=1{,}00$ m. Le ballon rebondit élastiquement sur le sol, puis heurte la balle encore en descente. Calculer la vitesse de la balle juste après son choc avec le ballon et la hauteur qu'elle atteint. Comparer au cas idéal $M\gg m$.
 
-
 > [!tip]- 💡 Coup de pouce
 > (g) $v_2'=\dfrac{2m_1}{m_1+m_2}v_1$ puis $v_3'=\dfrac{2m_2}{m_2+m_3}v_2'$ ; maximiser le produit en $m_2$. (h) Après le rebond, le ballon monte à $+v$ ; la balle descend encore à $-v$, avec $v=\sqrt{2gh_0}$ : appliquer la formule de l'exercice 1 avec $v_1=+v$, $v_2=-v$.
 
 
+> [!success]- ✅ Correction
+> (g) $v_3'=\dfrac{4m_1m_2}{(m_1+m_2)(m_2+m_3)}v_1$, maximale pour $m_2=\sqrt{m_1m_3}=0{,}1$ kg ; $v_3'/v_1=\dfrac4{(1+\sqrt{m_3/m_1})^2}=3{,}31$ (contre $1{,}98$ en choc direct). (h) $v_{\rm balle}'=\dfrac{3M-m}{M+m}v=2{,}65\,v=11{,}7$ m/s, $h=7{,}0$ m (contre $9$ m pour $M\gg m$).
+
+
+> [!example]- 📝 Solution détaillée
+> **(g) Chaîne de trois billes : masse intermédiaire optimale**
+>
+> Premier choc (cible 2 au repos) : $v_2'=\dfrac{2m_1}{m_1+m_2}v_1$. Second choc ($2\to3$, cible au repos) : $v_3'=\dfrac{2m_2}{m_2+m_3}v_2'$, donc
+> $$\boxed{v_3'=\frac{4m_1m_2}{(m_1+m_2)(m_2+m_3)}\,v_1}.$$
+> Maximiser $f(m_2)=\dfrac{m_2}{(m_1+m_2)(m_2+m_3)}$ : $f=\dfrac{m_2}{m_2^2+(m_1+m_3)m_2+m_1m_3}=\dfrac1{m_2+(m_1+m_3)+m_1m_3/m_2}$, maximale quand $m_2+\dfrac{m_1m_3}{m_2}$ est minimal, soit pour $m_2^2=m_1m_3$ (inégalité arithmético-géométrique) :
+> $$\boxed{m_2=\sqrt{m_1m_3}}\ \Rightarrow\ \frac{v_3'}{v_1}=\frac{4}{\big(1+\sqrt{m_3/m_1}\big)^2}.$$
+> AN : $m_2=\sqrt{1\times0{,}01}=0{,}10$ kg, $\sqrt{m_3/m_1}=0{,}1$ : $\dfrac{v_3'}{v_1}=\dfrac4{1{,}21}=\boxed{3{,}31}$. Choc direct $1\to3$ : $\dfrac{2m_1}{m_1+m_3}=1{,}98$ : l'intermédiaire permet de gagner un facteur $\approx1{,}7$ sur la vitesse, $\approx2{,}8$ sur l'énergie. Pour $N$ billes de masses en progression géométrique de raison $q$ : chaque étage multiplie la vitesse par $\dfrac2{1+q}$, soit $\Big(\dfrac2{1+q}\Big)^{N-1}$ (pour $N=4$ billes de $1$ kg à $10$ g : $q=0{,}215$, $4{,}46$ fois).
+>
+> **(h) Balle de tennis sur ballon de basket**
+>
+> Vitesse d'arrivée au sol : $v=\sqrt{2gh_0}=4{,}43$ m/s. Le ballon rebondit (élastique, sol fixe) et repart à $+v$ (vers le haut) ; la balle, juste au-dessus, descend encore à $-v$. Choc élastique ballon ($M$, vitesse $+v$) – balle ($m$, vitesse $-v$) : d'après l'exercice 1, avec $v_1=+v$ (ballon), $v_2=-v$ (balle) :
+> $$v_{\rm balle}'=\frac{(m-M)v_2+2Mv_1}{M+m}=\frac{(m-M)(-v)+2Mv}{M+m}=\frac{3M-m}{M+m}\,v=\frac{1{,}8-0{,}057}{0{,}657}\,v=2{,}65\,v\approx\boxed{11{,}7~\mathrm{m/s}}.$$
+> Hauteur : $h=\dfrac{v_{\rm balle}'^2}{2g}=\Big(\dfrac{3M-m}{M+m}\Big)^2h_0\approx\boxed{7{,}0~\mathrm m}$. Dans l'idéal $M\gg m$ : $v_{\rm balle}'\to3v$, $h\to9h_0=9$ m (la balle repart à vitesse triple, car dans le référentiel du ballon qui monte à $v$ elle arrive à $2v$ et repart à $2v$). Les valeurs réelles sont plus basses car $e<1$ et la balle n'est pas rigoureusement alignée.
+
+
+> [!note]- 🔗 Liens avec d'autres disciplines
+> **Génie nucléaire**
+>
+> Réacteurs à eau pressurisée (modérateur : eau), réacteurs UNGG ou RBMK (graphite), CANDU (eau lourde).
+>
+> **Physique des matériaux**
+>
+> Diffusion de neutrons lents : sonde de la matière condensée.
+>
+> **Sport**
+>
+> Balle de tennis sur ballon de basket ; « billes de Newton » en cascade.
+
+
+> [!question]- 🔭 Aller plus loin — CPGE : Choc non frontal dans le référentiel du laboratoire
+> Pour un neutron qui heurte un noyau initialement au repos et est dévié d'un angle $\theta$ dans le laboratoire, montrer que $\tan\theta=\dfrac{A\sin\chi}{1+A\cos\chi}$ avec $\chi$ l'angle dans $\mathcal R^*$ ; pour $A=1$, $\theta=\chi/2$ ; pour $A>1$, $\theta_{\max}=\arcsin(1/A)$.
+
+
+> [!question]- 🔭 Aller plus loin — Licence : Nombre de chocs pour un mélange et pouvoir de ralentissement
+> Le **pouvoir de ralentissement** d'un matériau est $\xi\,\Sigma_s$ ($\Sigma_s$ section efficace macroscopique de diffusion) ; le **rapport de modération** fait intervenir aussi l'absorption $\Sigma_a$ : $\dfrac{\xi\Sigma_s}{\Sigma_a}$. Pourquoi l'eau lourde est-elle meilleure modérateur que l'eau ordinaire, alors que $\xi$ est plus faible ?
+
+
+> [!question]- 🔭 Aller plus loin — Master : Distribution des énergies après $n$ chocs
+> Montrer que la variable $u=\ln(E_0/E)$ suit après $n$ chocs une loi de moyenne $n\xi$ et de variance $n\,\sigma_\xi^2$ ; calculer $\sigma_\xi^2$ pour $A=12$ et estimer la dispersion du nombre de chocs.
 
 
 > [!note] 🔗 Voir aussi
 > [[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/ex1-choc-frontal-elastique|Exercice 1 — Choc frontal élastique]] · [[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/ex4-systeme-pendule-bloc|Exercice 4 — (*) Système pendule-bloc]]
-
 

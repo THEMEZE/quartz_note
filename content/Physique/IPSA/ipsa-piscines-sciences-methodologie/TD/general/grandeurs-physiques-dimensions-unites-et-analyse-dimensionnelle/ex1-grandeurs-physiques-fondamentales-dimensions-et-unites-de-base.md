@@ -11,7 +11,6 @@ tags:
 
 *⭐ Indispensable · Difficulté ●○○○○ · ⏱ 25 min · Type : Révision*
 
-
 > [!abstract]- 🧠 À savoir avant
 > **Grandeurs physiques et unités**
 >
@@ -25,8 +24,6 @@ tags:
 >
 > - Avoir été familiarisé avec le Système international d'unités (S.I.) et avec la notion d'unité de mesure.
 > - Savoir qu'une unité peut être exprimée à l'aide de multiples et sous-multiples décimaux.
-
-
 
 
 > [!info]- 🎯 Ce que tu sauras faire
@@ -50,8 +47,6 @@ tags:
 > - Utiliser correctement les puissances de dix associées aux multiples et sous-multiples des unités.
 
 
-
-
 > [!tip]- 📖 Rappel de cours
 > - **Les sept grandeurs fondamentales du S.I.**
 >
@@ -67,18 +62,14 @@ tags:
 > - Les multiples et sous-multiples des unités sont exprimés à l'aide de préfixes associés à des puissances de dix : kilo = $10^3$, milli = $10^{-3}$, micro = $10^{-6}$, nano = $10^{-9}$, etc.
 
 
-
 **q1.** **Dimensions fondamentales et unités de base S.I.** \\
 
 Remplir le tableau récapitulatif des 7 grandeurs fondamentales du Système International (S.I.) avec leur dimension, leur unité de base et le symbole associé.
-
 
 > [!tip]- 💡 Coup de pouce
 > Les 7 dimensions fondamentales s'écrivent en majuscules sans italique : [L], [M], [T], [I], [$\Theta$], [N], [J]. \\
 >
 > L'unité S.I. de masse est le kilogramme (kg) et non le gramme.
-
-
 
 
 > [!example]- 📝 Solution détaillée
@@ -107,11 +98,9 @@ Remplir le tableau récapitulatif des 7 grandeurs fondamentales du Système Inte
 > \end{center}
 
 
-
 **q2.** **L’unité et ses multiples : conversion **\\
 
 Effectuer les conversions suivantes en exprimant le résultat final en notation scientifique : (a) 3 nm en m ; (b) 420 km en mm ; (c) 0,18 kg en mg ; (d) 0,5 t en g ; (e) 1 h 12 min en s ; (f) 510 s en min.
-
 
 > [!tip]- 📖 Rappel de cours
 > {
@@ -131,8 +120,6 @@ Effectuer les conversions suivantes en exprimant le résultat final en notation 
 > La notation scientifique s'écrit $a * 10^n$ avec $1 \leq a \leq 10$. Pour convertir un préfixe, on le remplace par sa valeur en puissance de $10$ (ex. $\text{nano} = 10^{-9}$, $\text{kilo} = 10^3$).
 
 
-
-
 > [!tip]- 💡 Coup de pouce
 > $$
 > 420 ~ km \, = \, \overbrace{4,20 * 10^2}^{420} * \overbrace{ 10^6 ~ mm}^{km} \, = \, 4,20 * 10^8 ~ mm. 
@@ -143,8 +130,6 @@ Effectuer les conversions suivantes en exprimant le résultat final en notation 
 > $$
 > 1 ~ h ~ 12 ~ min \, = \,  \overbrace{3,6 * 10^3 }^{1 ~ h} s + \overbrace{0,72 * 10^3 }^{12 ~ min} s \, = \,  4,32 * 10^3 ~ s
 > $$
-
-
 
 
 > [!example]- 📝 Solution détaillée
@@ -159,8 +144,6 @@ Effectuer les conversions suivantes en exprimant le résultat final en notation 
 > }
 
 
-
-
 > [!question]- 🔭 Aller plus loin — Lycée : Analyse dimensionnelle et vérification d'homogénéité
 
 > Au lycée, la distinction essentielle réside dans l'utilisation de l'analyse dimensionnelle pour vérifier la cohérence d'une formule physique. Une équation doit obligatoirement être **homogène**  : les termes de chaque côté de l'égalité doivent posséder la même dimension.\\
@@ -168,15 +151,11 @@ Effectuer les conversions suivantes en exprimant le résultat final en notation 
 > En associant à chaque grandeur fondamentale son symbole dimensionnel ($\mathsf{L}$ pour la longueur, $\mathsf{M}$ pour la masse, $\mathsf{T}$ pour le temps, $\mathsf{I}$ pour l'intensité), on détermine la dimension d'une grandeur dérivée. Par exemple, la force étant définie par $F = m \cdot a$, sa dimension s'écrit $[F] = \mathsf{M} \cdot \mathsf{L} \cdot \mathsf{T}^{-2}$. L'unité dérivée correspondante (le newton) équivaut donc à des $\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$.
 
 
-
-
 > [!question]- 🔭 Aller plus loin — CPGE : Le théorème de Vaschy-Buckingham ($\bm{\pi}$) et la réduction adimensionnelle
 
 > En classe préparatoire, l'analyse dimensionnelle devient un outil prédictif puissant grâce au **théorème de Vaschy-Buckingham**  (ou théorème $\bm{\pi}$). Il stipule que tout problème physique reliant $n$ variables physiques exprimées à partir de $k$ dimensions fondamentales indépendantes peut être réécrit sous la forme d'une relation entre $n - k$ variables adimensionnelles (notées $\pi_1, \pi_2, \dots$).
 >
 > Cette méthode permet de déterminer la forme d'une loi physique à une constante multiplicative près, sans résoudre d'équation différentielle. Elle jette également les bases de la **similitude mécanique**  : pour fabriquer une maquette à échelle réduite (aéronautique, hydrodynamique) qui se comporte exactement comme le modèle réel, il suffit de conserver les mêmes nombres adimensionnels (comme le nombre de Reynolds $\mathcal{R}e$ ou de Froude $\mathcal{F}r$).
-
-
 
 
 > [!question]- 🔭 Aller plus loin — Licence : La refonte du Système International (2019) : la fixation des constantes fondamentales
@@ -200,8 +179,6 @@ Effectuer les conversions suivantes en exprimant le résultat final en notation 
 > Les 7 unités fondamentales (m, kg, s, A, K, mol, cd) — et par extension toutes les unités dérivées — sont maintenant déduites directement de ces constantes universelles.
 
 
-
-
 > [!question]- 🔭 Aller plus loin — Master : Systèmes d'unités naturels et adimensionnement en théorie quantique des champs
 
 > Au niveau master, la distinction rigide entre grandeurs fondamentales et dérivées s'estompe au profit des **systèmes d'unités naturels** (unités de Planck, unités atomiques, ou unités relativistes $c = \hbar = k_B = 1$).
@@ -217,8 +194,6 @@ Effectuer les conversions suivantes en exprimant le résultat final en notation 
 >
 >
 > Cette approche simplifie drastiquement les équations covariantes (comme les équations de Dirac ou de Klein-Gordon) et met en évidence la géométrie fondamentale de l'espace-temps et du vide quantique.
-
-
 
 
 > [!question]- 🔭 Aller plus loin — Master : Complétude du SI, grandeurs adimensionnelles et frontières métrologiques
@@ -254,9 +229,6 @@ Effectuer les conversions suivantes en exprimant le résultat final en notation 
 > - **La monnaie (Euro, Dollar) :** unité de valeur économique et d'échange purement conventionnelle, sans aucun lien dimensionnel avec le monde physique.
 
 
-
-
 > [!note] 🔗 Voir aussi
 > [[physique/IPSA/ipsa-piscines-sciences-methodologie/TD/general/grandeurs-physiques-dimensions-unites-et-analyse-dimensionnelle/ex2-grandeurs-derivees-equation-au-dimensions-dimension-et-unites-derivees-composees|Exercice 2 — Grandeurs Dérivées : Équation au dimensions , dimension et unités dérivées (composées)]] · [[physique/IPSA/ipsa-piscines-sciences-methodologie/TD/general/grandeurs-physiques-dimensions-unites-et-analyse-dimensionnelle/ex3-homogeneite-et-analyse-dimensinnelle|Exercice 3 — Homogénéité et Analyse Dimensinnelle]] · [[physique/IPSA/ipsa-piscines-sciences-methodologie/TD/general/grandeurs-physiques-dimensions-unites-et-analyse-dimensionnelle/ex4-lois-et-constantes-fondamentales-en-physiques|Exercice 4 — Lois et Constantes Fondamentales en physiques]] · [[physique/IPSA/ipsa-piscines-sciences-methodologie/TD/general/grandeurs-physiques-dimensions-unites-et-analyse-dimensionnelle/ex5-l-analyse-dimensionnelle-comme-outil-de-prediction|Exercice 5 — L'analyse dimensionnelle comme outil de prédiction]]
-
 

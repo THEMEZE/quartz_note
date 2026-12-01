@@ -7,14 +7,11 @@ tags:
 
 [[physique/IPSA/ipsa-mecanique-point/index|⬅ Mécanique du point — IPSA]]
 
-
 > [!info] ℹ️ Chap. 4 — Quantité de mouvement, systèmes de points, collisions
 > Séance 6
 
 
-
-<a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
-
+<a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
 
 > [!question]- 🪝 Accroche
 > **Pourquoi un airbag sauve-t-il des vies ?**
@@ -24,8 +21,6 @@ tags:
 > *Une voiture s'arrête contre un mur en $0{,}1$ s ; avec un airbag, la tête s'arrête en $0{,}2$ s. **La variation de quantité de mouvement est la même : pourquoi la force est-elle différente ?** Et que se passe-t-il quand deux voitures identiques se percutent de plein fouet à $50$ km/h chacune ?*
 >
 > **Idée clé : pendant un choc, $\vec p$ se conserve (pseudo-isolé) ; l'énergie cinétique, elle, est en général dissipée.** $\bar F=\Delta p/\Delta t$ : allonger la durée du choc réduit la force. L'énergie perdue vaut $\tfrac12\mu_rv_{\rm rel}^2(1-e^2)$.
-
-
 
 > [!abstract]- 🧠 À savoir avant
 > **Les lois de Newton et la quantité de mouvement**
@@ -44,8 +39,6 @@ tags:
 >
 > Système $2\times2$ linéaire (substitution, combinaison) ; identité remarquable $a^2-b^2=(a-b)(a+b)$ ; développement limité $(1+\epsilon)^n\approx1+n\epsilon$.
 
-
-
 > [!info]- 🎯 Ce que tu sauras faire
 > **Savoir ce qui se conserve dans un choc**
 >
@@ -58,8 +51,6 @@ tags:
 > **Enchaîner mouvement, choc, mouvement**
 >
 > Savoir découper un problème en phases : (1) avant le choc (énergie), (2) choc (quantité de mouvement), (3) après le choc (énergie ou Newton). Utiliser les bons outils à chaque phase.
-
-
 
 > [!tip]- 📖 Rappel de cours
 > **Quantité de mouvement et système pseudo-isolé**
@@ -98,8 +89,6 @@ tags:
 >
 > Pendule balistique, boule qui frappe un bloc : (1) **avant** : énergie mécanique (chute sans frottement), (2) **choc** : quantité de mouvement (et énergie si élastique), (3) **après** : énergie ou Newton (remontée, frottement). Ne jamais appliquer la conservation de $E_m$ à travers le choc sauf choc élastique, ni la conservation de $p$ à travers la phase de glissement (frottement extérieur non négligeable).
 
-
-
 > [!note]- 🧮 Outils mathématiques
 > **Résolution d'un système linéaire $2\times2$**
 >
@@ -122,7 +111,6 @@ tags:
 > $\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta$ ; $\cos30^\circ=\tfrac{\sqrt3}2$, $\sin45^\circ=\tfrac{\sqrt2}2$.
 
 
-
 ## Exercices
 
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/ex1-choc-frontal-elastique|Exercice 1 — Choc frontal élastique]]
@@ -132,3 +120,37 @@ tags:
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/ex5-pendule-balistique|Exercice 5 — (*) Pendule balistique]]
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/ex6-balle-rebondissante-et-coefficient-de-restitution|Exercice 6 — (*) Balle rebondissante et coefficient de restitution]]
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/ex7-moderation-des-neutrons-et-chaine-de-billes|Exercice 7 — (*) Modération des neutrons et chaîne de billes]]
+
+> [!note]- 🔗 Liens avec d'autres disciplines
+> **Sécurité routière et biomécanique**
+>
+> Zones de déformation, airbags, ceintures : allonger $\Delta t$ pour réduire la force $\bar F=\Delta p/\Delta t$ ; énergie dissipée dans la déformation de la carrosserie.
+>
+> **Physique nucléaire**
+>
+> Modération des neutrons dans un réacteur (eau, graphite) par chocs élastiques successifs avec des noyaux légers (exercice 7).
+>
+> **Sport**
+>
+> Tennis, golf, billard, pétanque : coefficient de restitution de la balle, transfert d'énergie entre raquette et balle.
+>
+> **Astrophysique**
+>
+> Assistance gravitationnelle : « choc élastique » entre une sonde et une planète dans le référentiel du Soleil ; gain de vitesse jusqu'à $2V_{\rm planète}$.
+>
+> **Thermodynamique**
+>
+> Théorie cinétique des gaz : pression comme conséquence des chocs élastiques des molécules sur les parois.
+
+> [!question]- 🔭 Aller plus loin — CPGE : Choc dans le référentiel du centre de masse
+> Refaire l'exercice 1 dans $\mathcal R^*$ : montrer que $v_1^{*\prime}=-v_1^*$ et $v_2^{*\prime}=-v_2^*$ (inversion de signe, en 1D), puis revenir à $\mathcal R$ pour retrouver $v_1',v_2'$. Comparer à la méthode algébrique : laquelle est la plus rapide ?
+
+> [!question]- 🔭 Aller plus loin — CPGE : Choc élastique 2D de deux billes identiques
+> Démontrer que les angles de diffusion vérifient $\theta_1+\theta_2=90^\circ$ et exprimer $v_1'=v\cos\theta_1$, $v_2'=v\sin\theta_1$ (billard). Que devient ce résultat si les masses sont différentes ?
+
+> [!question]- 🔭 Aller plus loin — Licence : Section efficace de diffusion
+> Pour la diffusion élastique d'une sphère dure sur une sphère fixe, de distance de contact $\mathcal R$ (somme des deux rayons), montrer que le paramètre d'impact $b$ et l'angle de déviation $\chi$ sont liés par $b=\mathcal R\cos(\chi/2)$, que la section efficace différentielle vaut $\dfrac{\mathrm d\sigma}{\mathrm d\Omega}=\dfrac{\mathcal R^2}4$ (isotrope) et que la section efficace totale vaut $\pi\mathcal R^2$.
+
+> [!question]- 🔭 Aller plus loin — Master : Collisions relativistes
+> Pour des particules relativistes, $\vec p=\gamma m\vec v$ et $E=\gamma mc^2$ ; la conservation du quadrivecteur énergie-impulsion remplace les deux lois. Montrer que dans un choc élastique de deux particules identiques (une au repos), l'angle entre les trajectoires est inférieur à $90^\circ$ (contrairement au cas non relativiste).
+

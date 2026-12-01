@@ -7,14 +7,11 @@ tags:
 
 [[physique/IPSA/ipsa-mecanique-point/index|⬅ Mécanique du point — IPSA]]
 
-
 > [!info] ℹ️ Chap. 5 — Cinématique et dynamique dans des référentiels non galiléens
 > Séance 7
 
 
-
 <a href="/pdfs/td7_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td7_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
-
 
 > [!question]- 🪝 Accroche
 > **Pourquoi une balle lancée droit sur un manège semble-t-elle courber ?**
@@ -24,8 +21,6 @@ tags:
 > *Un enfant sur un manège lance une balle droit vers un ami situé en face de lui. La balle atteint-elle l'ami ? Qu'en dit un observateur au sol ? Et un astronaute qui lance une balle vers l'équateur depuis le pôle Nord ?*
 >
 > **Idée clé : le mouvement est relatif ; les forces d'inertie sont le prix à payer pour décrire le monde dans un référentiel non galiléen.** Pour l'observateur au sol, la trajectoire est droite ; pour l'enfant, elle est courbée par la force de Coriolis $-2m\vec\Omega\wedge\vec v_r$.
-
-
 
 > [!abstract]- 🧠 À savoir avant
 > **Dérivée d'un vecteur dans une base mobile**
@@ -44,8 +39,6 @@ tags:
 >
 > Règle de la main droite, double produit vectoriel $\vec a\wedge(\vec b\wedge\vec c)=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)$, norme $\|\vec a\wedge\vec b\|=ab\sin\alpha$.
 
-
-
 > [!info]- 🎯 Ce que tu sauras faire
 > **Composer vitesses et accélérations**
 >
@@ -58,8 +51,6 @@ tags:
 > **Faire de la dynamique en référentiel non galiléen**
 >
 > Savoir écrire le principe fondamental $m\vec a_r=\sum\vec F+\vec F_{ie}+\vec F_{ic}$ avec $\vec F_{ie}=-m\vec a_e$ et $\vec F_{ic}=-m\vec a_c$, et en déduire équilibres relatifs et petites oscillations (exercices 5 à 7).
-
-
 
 > [!tip]- 📖 Rappel de cours
 > **Mouvement absolu, relatif, d'entraînement**
@@ -101,8 +92,6 @@ tags:
 >
 > Rotation à $\Omega=\dfrac{2\pi}{23\,{\rm h}\,56\,{\rm min}\,4\,{\rm s}}=7{,}292\times10^{-5}\ {\rm rad\cdot s^{-1}}$. Pesanteur effective $\vec g=\vec g_0+\Omega^2\overrightarrow{HM}$ (correction $\le3{,}4\times10^{-2}\ {\rm m\cdot s^{-2}}$ à l'équateur, soit 0,35 \%). Coriolis : déviation vers la droite dans l'hémisphère Nord ; composante verticale de $\vec\Omega$ à la latitude $\lambda$ : $\Omega\sin\lambda$.
 
-
-
 > [!note]- 🧮 Outils mathématiques
 > **Dérivation de vecteurs**
 >
@@ -119,7 +108,6 @@ tags:
 > **Développement limité à l'ordre 1**
 >
 > $\sin\varphi\approx\varphi$, $\cos\varphi\approx1-\varphi^2/2$, $\cosh\varphi\approx1+\varphi^2/2$ (pour le cas Coriolis et le pendule dans le train).
-
 
 
 ## Exercices

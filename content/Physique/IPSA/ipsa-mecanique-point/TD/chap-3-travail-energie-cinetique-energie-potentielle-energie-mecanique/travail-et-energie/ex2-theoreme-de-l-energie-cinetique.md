@@ -5,14 +5,13 @@ tags:
   - chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
 
 ### Exercice 2. Théorème de l'énergie cinétique
 
 *⭐ Indispensable · Difficulté ●●○○○ · ⏱ 45 min · Type : Application / Cours actif*
 
 Le théorème de l'énergie cinétique (TEC) $\Delta E_c=\sum W$ est l'outil central du TD. On l'utilise d'abord pour des distances de freinage, puis pour confronter le calcul à une expérience (balle lancée vers le haut), enfin pour justifier la conservation de l'énergie mécanique (kangourou). On prendra $g=9{,}81~\mathrm{m\,s^{-2}}$.
-
 
 > [!question]- 🪝 Accroche
 > **Freiner de $50$ à $100$ km/h : combien de mètres de plus ?**
@@ -22,8 +21,6 @@ Le théorème de l'énergie cinétique (TEC) $\Delta E_c=\sum W$ est l'outil cen
 > *Une voiture roule à $50$ km/h et s'arrête en $12$ m. **Quelle distance lui faut-il à $100$ km/h** avec le même freinage : $24$ m, $36$ m ou $48$ m ?*
 >
 > **Idée clé : le travail de la force de freinage doit annuler toute l'énergie cinétique.** $-F\,d=-\tfrac12mv^2$, donc $d=\dfrac{mv^2}{2F}$ : $d\propto v^2$, soit $4\times12=48$ m.
-
-
 
 
 > [!abstract]- 🧠 À savoir avant
@@ -40,14 +37,10 @@ Le théorème de l'énergie cinétique (TEC) $\Delta E_c=\sum W$ est l'outil cen
 > Diviser par $3{,}6$.
 
 
-
-
 > [!info]- 🎯 Ce que tu sauras faire
 > **Appliquer le TEC et le justifier**
 >
 > Savoir identifier les forces qui travaillent, calculer leurs travaux, en déduire une distance, une vitesse ou le travail d'une force inconnue (frottement) ; savoir démontrer qu'une force est conservative et que $E_m$ se conserve.
-
-
 
 
 > [!tip]- 📖 Rappel de cours
@@ -60,8 +53,6 @@ Le théorème de l'énergie cinétique (TEC) $\Delta E_c=\sum W$ est l'outil cen
 > Si toutes les forces qui travaillent sont conservatives, $\sum W=-\Delta E_p$ ; le TEC donne $\Delta E_c+\Delta E_p=0$, soit $\Delta E_m=0$.
 
 
-
-
 > [!note]- 🧮 Outils mathématiques
 > **Résolution d'une équation du premier degré**
 >
@@ -72,7 +63,6 @@ Le théorème de l'énergie cinétique (TEC) $\Delta E_c=\sum W$ est l'outil cen
 > $v=\sqrt{2gh}$ ; estimer $\sqrt{2\times9{,}81\times7}=\sqrt{137{,}3}\approx11{,}7$.
 
 
-
 **q1.** - [1/] En utilisant le théorème de l'énergie cinétique, calculer la distance sur laquelle doit agir une force de $800$ N pour arrêter :
     
 
@@ -81,10 +71,28 @@ Le théorème de l'énergie cinétique (TEC) $\Delta E_c=\sum W$ est l'outil cen
 - [(c)] un camion de $12$ t roulant à $110~\mathrm{km/h}$ ;
 - [(d)] une Ferrari de $1400$ kg roulant à $280~\mathrm{km/h}$.
 
-
 > [!tip]- 💡 Coup de pouce
 > Le travail de la force d'arrêt (opposée au déplacement) vaut $-F\,d$. Le mobile s'arrête : $E_c$ final $=0$.
 
+
+> [!success]- ✅ Correction
+> $d=\dfrac{mv^2}{2F}$ : (a) $0{,}591$ m ; (b) $2{,}51$ m ; (c) $7{,}00$ km ; (d) $5{,}29$ km.
+
+
+> [!example]- 📝 Solution détaillée
+> **1/ Distance d'arrêt**
+>
+> TEC entre l'instant initial ($v$) et l'arrêt ($v=0$), la force d'arrêt $\vec F$ étant opposée au déplacement : $W=-F\,d$.
+> $$-F\,d=0-\tfrac12mv^2\ \Rightarrow\ \boxed{d=\frac{mv^2}{2F}}.$$
+> (a) $v=165/3{,}6=45{,}8$ m/s : $d=\dfrac{0{,}450\times45{,}83^2}{2\times800}\approx\boxed{0{,}59~\mathrm m}$.
+>
+> (b) $v=38/3{,}6=10{,}56$ m/s : $d=\dfrac{36\times10{,}56^2}{1600}\approx\boxed{2{,}5~\mathrm m}$.
+>
+> (c) $v=110/3{,}6=30{,}56$ m/s, $m=1{,}2\times10^4$ kg : $d=\dfrac{1{,}2\times10^4\times30{,}56^2}{1600}\approx\boxed{7{,}0~\mathrm{km}}$.
+>
+> (d) $v=280/3{,}6=77{,}78$ m/s : $d=\dfrac{1400\times77{,}78^2}{1600}\approx\boxed{5{,}3~\mathrm{km}}$.
+>
+> Commentaire : $800$ N est une force de freinage très faible pour un véhicule (une vraie voiture freine avec $\approx m\times8$ N, soit $\approx11$ kN pour la Ferrari). L'exercice montre surtout que $d\propto mv^2$.
 
 
 **q2.** - [2/] Une balle de $200$ g lancée verticalement vers le haut avec une vitesse initiale de $20~\mathrm{m/s}$ atteint la hauteur maximale de $18$ m. Déterminer :
@@ -94,10 +102,29 @@ Le théorème de l'énergie cinétique (TEC) $\Delta E_c=\sum W$ est l'outil cen
 - [(b)] le travail effectué par le poids ;
 - [(c)] les valeurs calculées sont-elles égales ? Justifier et en déduire le travail des frottements.
 
-
 > [!tip]- 💡 Coup de pouce
 > Au sommet la vitesse est nulle. Le travail du poids ne dépend que de la différence d'altitude. S'il y a un écart, quelle force n'a pas été prise en compte ?
 
+
+> [!success]- ✅ Correction
+> (a) $\Delta E_c=-\tfrac12mv_0^2=-40$ J ; (b) $W_{\rm poids}=-mgh=-35{,}3$ J ; (c) non : l'écart $-4{,}7$ J est le travail des frottements de l'air.
+
+
+> [!example]- 📝 Solution détaillée
+> **2/ (a) Variation d'énergie cinétique**
+>
+> $$\Delta E_c=0-\tfrac12mv_0^2=-\tfrac12\times0{,}200\times20^2=\boxed{-40~\mathrm J}.$$
+>
+> **2/ (b) Travail du poids**
+>
+> Le poids est constant, le déplacement est $h=18$ m vers le haut :
+> $$W_P=\vec P\cdot\overrightarrow{AB}=-mgh=-0{,}200\times9{,}81\times18\approx\boxed{-35{,}3~\mathrm J}.$$
+>
+> **2/ (c) Comparaison et frottements**
+>
+> Les valeurs ne sont **pas égales** : $-40\neq-35{,}3$ J. Le TEC dit $\Delta E_c=\sum W$ ; si le poids était la seule force qui travaille on aurait $\Delta E_c=W_P$. Il existe donc une autre force qui travaille : **les frottements de l'air**,
+> $$W_f=\Delta E_c-W_P=-40+35{,}3\approx\boxed{-4{,}7~\mathrm J}\quad(<0:\ \text{résistant}).$$
+> Cohérence : sans frottement, la hauteur serait $h_0=\dfrac{v_0^2}{2g}=20{,}4$ m $>18$ m. L'énergie mécanique n'est pas conservée : $\Delta E_m=\Delta E_c+\Delta E_p=-40+35{,}3=W_f$.
 
 
 **q3.** - [3/] Un kangourou peut sauter à une hauteur de $7$ m.
@@ -107,14 +134,53 @@ Le théorème de l'énergie cinétique (TEC) $\Delta E_c=\sum W$ est l'outil cen
 - [(b)] Dans quel cas peut-on supposer que l'énergie mécanique du kangourou est conservée ? Le démontrer à partir du théorème de l'énergie cinétique.
 - [(c)] Déterminer, dans ce cas, la vitesse du kangourou au départ du saut.
 
-
 > [!tip]- 💡 Coup de pouce
 > Conservative : le travail élémentaire s'écrit comme $-\mathrm d(\ldots)$. Pour (b), écrire le TEC et remplacer $W_P$ par $-\Delta E_p$.
 
 
+> [!success]- ✅ Correction
+> (a) $\delta W=-mg\,\mathrm dz=-\mathrm d(mgz)$, donc $E_p=mgz+C$. (b) Si le poids est la seule force qui travaille (air négligé, phase de vol) : $\Delta E_c=-\Delta E_p\Rightarrow\Delta E_m=0$. (c) $v_0=\sqrt{2gh}\approx11{,}7$ m/s $\approx42$ km/h.
+
+
+> [!example]- 📝 Solution détaillée
+> **3/ (a) Le poids est conservatif**
+>
+> Avec $Oz$ vertical ascendant : $\vec P=-mg\,\vec u_z$ et $\mathrm d\overrightarrow{OM}=\mathrm dx\,\vec u_x+\mathrm dy\,\vec u_y+\mathrm dz\,\vec u_z$, d'où
+> $$\delta W=\vec P\cdot\mathrm d\overrightarrow{OM}=-mg\,\mathrm dz=-\mathrm d(mgz).$$
+> Le travail élémentaire est une différentielle exacte : le travail $W_{A\to B}=-mg(z_B-z_A)$ ne dépend que des extrémités et non du chemin. **Le poids est conservatif**, et
+> $$\boxed{E_p(z)=mgz+C}\qquad(C\text{ constante arbitraire, souvent }E_p(0)=0).$$
+>
+> **3/ (b) Conservation de $E_m$**
+>
+> Pendant le vol, si les frottements de l'air sont négligés, le poids est la seule force. Le TEC entre $A$ et $B$ donne
+> $$E_c(B)-E_c(A)=W_P=-\big[E_p(B)-E_p(A)\big]\ \Rightarrow\ \big[E_c+E_p\big]_B=\big[E_c+E_p\big]_A,$$
+> soit $\boxed{E_m=\text{cte}}$. Plus généralement, $\Delta E_m=W_{\rm nc}$ : $E_m$ est conservée si les forces non conservatives sont absentes ou ne travaillent pas. Ici cela impose de se placer **après le décollage** (pendant l'appui, les muscles fournissent du travail) et de négliger l'air.
+>
+> **3/ (c) Vitesse au départ du saut**
+>
+> Départ ($z=0$, $v_0$) et sommet ($z=h$, $v=0$) :
+> $$\tfrac12mv_0^2+0=0+mgh\ \Rightarrow\ v_0=\sqrt{2gh}=\sqrt{2\times9{,}81\times7}\approx\boxed{11{,}7~\mathrm{m/s}}\approx42~\mathrm{km/h}.$$
+> La masse n'intervient pas ; la composante horizontale n'est pas nulle en réalité (saut en longueur), ce qui donne un minimum pour $v_0$.
+
+
+> [!note]- 🔗 Liens avec d'autres disciplines
+> **Sécurité routière**
+>
+> Distance d'arrêt $=$ distance de réaction ($v\,t_r$) $+$ distance de freinage ($v^2/2a$).
+>
+> **Biomécanique**
+>
+> Saut du kangourou : stockage d'énergie élastique dans les tendons, rendement mécanique élevé. L'estimation $v_0=\sqrt{2gh}$ ignore l'énergie fournie pendant la phase d'appui.
+
+
+> [!question]- 🔭 Aller plus loin — CPGE : Estimation de la force de frottement moyenne
+> Dans la question 2, en supposant la force de frottement de l'air constante $f$ et opposée au mouvement, déduire $f$ de $W_f=-f\,h$ (montée seule). Comparer à $f=\tfrac12\rho SC_xv^2$ pour une balle de rayon $3$ cm.
+
+
+> [!question]- 🔭 Aller plus loin — Licence : Frottement quadratique et hauteur maximale
+> Avec $\vec f=-\lambda v\vec v$, établir $v\,\dfrac{\mathrm dv}{\mathrm dz}=-g-\dfrac\lambda mv^2$ en montée, l'intégrer et trouver $h_{\max}=\dfrac m{2\lambda}\ln\Big(1+\dfrac{\lambda v_0^2}{mg}\Big)$. Vérifier que $h_{\max}\to\dfrac{v_0^2}{2g}$ quand $\lambda\to0$.
 
 
 > [!note] 🔗 Voir aussi
 > [[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/ex6-chaine-qui-glisse-d-une-table|Exercice 6 — (*) Chaîne qui glisse d'une table]]
-
 

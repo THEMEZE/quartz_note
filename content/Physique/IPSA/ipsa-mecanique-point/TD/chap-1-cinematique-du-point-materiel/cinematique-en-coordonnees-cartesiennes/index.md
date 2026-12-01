@@ -7,14 +7,11 @@ tags:
 
 [[physique/IPSA/ipsa-mecanique-point/index|⬅ Mécanique du point — IPSA]]
 
-
 > [!info] ℹ️ Chap. 1 — Cinématique du point matériel
 > Séance 1
 
 
-
 <a href="/pdfs/td1_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td1_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td1_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/test.pdf" target="_blank" rel="noopener">📄 PDF</a> · <a href="/pdfs/td1_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
-
 
 > [!question]- 🪝 Accroche
 > **Une balle, une voiture, une valve de vélo : un seul outil ?**
@@ -32,8 +29,6 @@ tags:
 >
 >
 > Avec ces trois gestes, on traite tous les mouvements du TD : uniforme ($\vec a=\vec0$), accélération constante (projectile, voiture), circulaire ($\vec a=-\omega^2\vec r$), hélicoïdal (somme d'un circulaire et d'un uniforme), cycloïde. La suite du cours (dynamique) consistera à **déduire $\vec a$ des forces**, puis à appliquer ces trois gestes.
-
-
 
 > [!abstract]- 🧠 À savoir avant
 > **Dérivation et primitives usuelles**
@@ -64,8 +59,6 @@ tags:
 >
 > Un **référentiel** est un solide de référence muni d'une horloge ; un **repère** est un système d'axes lié à ce référentiel. La trajectoire dépend du référentiel (elle est rectiligne dans le référentiel du wagon, parabolique dans celui du quai, pour un objet qui tombe).
 
-
-
 > [!info]- 🎯 Ce que tu sauras faire
 > **Décrire un mouvement : position, vitesse, accélération**
 >
@@ -91,8 +84,6 @@ tags:
 >
 > Faire un schéma propre avec repère et vecteurs, rédiger un raisonnement en étapes numérotées, manipuler les formules trigonométriques sans erreur de signe, utiliser Python pour tracer une trajectoire (ouverture).
 
-
-
 > [!info]- 🧑‍🏫 Objectifs pédagogiques
 > **Positionnement du TD et progression**
 >
@@ -113,8 +104,6 @@ tags:
 > **Points de vigilance sur la gestion de séance**
 >
 > Prévoir en début de séance un rappel de 10 min sur les prérequis (dérivation composée, trigonométrie) : l'expérience montre que les erreurs de calcul sur $\sin$ et $\cos$ coûtent plus de temps que la physique. Donner des repères horaires (par exemple, passage à la correction au bout de 25 min pour un exercice de 35 min) et donner les corrigés progressivement (coup de pouce, puis correction courte, puis solution détaillée).
-
-
 
 > [!tip]- 📖 Rappel de cours
 > **Vecteurs position, vitesse, accélération en cartésien**
@@ -148,8 +137,6 @@ tags:
 > **Ordres de grandeur**
 >
 > $g\approx9{,}81~\mathrm{m\,s^{-2}}$ ; marche $\approx1~\mathrm{m/s}$ ; vélo $\approx5$--$10~\mathrm{m/s}$ ; voiture en ville $14~\mathrm{m/s}$ ($50$ km/h) ; autoroute $36~\mathrm{m/s}$ ($130$ km/h) ; son dans l'air $\approx340~\mathrm{m/s}$ ; accélération d'une voiture $\approx3$ à $5~\mathrm{m\,s^{-2}}$ ; freinage d'urgence $\approx7~\mathrm{m\,s^{-2}}$ ; temps de réaction d'un conducteur $\approx1~\mathrm{s}$.
-
-
 
 > [!note]- 🧮 Outils mathématiques
 > **Tableau de dérivées et de primitives**
@@ -185,7 +172,6 @@ tags:
 > Un déplacement est l'aire algébrique sous la courbe $v(t)$ ; une variation de vitesse est l'aire sous la courbe $a(t)$. Aires de référence : rectangle, triangle, trapèze.
 
 
-
 ## Exercices
 
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-1-cinematique-du-point-materiel/cinematique-en-coordonnees-cartesiennes/ex1-mouvement-a-2-dimensions|Exercice 1 — Mouvement à 2 dimensions]]
@@ -200,7 +186,6 @@ tags:
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-1-cinematique-du-point-materiel/cinematique-en-coordonnees-cartesiennes/ex10-planeur-en-ascendance-trajectoire-helicoidale|Exercice 10 — Planeur en ascendance : trajectoire hélicoïdale]]
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-1-cinematique-du-point-materiel/cinematique-en-coordonnees-cartesiennes/ex11-la-valve-du-velo-cycloide-d-une-roue-qui-roule|Exercice 11 — La valve du vélo : cycloïde d'une roue qui roule]]
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-1-cinematique-du-point-materiel/cinematique-en-coordonnees-cartesiennes/ex12-equations-horaires-2d-ou-3d|Exercice 12 — (*) Équations horaires 2D ou 3D]]
-
 
 > [!note]- 🔗 Liens avec d'autres disciplines
 > **Mathématiques**
@@ -230,8 +215,6 @@ tags:
 > **Biologie et éthologie**
 >
 > Tir du poisson-archer, saut d'un insecte, course d'un prédateur et d'une proie : les lois horaires donnent des critères d'optimisation du comportement animal.
-
-
 
 > [!warning]- 🪤 Écueils classiques
 > **Confusion entre loi horaire, trajectoire et vitesse**
@@ -274,8 +257,6 @@ tags:
 >
 > Un résultat de $37$ au lieu de $37~\mathrm{m/s}$ n'est pas un résultat. Une vitesse de voiture de $1500~\mathrm{m/s}$ ou une portée de $4$ mm ne doit pas être écrite sans réaction : toujours confronter à un ordre de grandeur.
 
-
-
 > [!tip]- 🎙️ Conseils d'animation
 > **Démarrer par une expérience ou une question**
 >
@@ -301,8 +282,6 @@ tags:
 >
 > À chaque exercice, poser la question : « Votre résultat est-il homogène ? Que donne-t-il dans un cas limite ? Est-il du bon ordre de grandeur ? » Cette habitude est la plus rentable sur le long terme.
 
-
-
 > [!success]- 🏁 Bilan pédagogique
 > **Ce qu'il faut savoir faire à la fin du TD**
 >
@@ -316,34 +295,21 @@ tags:
 >
 > Les équations horaires à accélération constante serviront de solution à la chute libre et aux mouvements dans un champ uniforme (TD2 : lois de Newton) ; les mouvements circulaires, la base polaire et la dérivée de vecteurs tournants reviendront en TD3 (coordonnées polaires, cylindriques) ; l'étude d'un mouvement par phases et la discussion des racines serviront aussi en mécanique du solide et en électricité.
 
-
-
 > [!question]- 🔭 Aller plus loin — CPGE : Intégration numérique d'un mouvement avec Python
 > Implémenter la méthode d'Euler explicite ($\vec v_{n+1}=\vec v_n+\vec a_n\,\Delta t$, $\vec r_{n+1}=\vec r_n+\vec v_n\,\Delta t$) pour un projectile sans frottement, et comparer à la solution analytique en faisant varier $\Delta t$. Observer que l'erreur est proportionnelle à $\Delta t$ (méthode d'ordre 1). Tester ensuite un schéma plus précis (Euler semi-implicite, point milieu, \texttt{scipy.integrate.solve\_ivp}).
-
-
 
 > [!question]- 🔭 Aller plus loin — CPGE : Repère de Frenet : accélérations tangentielle et normale
 > Montrer que, pour tout mouvement, $\vec a=\dfrac{\mathrm dv}{\mathrm dt}\,\vec\tau+\dfrac{v^2}{\rho}\,\vec n$, où $\rho$ est le rayon de courbure. Appliquer à la balle de golf (au sommet, $\rho=v_x^2/g$), à la cycloïde (au sommet, $\rho=4R$) et à l'hélice du planeur ($\rho=R+v_z^2/(R\omega^2)$).
 
-
-
 > [!question]- 🔭 Aller plus loin — Licence : Frottement fluide : linéaire et quadratique
 > Résoudre le mouvement vertical d'une bille dans un fluide avec frottement $-\lambda\,\vec v$ (équation différentielle du premier ordre, vitesse limite $v_\ell=mg/\lambda$, temps caractéristique $\tau=m/\lambda$), puis discuter qualitativement le cas du frottement quadratique en $-kv\,\vec v$ (balle de golf, parachutiste). Comparer l'asymétrie de la trajectoire réelle avec la parabole du modèle idéal.
-
-
 
 > [!question]- 🔭 Aller plus loin — Licence : Équation de la trajectoire et enveloppe
 > Pour une famille de trajectoires dépendant d'un paramètre ($\alpha$ pour un tir à $v_0$ fixé), l'enveloppe de la famille s'obtient en éliminant le paramètre entre $F(x,z,\alpha)=0$ et $\partial F/\partial\alpha=0$. Retrouver la parabole de sûreté et discuter la signification de l'enveloppe (frontière de la zone atteignable).
 
-
-
 > [!question]- 🔭 Aller plus loin — Master : Cinématique relativiste : accélération propre constante
 > En relativité restreinte, un mouvement à accélération **propre** constante $\alpha$ n'est pas parabolique mais hyperbolique : $x(t)=\dfrac{c^2}{\alpha}\Big(\sqrt{1+(\alpha t/c)^2}-1\Big)$. Montrer que ce mouvement redonne $\tfrac12\alpha t^2$ pour $\alpha t\ll c$ et que la vitesse reste inférieure à $c$ ; calculer le temps propre écoulé pour un voyage avec accélération constante de $1\,g$ jusqu'à la galaxie d'Andromède.
 
-
-
 > [!question]- 🔭 Aller plus loin — Doctorat : Brachistochrone et calcul des variations
 > Trouver la courbe qui minimise la durée de descente d'un point matériel sans frottement entre deux points : formuler le problème $\min\int\dfrac{\mathrm ds}{v}$ avec $v=\sqrt{2gy}$, écrire l'équation d'Euler--Lagrange et vérifier que la solution est une cycloïde (lien avec l'exercice sur la roue qui roule). Cette approche prépare la mécanique lagrangienne.
-
 
