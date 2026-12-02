@@ -6,6 +6,11 @@ tags:
 
 # "Building your Quartz"
 
+```shell
+npx quartz --version
+```
+
+
 Once you've [🪴 Get Started](https://quartz.jzhao.xyz/#-get-started) Quartz, let's see what it looks like locally:
 
 ```bash
