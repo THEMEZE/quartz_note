@@ -17,3 +17,4 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 >>>>>>> v5
+backup_quartz/
