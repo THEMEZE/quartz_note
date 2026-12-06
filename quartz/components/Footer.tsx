@@ -12,11 +12,20 @@ export default ((opts?: Options) => {
     const year = new Date().getFullYear()
     const links = opts?.links ?? []
     return (
+
       <footer class={`${displayClass ?? ""}`}>
+
         {/* <p>
           {i18n(cfg.locale).components.footer.createdWith}{" "}
           <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a> © {year}
         </p> */}
+
+        <p>
+          <strong>Guillaume Thémèze</strong>
+          <br />
+          Recherche scientifique · Physique · Enseignement
+        </p>
+
         <ul>
           {Object.entries(links).map(([text, link]) => (
             <li>
@@ -24,6 +33,11 @@ export default ((opts?: Options) => {
             </li>
           ))}
         </ul>
+
+        <p>
+          © {year} Guillaume Thémèze · Propulsé par{" "}
+          <a href="https://quartz.jzhao.xyz/">Quartz</a>
+        </p>
       </footer>
     )
   }
