@@ -11,7 +11,7 @@ tags:
 > Séance 7
 
 
-<a href="/pdfs/td7_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td7_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
+<a href="/pdfs/td7_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td7_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td7_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td7_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 > [!question]- 🪝 Accroche
 > **Pourquoi une balle lancée droit sur un manège semble-t-elle courber ?**
@@ -51,6 +51,27 @@ tags:
 > **Faire de la dynamique en référentiel non galiléen**
 >
 > Savoir écrire le principe fondamental $m\vec a_r=\sum\vec F+\vec F_{ie}+\vec F_{ic}$ avec $\vec F_{ie}=-m\vec a_e$ et $\vec F_{ic}=-m\vec a_c$, et en déduire équilibres relatifs et petites oscillations (exercices 5 à 7).
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Positionnement du TD**
+>
+> Dernier TD du bloc mécanique du point. Il clôt la dynamique en introduisant les référentiels non galiléens : après les théorèmes énergétiques (TD5) et les lois de conservation (TD6), on apprend à **changer de point de vue**. Le fil conducteur est : cinématique d'abord (ex. 1 à 4), dynamique ensuite (ex. 5 à 7).
+>
+> **Trois parcours selon le temps disponible**
+>
+> **Parcours essentiel** (environ 2 h 30) : exercices 1, 2, 3 et 4 (tout le cours de cinématique, avec le manège comme exemple fil rouge).
+>
+> **Parcours renforcé** (environ $+1$ h) : exercice 5 (pendule dans un wagon accéléré, force d'inertie d'entraînement) et exercice 6 (perle sur un cerceau tournant).
+>
+> **Parcours approfondi** (CPGE/licence) : exercice 7 (effet Coriolis terrestre : déviation vers l'est, pendule de Foucault) et les compléments de l'exercice 3 (lien avec la base de Frenet et les coordonnées polaires).
+>
+> **Compétences évaluables**
+>
+> **S'approprier** : repérer $\mathcal R$, $\mathcal R'$ et le point $M$. **Analyser** : choisir le référentiel dans lequel la dynamique est la plus simple. **Réaliser** : dériver correctement des vecteurs de bases mobiles. **Valider** : vérifier les dimensions et les cas limites ($\omega\to0$, $v_r\to0$).
+>
+> **Points de vigilance sur la gestion de séance**
+>
+> Les exercices 2 et 4 reposent sur une **figure** : la distribuer. Dans l'exercice 1, l'énoncé donne les deux jeux de coordonnées avec le même nom d'axes ($\vec i,\vec j,\vec k$) : $\mathcal R'$ est donc en **translation** par rapport à $\mathcal R$, ce qui évite toute rotation. L'exercice 3 est la **démonstration générale** dont l'exercice 4 est un cas particulier ($X=v_0t$, $\dot\theta=\omega$) : proposer de la traiter en premier à la classe renforcée.
 
 > [!tip]- 📖 Rappel de cours
 > **Mouvement absolu, relatif, d'entraînement**
@@ -119,3 +140,89 @@ tags:
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-5-cinematique-et-dynamique-dans-des-referentiels-non-galileens/composition-du-mouvement-et-changement-de-referentiels/ex5-pendule-dans-un-wagon-accelere|Exercice 5 — Pendule dans un wagon accéléré]]
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-5-cinematique-et-dynamique-dans-des-referentiels-non-galileens/composition-du-mouvement-et-changement-de-referentiels/ex6-perle-sur-un-cerceau-tournant|Exercice 6 — Perle sur un cerceau tournant]]
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-5-cinematique-et-dynamique-dans-des-referentiels-non-galileens/composition-du-mouvement-et-changement-de-referentiels/ex7-effet-coriolis-terrestre-chute-libre-et-pendule-de-foucault|Exercice 7 — Effet Coriolis terrestre : chute libre et pendule de Foucault]]
+
+> [!note]- 🔗 Liens avec d'autres disciplines
+> **Géophysique et météorologie**
+>
+> Cyclones et anticyclones (Coriolis), alizés, courants océaniques (spirale d'Ekman), aplatissement terrestre (potentiel centrifuge).
+>
+> **Astronomie**
+>
+> Référentiels de Copernic, géocentrique, héliocentrique ; marées (force d'inertie d'entraînement dans le référentiel géocentrique).
+>
+> **Transport et sécurité**
+>
+> Virages (exercice 9 du TD4 : routes relevées), accélération latérale dans les trains et avions, centrifugeuses des astronautes.
+>
+> **Ingénierie**
+>
+> Gyroscopes et centrifugeuses, turbines, machines tournantes (équilibrage), sismologie.
+
+> [!warning]- 🪤 Écueils classiques
+> **Confondre vitesse d'entraînement et vitesse de $\mathcal R'$**
+>
+> $\vec v_e$ dépend du **point $M$** considéré (sauf en translation) : $\vec v_e=\vec v_{O'}+\vec\Omega\wedge\overrightarrow{O'M}$. Ce n'est pas la vitesse de l'origine $O'$ seule.
+>
+> **Oublier l'accélération de Coriolis**
+>
+> Si $\vec v_r\ne\vec0$ dans un référentiel en rotation, $\vec a_c=2\vec\Omega\wedge\vec v_r\ne\vec0$ : il faut **toujours** la calculer. Elle est nulle si $\vec v_r=\vec0$ ou $\vec\Omega\parallel\vec v_r$.
+>
+> **Confondre $\vec a_e$ avec $-\Omega^2 r$ sans le justifier**
+>
+> Pour une rotation uniforme et un point à la distance $r$ de l'axe, $\vec a_e=-\Omega^2\vec r_{\perp}$, avec $r_\perp$ **distance à l'axe**, non distance à $O'$.
+>
+> **Dériver les vecteurs de base comme des constantes**
+>
+> Dans $\mathcal R'$ tournant, $\vec e_x{}'$ et $\vec e_y{}'$ ne sont pas constants dans $\mathcal R$ : $\dot{\vec e}_x{}'=\omega\vec e_y{}'$, $\dot{\vec e}_y{}'=-\omega\vec e_x{}'$. L'oubli de ces termes supprime Coriolis et le terme centripète.
+>
+> **Ajouter une force d'inertie dans un référentiel galiléen**
+>
+> Les forces d'inertie ne sont à introduire que dans un référentiel **non galiléen** (ou lorsqu'on travaille dans $\mathcal R'$). Dans $\mathcal R$ galiléen : $m\vec a_a=\sum\vec F_{\rm vraies}$, rien d'autre.
+>
+> **Signe de la force de Coriolis**
+>
+> $\vec F_{ic}=-2m\vec\Omega\wedge\vec v_r$ : le signe moins vient de $\vec F_{ic}=-m\vec a_c$. Vérifier avec un cas simple (bille lancée radialement sur un manège : déviée dans le sens opposé à la rotation).
+>
+> **Composantes dans la mauvaise base**
+>
+> Un vecteur exprimé dans $(\vec e_x{}',\vec e_y{}')$ ne se compare pas directement à un vecteur exprimé dans $(\vec e_x,\vec e_y)$ : il faut préciser la base. Relire la question « dans la base $(\vec e_x{}',\vec e_y{}',\vec e_z{}')$ ».
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Manège dans la cour ou plateau tournant**
+>
+> Lancer une balle de tennis sur un plateau tournant (vidéo, ou expérience) : le même mouvement est rectiligne dans $\mathcal R$ et courbe dans $\mathcal R'$. Les étudiants **voient** la force de Coriolis comme un artefact du point de vue.
+>
+> **Le pendule dans le train**
+>
+> Un fil à plomb accroché au plafond d'un train qui démarre : prédire l'angle d'inclinaison (ex. 5) avant de calculer. C'est l'expérience la plus parlante pour introduire $-m\vec a_e$.
+>
+> **Foucault et cyclones**
+>
+> Pendule de Foucault au Panthéon (plan d'oscillation qui tourne de $11{,}3^\circ$ par heure à Paris) ; sens de rotation des cyclones (antihoraire au Nord, horaire au Sud) : à relier à l'exercice 7.
+>
+> **Gestion du temps**
+>
+> Les exercices 1 et 2 sont rapides (10 à 15 min). Les exercices 3 et 4 forment un bloc : démonstration générale ($X(t)$, $\theta(t)$ quelconques), puis cas particulier. Ne pas passer plus de 30 min sur chacun.
+
+> [!success]- 🏁 Bilan pédagogique
+> **Formules à retenir**
+>
+> $\vec v_a=\vec v_r+\vec v_e$ ; $\vec a_a=\vec a_r+\vec a_e+\vec a_c$ ; $\vec v_e=\vec v_{O'}+\vec\Omega\wedge\overrightarrow{O'M}$ ; $\vec a_c=2\vec\Omega\wedge\vec v_r$ ; en rotation uniforme $\vec a_e=-\Omega^2\overrightarrow{HM}$.
+>
+> **Méthode**
+>
+> (1) Choisir $\mathcal R$ et $\mathcal R'$ (et $M$). (2) Calculer $\vec v_r,\vec a_r$ dans $\mathcal R'$. (3) Calculer $\vec v_e,\vec a_e$ (point fixe dans $\mathcal R'$). (4) Calculer $\vec a_c$. (5) Sommer ; vérifier par un calcul direct dans $\mathcal R$ si possible. En dynamique : ajouter $-m\vec a_e$ et $-m\vec a_c$ dans le bilan des forces.
+>
+> **Résultats clés du TD**
+>
+> Ex. 1 : $\vec v_e=-5\,\vec i$, $\vec a_e=\vec0$ ; ex. 2 : $\|\vec v\|=\sqrt{34}\approx5{,}83\ {\rm m\cdot s^{-1}}$ ; ex. 4 : $\vec a_a=-\omega^2v_0t\,\vec e_x{}'+2\omega v_0\,\vec e_y{}'$ ; ex. 5 : $\tan\alpha=a/g$ ; ex. 6 : bifurcation à $\omega_c=\sqrt{g/R}$ ; ex. 7 : déviation $\tfrac13\Omega g\cos\lambda\,t^3$ vers l'est.
+
+> [!question]- 🔭 Aller plus loin — CPGE : Équilibre d'un fil à plomb sur Terre
+> Montrer que la direction du fil à plomb à la latitude $\lambda$ est inclinée par rapport à la direction du centre de la Terre d'un angle $\approx\dfrac{\Omega^2R_T\sin\lambda\cos\lambda}{g}$ ; valeur maximale $\approx0{,}1^\circ$ à $45^\circ$.
+
+> [!question]- 🔭 Aller plus loin — Licence : Rotation uniforme : potentiel centrifuge
+> Montrer que dans un référentiel en rotation uniforme autour de $Oz$ à la vitesse $\Omega$, $\vec F_{ie}=m\Omega^2\overrightarrow{HM}=-\vec\nabla\!\left(-\tfrac12m\Omega^2\rho^2\right)$ ; retrouver l'équilibre de la perle sur le cerceau (ex. 6) par la recherche des extrema du potentiel effectif et discuter la stabilité par le signe de $E_{p,\rm eff}''$.
+
+> [!question]- 🔭 Aller plus loin — Master : Formalisme de Lagrange en référentiel tournant
+> Écrire le lagrangien d'une particule libre dans $\mathcal R'$ tournant : $\mathcal L=\tfrac12m(\dot{\vec r}+\vec\Omega\wedge\vec r)^2-U$. Retrouver Coriolis et centrifuge ; montrer que $\mathcal L$ fait apparaître l'invariant de Jacobi $h=\tfrac12m\dot r^2+U-\tfrac12m(\vec\Omega\wedge\vec r)^2$ (énergie du référentiel tournant, ex. 6).
+

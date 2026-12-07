@@ -5,7 +5,7 @@ tags:
   - chap-4-quantite-de-mouvement-systemes-de-points-collisions
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td6_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 5. (*) Pendule balistique *(facultatif)*
 
@@ -41,6 +41,12 @@ Un **pendule balistique** sert à mesurer la vitesse d'une balle. Un bloc de mas
 > **Mesurer indirectement une grandeur par une chaîne de lois**
 >
 > Savoir traduire un angle mesuré en vitesse initiale en enchaînant énergie, choc mou, énergie ; savoir calculer l'énergie dissipée ; savoir étudier une variante (balle qui traverse, tour complet).
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Le résultat contre-intuitif**
+>
+> Presque **toute** l'énergie de la balle est dissipée ($99{,}5~\%$) : il serait absurde d'écrire $\tfrac12mv^2=(m+M)gh$ ; la quantité de mouvement est la bonne loi pour le choc. La mesure est très sensible à $m/M$ : l'angle de $30^\circ$ correspond à une balle de $326$ m/s (fusil). Intérêt d'insister sur les trois phases et sur le fait que le pendule est un **amplificateur** : une vitesse de balle de plusieurs centaines de m/s devient un angle mesurable. Les variantes (tour complet, balle qui traverse) sont de bons sujets de concours.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -152,6 +158,40 @@ Un **pendule balistique** sert à mesurer la vitesse d'une balle. Un bloc de mas
 > **Armement et sécurité**
 >
 > Mesure de la vitesse initiale et de l'impulsion d'un projectile ; la quantité de mouvement transmise est plus informative que l'énergie.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Conserver l'énergie à travers le choc**
+>
+> $\tfrac12mv^2\ne(m+M)gh$ : choc mou. L'énergie de la balle est transformée en chaleur et en déformation.
+>
+> **Oublier la masse de la balle après le choc**
+>
+> Après l'incrustation, la masse en mouvement est $m+M$ (même si $m\ll M$, on la garde dans la formule exacte).
+>
+> **Appliquer $p$ pendant la montée**
+>
+> Pendant la montée, la tension et le poids sont extérieurs : $p$ n'est pas conservée (seule $E_m$ l'est).
+>
+> **Mal lire l'angle**
+>
+> $h=L(1-\cos\theta)$, pas $L\sin\theta$ : $h=0{,}134$ m pour $30^\circ$, alors que $L\sin30^\circ=0{,}5$ m n'est pas la hauteur.
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Démonstration en cours**
+>
+> Avec une balle de fléchette ou de pâte à modeler lancée sur un bloc suspendu à une ficelle, mesurer l'angle avec un rapporteur ; comparer à la vitesse de lancement mesurée à la caméra.
+>
+> **Erreurs de mesure**
+>
+> Faire discuter : quelle incertitude sur $v$ si $\theta$ est mesuré à $\pm1^\circ$ ? (Environ $\pm3~\%$ à $30^\circ$.)
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $V=\sqrt{2gL(1-\cos\theta)}=1{,}62$ m/s ; $v=\dfrac{m+M}mV=326$ m/s ; énergie dissipée $99{,}5~\%$ ; tension juste après le choc $T=(m+M)\Big(g+\dfrac{V^2}L\Big)=25{,}0$ N ; balle qui traverse (sortie à $v/2$) : $V_{\rm bloc}=\dfrac{m(v-v_s)}M$ ; tour complet : fil $V\ge\sqrt{5gL}$, soit $v\ge1408$ m/s ; tige rigide $V\ge2\sqrt{gL}$, soit $v\ge1259$ m/s.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Tension juste après le choc

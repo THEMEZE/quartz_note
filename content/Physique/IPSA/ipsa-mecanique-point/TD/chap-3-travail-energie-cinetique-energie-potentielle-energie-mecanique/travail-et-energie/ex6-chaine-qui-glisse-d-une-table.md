@@ -5,7 +5,7 @@ tags:
   - chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td5_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 6. (*) Chaîne qui glisse d'une table *(facultatif)*
 
@@ -41,6 +41,12 @@ Une chaîne homogène, flexible et inextensible, de longueur $L=1{,}00$ m et de 
 > **Appliquer l'énergie à un système étendu**
 >
 > Savoir calculer l'énergie potentielle d'une chaîne partiellement suspendue, établir $\dot x(x)$, retrouver l'équation du mouvement par dérivation, la résoudre (exponentielle croissante) et reconnaître un équilibre instable sur le diagramme d'énergie.
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **L'inverse du ressort : une force qui augmente avec le déplacement**
+>
+> Ici $E_p=-\tfrac12\lambda_\ell g\,x^2$ : parabole **inversée**, $x=0$ est un équilibre **instable**. L'équation $\ddot x=+\kappa^2x$ a pour solution $\cosh\kappa t$ et non $\cos\omega t$. À comparer avec l'exercice 3. La question (e) (frottement) fait passer d'un exercice énergétique à un exercice de seuil d'adhérence. Piège à signaler : le **tas** de chaîne, pour lequel les maillons démarrent du repos un à un (choc inélastique entre maillons), ne conserve pas $E_m$ (exercice classique ; voir « aller plus loin »).
 
 
 > [!tip]- 📖 Rappel de cours
@@ -135,6 +141,40 @@ Une chaîne homogène, flexible et inextensible, de longueur $L=1{,}00$ m et de 
 > **Instabilités en physique**
 >
 > Tout équilibre au sommet d'une barrière d'énergie potentielle : croissance exponentielle des perturbations ($\mathrm e^{\kappa t}$), même structure que l'instabilité de Rayleigh--Taylor ou le basculement d'un crayon.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Utiliser la masse totale pour le poids moteur**
+>
+> La force motrice est le poids de la seule partie pendante, $\lambda_\ell xg=\dfrac xLMg$, mais l'inertie est celle de **toute** la chaîne, $M$.
+>
+> **Se tromper de centre de masse**
+>
+> Le centre de masse de la partie pendante est à $x/2$ sous la table, d'où le facteur $\tfrac12$ dans $E_p$.
+>
+> **Penser que la chaîne oscille**
+>
+> Le signe de $\ddot x$ est **positif** : accélération croissante avec $x$, pas d'oscillation, croissance exponentielle $\cosh$.
+>
+> **Chaîne en tas**
+>
+> Si la chaîne est empilée sur la table (non tendue), les maillons partent un par un du repos : il y a des chocs inélastiques et $E_m$ n'est **pas** conservée (la moitié de l'énergie est dissipée).
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Prédire le sens de la concavité**
+>
+> Demander : l'accélération augmente ou diminue au cours de la chute ? (Elle augmente : plus la chaîne pend, plus la force motrice est grande.)
+>
+> **Expérience : chaîne de vélo sur le bord d'une table**
+>
+> Poser une chaîne et mesurer la longueur minimale pendante pour qu'elle démarre : $x_0=\mu L/(1+\mu)$ avec $\mu$ le coefficient d'adhérence.
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $E_p=-\dfrac{Mg}{2L}x^2$ ; $\dot x^2=\dfrac gL\,(x^2-x_0^2)$ ; $\ddot x=\dfrac gL\,x$ ; $x(t)=x_0\cosh\sqrt{g/L}\,t$ ; $t_f=\sqrt{L/g}\operatorname{arcosh}(L/x_0)=0{,}956$ s ; $v_f=\sqrt{g(L^2-x_0^2)/L}=3{,}12$ m/s ; avec frottement : seuil $x_0\ge\mu L/(1+\mu)$ ; $x(t)=x_e+(x_0-x_e)\cosh\big(\sqrt{(1+\mu)g/L}\,t\big)$, $x_e=\mu L/(1+\mu)$.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Chaîne en tas

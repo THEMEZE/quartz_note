@@ -5,7 +5,7 @@ tags:
   - chap-4-quantite-de-mouvement-systemes-de-points-collisions
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td6_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 6. (*) Balle rebondissante et coefficient de restitution *(facultatif)*
 
@@ -41,6 +41,12 @@ Une balle est lâchée sans vitesse initiale d'une hauteur $h_0=1{,}00$ m au-des
 > **Décrire une suite de rebonds par un modèle**
 >
 > Savoir exprimer hauteurs, vitesses et durées des rebonds successifs, sommer une série géométrique pour obtenir une durée et une distance totales, traiter un rebond oblique et un rebond sur une paroi en mouvement (raquette).
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Un problème de suites qui a un sens physique**
+>
+> Résultats surprenants : les rebonds s'accumulent en un **temps fini** ($t_{\rm tot}=t_0\dfrac{1+e}{1-e}=4{,}06$ s) alors qu'il y a une infinité de rebonds (paradoxe de Zénon mécanique). Le rebond oblique ($\tan\theta'=\tan\theta/e$ : la balle repart **plus rasante**) et la raquette ($v'=ev+(1+e)V$) sont des applications directes du coefficient de restitution. Bon exercice de rédaction mathématique : montrer la récurrence sur $h_n$.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -160,6 +166,44 @@ Une balle est lâchée sans vitesse initiale d'une hauteur $h_0=1{,}00$ m au-des
 > **Matériaux**
 >
 > Le coefficient de restitution dépend du matériau et de la vitesse d'impact (viscoélasticité).
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Hauteur multipliée par $e$ au lieu de $e^2$**
+>
+> La vitesse est multipliée par $e$, la hauteur par $e^2$ (car $h\propto v^2$) : $e=0{,}8\Rightarrow h_1=0{,}64$ m.
+>
+> **Oublier la durée de la première chute**
+>
+> $t_0$ ne se répète pas : la première chute ne fait qu'un aller (pas de montée), les suivantes sont des allers-retours : $2t_0e^n$.
+>
+> **Conclure à une durée infinie**
+>
+> Série infinie ne veut pas dire durée infinie : la série géométrique converge ($q=e<1$).
+>
+> **Rebond oblique : conserver l'angle**
+>
+> Avec $e<1$, la balle repart avec un angle plus grand par rapport à la normale : $\tan\theta'=\tan\theta/e>\tan\theta$.
+>
+> **Paroi mobile : oublier $V$**
+>
+> Ne pas se contenter de $v'=ev$ : pour une raquette qui avance, il faut ajouter $(1+e)V$.
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Mesure de $e$ à la maison**
+>
+> Lâcher une balle de $1$ m et mesurer la hauteur du premier rebond : $e=\sqrt{h_1/h_0}$. Avec une balle de tennis $e\approx0{,}75$ ; de basket $\approx0{,}85$ ; de pâte à modeler $0$.
+>
+> **Mesure par le son**
+>
+> Enregistrer le bruit des rebonds avec un smartphone : le rapport entre deux intervalles successifs vaut $e$ ($\tau_{n+1}/\tau_n=e$).
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $h_n=e^{2n}h_0$ ; $\tau_n=2t_0e^n$ ; $t_{\rm tot}=t_0\dfrac{1+e}{1-e}=4{,}06$ s ($t_0=0{,}452$ s) ; distance totale $h_0\dfrac{1+e^2}{1-e^2}=4{,}56$ m ; énergie dissipée par rebond $1-e^2=36~\%$ ; $h_{11}<1$ cm ; rebond oblique : $\tan\theta'=\tan\theta/e$ ; raquette : $v'=ev+(1+e)V=67{,}5$ m/s pour $v=20$, $V=30$ m/s, $e=0{,}75$.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Mesure de $e$ par la durée des rebonds

@@ -5,7 +5,7 @@ tags:
   - chap-4-quantite-de-mouvement-systemes-de-points-collisions
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td6_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 7. (*) Modération des neutrons et chaîne de billes *(facultatif)*
 
@@ -45,6 +45,12 @@ Dans un réacteur nucléaire, les neutrons de fission sont émis avec une énerg
 > **Quantifier un ralentissement par chocs successifs**
 >
 > Savoir exprimer la perte d'énergie d'un choc élastique avec cible immobile, passer à la moyenne sur les angles de diffusion (décrément logarithmique $\xi$), en déduire le nombre de chocs pour ralentir une particule, comparer plusieurs modérateurs et résoudre un problème d'optimisation de masses.
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Un exercice de physique « vraie »**
+>
+> Le raisonnement : (i) choc frontal : le rapport d'énergie est $\alpha=\big(\tfrac{A-1}{A+1}\big)^2$ ; (ii) choc quelconque : dans $\mathcal R^*$ l'énergie finale s'écrit $E'/E=\tfrac12[(1+\alpha)+(1-\alpha)\cos\chi]$, uniformément répartie dans $[\alpha E,E]$ si la diffusion est isotrope ; (iii) $\xi=\langle\ln(E/E')\rangle=1+\dfrac{\alpha\ln\alpha}{1-\alpha}$ ; (iv) $n=\ln(E_0/E_f)/\xi$ chocs. Les valeurs ($18$ chocs pour l'hydrogène, $115$ pour le carbone, plus de $500$ pour le fer) expliquent pourquoi l'eau, le graphite et l'eau lourde sont les modérateurs usuels. L'optimisation de la chaîne de billes (m$_2=\sqrt{m_1m_3}$) est un second bel exemple d'utilisation du résultat de l'exercice 1 ; elle explique l'expérience de la balle de tennis sur le ballon de basket.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -181,6 +187,44 @@ Dans un réacteur nucléaire, les neutrons de fission sont émis avec une énerg
 > **Sport**
 >
 > Balle de tennis sur ballon de basket ; « billes de Newton » en cascade.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Penser qu'un noyau lourd arrête mieux le neutron**
+>
+> Pour $A\gg1$, $\alpha\to1$ : le neutron rebondit presque sans perte, comme une balle de ping-pong sur un mur. Un bon modérateur est **léger**.
+>
+> **Utiliser le choc frontal pour tout**
+>
+> Le choc frontal est le cas le plus efficace, mais rare ; la moyenne sur tous les angles donne $\xi$.
+>
+> **Moyenne arithmétique au lieu de moyenne logarithmique**
+>
+> On moyenne $\ln E$ (la perte relative), pas $E$ : sinon le nombre de chocs est sous-estimé. $\langle E'/E\rangle=\tfrac12(1+\alpha)$ donnerait pour le carbone $n\approx\dfrac{18{,}2}{\ln(1/0{,}858)}\approx119$, proche mais non rigoureux.
+>
+> **Confondre vitesse et énergie**
+>
+> $E'/E=(v'/v)^2$ : le rapport des vitesses est la racine du rapport d'énergie.
+>
+> **Le noyau d'hydrogène (A = 1) : formules singulières**
+>
+> Pour $A=1$, $\alpha=0$ et $\alpha\ln\alpha\to0$ : $\xi=1$ (formule par continuité).
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Expérience : balle de tennis sur ballon de basket**
+>
+> Poser une balle de tennis sur un ballon de basket et lâcher ensemble de $1$ m : la balle s'envole à environ $7$ m (question (h)). Demander la hauteur prévue avant.
+>
+> **Prédire le meilleur modérateur**
+>
+> Poser : « eau, graphite, fer, plomb : classer ». Les étudiants proposent souvent le plomb, « parce qu'il est lourd et dense ». Calculer $\alpha$ pour chacun.
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $\alpha=\Big(\dfrac{A-1}{A+1}\Big)^2$ ; $\xi=1+\dfrac{\alpha\ln\alpha}{1-\alpha}$ ; $n=\dfrac{\ln(E_0/E_f)}\xi$ avec $\ln(E_0/E_f)=18{,}2$ : $A=1$ : $\xi=1$, $n=18$ ; $A=2$ : $\xi=0{,}725$, $n=25$ ; $A=12$ : $\xi=0{,}158$, $n=115$ ; $A=56$ : $\xi=0{,}035$, $n=516$ ; $A=207$ : $\xi=0{,}0096$, $n=1\,890$. Chaîne de billes : $m_2=\sqrt{m_1m_3}$, $\dfrac{v_3}{v_1}=\dfrac{4}{(1+\sqrt{m_3/m_1})^2}$ ; empilement de $N$ billes (raison $q$) : $\Big(\dfrac2{1+q}\Big)^{N-1}$ ; balle de tennis sur ballon de basket : $\approx2{,}65\,v$, soit $h\approx7$ m.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Choc non frontal dans le référentiel du laboratoire

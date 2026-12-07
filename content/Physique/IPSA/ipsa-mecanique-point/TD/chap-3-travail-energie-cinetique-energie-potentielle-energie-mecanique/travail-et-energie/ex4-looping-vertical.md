@@ -5,7 +5,7 @@ tags:
   - chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td5_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 4. Looping vertical
 
@@ -41,6 +41,12 @@ Le wagon d'un manège, de masse $m$ assimilé à un point matériel $M$, est lâ
 > **Combiner énergie et loi de Newton**
 >
 > Savoir obtenir la vitesse par l'énergie, la réaction par la projection normale, puis écrire la condition $N\ge0$ et en déduire une hauteur minimale. Chercher le **point le plus critique** du trajet.
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Le schéma type « énergie pour $v$, Newton pour $N$ »**
+>
+> L'énergie est l'outil rapide pour la vitesse ; la réaction ne se trouve que par Newton. Le résultat $H_{\min}=\tfrac52R$ est un classique à retenir ; l'étude de $N(\theta)$ (questions (i)--(k)) est un complément qui montre que le sommet est le pire point. Il est utile de faire remarquer que $N_{\rm bas}=6mg$ : les occupants subissent $6\,g$ en bas pour $H=H_{\min}$, ce qui est dangereux pour un manège (limite d'environ $4\,g$) : un vrai looping n'est pas circulaire mais en clothoïde pour cette raison.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -169,6 +175,40 @@ Le wagon d'un manège, de masse $m$ assimilé à un point matériel $M$, est lâ
 > **Aéronautique**
 >
 > Looping en avion : le facteur de charge vaut $1+v^2/(gR)$ en bas du looping.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Vitesse au sommet nulle**
+>
+> $v_B=\sqrt{gR}$ est une vitesse minimale, non nulle : le wagon a besoin d'être rapide pour que le poids seul ne suffise pas à le faire quitter la trajectoire circulaire.
+>
+> **Se tromper d'altitude du point $B$**
+>
+> Avec l'origine des altitudes au sol, $z_A=H$ et $z_B=2R$ (la correction papier écrit par erreur « $z_B=H-2R$ » mais utilise ensuite correctement $2R$). La différence d'altitude $z_A-z_B=H-2R$ est ce qui compte pour $v_B$.
+>
+> **Le poids n'est pas toujours opposé à $N$**
+>
+> En $B$ (sommet), poids et réaction pointent **tous deux vers le centre** : $N+mg=mv^2/R$. En un point quelconque, seule la composante radiale du poids intervient.
+>
+> **Condition large ou stricte**
+>
+> On écrit $N\ge0$ : $N=0$ est la limite (contact juste maintenu). L'inégalité large donne $H\ge\tfrac52R$.
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Mesure expérimentale**
+>
+> Avec une bille, mesurer $H_{\min}$ : on trouve $\approx2{,}7R$ au lieu de $2{,}5R$ parce que la bille roule (une partie de l'énergie passe en rotation : $\tfrac12J\omega^2$). Voir l'exercice 5, variante « roulement ».
+>
+> **Question de sécurité**
+>
+> Calculer la force ressentie en bas ($6\,g$) : pourquoi les vrais loopings ne sont pas circulaires ?
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $v_B=\sqrt{2g(H-2R)}$ ; $N_B=m\Big(\dfrac{v_B^2}R-g\Big)$ ; contact en $B\iff v_B\ge\sqrt{gR}\approx13{,}7$ m/s ; $H_{\min}=\tfrac52R=47{,}5$ m ; $N(\theta)=mg\Big(\dfrac{2H}R-2+3\cos\theta\Big)$, minimale au sommet ; $N_{\rm bas}=6mg$ pour $H=\tfrac52R$.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Bille qui roule dans le looping

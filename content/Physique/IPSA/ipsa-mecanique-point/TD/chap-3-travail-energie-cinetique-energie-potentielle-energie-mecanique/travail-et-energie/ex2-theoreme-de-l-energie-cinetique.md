@@ -5,7 +5,7 @@ tags:
   - chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td5_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 2. Théorème de l'énergie cinétique
 
@@ -41,6 +41,12 @@ Le théorème de l'énergie cinétique (TEC) $\Delta E_c=\sum W$ est l'outil cen
 > **Appliquer le TEC et le justifier**
 >
 > Savoir identifier les forces qui travaillent, calculer leurs travaux, en déduire une distance, une vitesse ou le travail d'une force inconnue (frottement) ; savoir démontrer qu'une force est conservative et que $E_m$ se conserve.
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Une même loi, trois usages**
+>
+> (1) **Distance d'arrêt** : $d=\dfrac{mv^2}{2F}$, quadratique en $v$ (insister sur le résultat pour les voitures). (2) **Écart modèle/mesure** : $\Delta E_c=-40$ J mais $W_{\rm poids}=-35{,}3$ J, la différence $-4{,}7$ J est le travail des frottements de l'air (esprit critique, comme la navette du TD4). (3) **Démonstration de la conservation de $E_m$** à partir du TEC, étape à connaître par c{\oe}ur.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -171,6 +177,40 @@ Le théorème de l'énergie cinétique (TEC) $\Delta E_c=\sum W$ est l'outil cen
 > **Biomécanique**
 >
 > Saut du kangourou : stockage d'énergie élastique dans les tendons, rendement mécanique élevé. L'estimation $v_0=\sqrt{2gh}$ ignore l'énergie fournie pendant la phase d'appui.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Confondre force et énergie : $d\propto v^2$**
+>
+> Doubler la vitesse multiplie la distance d'arrêt par $4$ à force de freinage donnée. C'est un résultat de sécurité routière à connaître.
+>
+> **Oublier de convertir la masse**
+>
+> $450$ g $=0{,}450$ kg ; $12$ t $=1{,}2\times10^4$ kg. Les unités SI avant tout calcul.
+>
+> **Comparer $\Delta E_c$ et $W_{\rm poids}$ sans réfléchir**
+>
+> Les deux valeurs sont égales **seulement** si le poids est la seule force qui travaille. Un écart signale une force non conservative (frottement de l'air).
+>
+> **Utiliser $E_m$ conservée sans le justifier**
+>
+> Une réponse complète écrit : « les seules forces sont le poids (conservatif) donc $\Delta E_m=0$ » ; dans le cas du kangourou, on néglige l'air et on étudie la phase de vol.
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Distance de freinage en voiture**
+>
+> Demander l'ordre de grandeur de la distance pour s'arrêter à $50$ puis $100$ km/h avec $a\approx8~\mathrm{m\,s^{-2}}$ ($12$ m et $48$ m) : même méthode.
+>
+> **Compléter l'expérience avec un smartphone**
+>
+> Lancer une balle vers le haut et mesurer la hauteur et le temps de vol : comparer $h_{\max}$ à $v_0^2/(2g)$ pour estimer les frottements.
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> 1/ $d=\dfrac{mv^2}{2F}$ : penalty $0{,}59$ m ; luge $2{,}5$ m ; camion $7{,}0$ km ; Ferrari $5{,}3$ km. 2/ $\Delta E_c=-40$ J ; $W_{\rm poids}=-35{,}3$ J ; frottements $-4{,}7$ J. 3/ $E_p=mgz$ ; $v_0=\sqrt{2gh}\approx11{,}7~\mathrm{m/s}\approx42$ km/h.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Estimation de la force de frottement moyenne

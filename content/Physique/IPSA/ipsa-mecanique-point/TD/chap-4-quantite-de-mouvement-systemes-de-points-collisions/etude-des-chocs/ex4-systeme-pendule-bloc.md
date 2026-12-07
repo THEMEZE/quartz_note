@@ -5,7 +5,7 @@ tags:
   - chap-4-quantite-de-mouvement-systemes-de-points-collisions
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td6_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 4. (*) Système pendule-bloc
 
@@ -41,6 +41,12 @@ Une boule de masse $m=500$ g est retenue par une corde de longueur $R=1{,}80$ m.
 > **Enchaîner trois phases avec les bons théorèmes**
 >
 > Savoir utiliser **l'énergie** avant le choc (chute du pendule), la **quantité de mouvement et l'énergie** pendant le choc (élastique), puis de nouveau **l'énergie ou Newton** après (remontée, frottement sur le bloc).
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **L'exercice qui sépare les trois outils**
+>
+> Phase 1 : $E_m$ conservée (pas $p$ : la tension et le poids sont extérieurs). Phase 2 : $p$ et $E_c$ conservées (choc bref). Phase 3 : $E_m$ conservée pour la boule, TEC avec frottement pour le bloc ($p$ n'est **pas** conservée pendant le glissement). Joli résultat : avec $M=3m$, la boule repart à $\tfrac12v$ en sens inverse et monte à $h=R/4$ ; le bloc part à $\tfrac12v$ et parcourt $d=R/(4\mu_c)$ (indépendant de $m$ et $g$).
 
 
 > [!tip]- 📖 Rappel de cours
@@ -162,6 +168,44 @@ Une boule de masse $m=500$ g est retenue par une corde de longueur $R=1{,}80$ m.
 > **Sécurité des structures**
 >
 > Essais de choc de type Charpy : un pendule frappe un échantillon ; l'énergie absorbée se déduit de la différence de hauteur avant/après.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Appliquer $E_m$ à travers le choc**
+>
+> Pour un choc élastique, $E_c$ totale est conservée, mais l'énergie mécanique de la **boule seule** ne l'est pas : $E_m$ est transférée au bloc.
+>
+> **Appliquer $p$ à travers la phase de glissement**
+>
+> Le frottement du plan est extérieur et non négligeable pendant la durée du glissement : $p$ du bloc n'est pas conservée. TEC.
+>
+> **Oublier que la boule rebondit**
+>
+> Comme $m<M$, $v'<0$ : la boule repart en arrière (rebond). Elle remonte jusqu'à $h=\dfrac{v'^2}{2g}$ de l'autre côté du plan vertical.
+>
+> **Tension du fil pendant le choc**
+>
+> La tension est verticale, le choc horizontal : elle n'a pas de composante horizontale ; pas d'impulsion horizontale.
+>
+> **Confondre $h$ et l'angle**
+>
+> $h=R(1-\cos\theta_1)$ : $\cos\theta_1=1-h/R=0{,}75$, soit $\theta_1=41{,}4^\circ$.
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Prédire avant de calculer**
+>
+> Demander : « la boule rebondit-elle ? jusqu'à quelle hauteur ? Le bloc va-t-il plus loin si $M$ est plus grande ? » (Non : il va moins loin quand $M$ augmente car $w'=2mv/(m+M)$ diminue.)
+>
+> **Mesurer sur le terrain**
+>
+> Faire l'expérience avec une boule de pétanque et un bloc ; mesurer $h$ et $d$ ; la différence avec la théorie donne un coefficient de restitution $e<1$.
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $v=\sqrt{2gR}=5{,}94$ m/s ; $v'=\dfrac{m-M}{m+M}v=-2{,}97$ m/s, $w'=\dfrac{2m}{m+M}v=+2{,}97$ m/s ; $h=\dfrac{v'^2}{2g}=\dfrac R4=0{,}45$ m ; $a=-\mu_cg=-0{,}981~\mathrm{m\,s^{-2}}$ ; $d=\dfrac{w'^2}{2\mu_cg}=\dfrac R{4\mu_c}=4{,}5$ m.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Deuxième choc

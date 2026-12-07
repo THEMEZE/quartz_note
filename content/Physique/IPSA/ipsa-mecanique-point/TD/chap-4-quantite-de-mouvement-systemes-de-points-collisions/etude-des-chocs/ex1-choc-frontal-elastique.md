@@ -5,7 +5,7 @@ tags:
   - chap-4-quantite-de-mouvement-systemes-de-points-collisions
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td6_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 1. Choc frontal élastique
 
@@ -41,6 +41,12 @@ Collision frontale **élastique** entre deux billes de masses $m_1$ et $m_2$, as
 > **Établir les vitesses après un choc élastique frontal**
 >
 > Savoir écrire les deux lois de conservation, les combiner (identité remarquable) pour obtenir $v_1+v_1'=v_2+v_2'$, résoudre le système et discuter les cas limites ($m_1=m_2$, $m_1\gg m_2$, $m_1\ll m_2$).
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Le résultat de référence**
+>
+> Établir et retenir $v_1'=\dfrac{(m_1-m_2)v_1+2m_2v_2}{m_1+m_2}$, $v_2'=\dfrac{(m_2-m_1)v_2+2m_1v_1}{m_1+m_2}$. La **astuce clé** : diviser l'équation de $E_c$ par celle de $p$ pour obtenir **une équation linéaire** $v_1+v_1'=v_2+v_2'$ (conservation de la vitesse relative au signe près). Les cas limites ont chacun un nom : « pétanque » ($m_1=m_2$), « service au tennis » ($m_1\gg m_2$), « rebond sur un mur » ($m_1\ll m_2$). Dans l'énoncé du poly, il faut lire $m_2/m_1\ll1$ pour l'approximation de la question (f) (la correction signale cette coquille).
 
 
 > [!tip]- 📖 Rappel de cours
@@ -147,6 +153,40 @@ Collision frontale **élastique** entre deux billes de masses $m_1$ et $m_2$, as
 > **Physique des gaz**
 >
 > Collisions élastiques entre molécules : équilibre thermique, distribution de Maxwell, libre parcours moyen.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Résoudre sans l'astuce : calcul quadratique**
+>
+> Résoudre le système $p+E_c$ directement conduit à une équation du second degré avec la solution triviale $v_1'=v_1$ (pas de choc). L'identité remarquable évite ce piège.
+>
+> **Signes des vitesses**
+>
+> Les composantes sont **algébriques** : si les billes se rapprochent l'une de l'autre, $v_1>0$ et $v_2<0$ (axe orienté vers la droite).
+>
+> **Confondre « $m_1\gg m_2$ » avec « $m_2/m_1\gg1$ »**
+>
+> Poser $\epsilon=m_2/m_1$ pour $m_1\gg m_2$, et $\epsilon=m_1/m_2$ pour $m_1\ll m_2$ : le petit paramètre est toujours le rapport masse légère / masse lourde.
+>
+> **Bille légère qui rebondit « sans perdre de vitesse »**
+>
+> Pour $m_1\ll m_2$, $v_1'\approx-v_1$ : la vitesse est inversée en norme conservée, mais l'impulsion transmise au mur vaut $2m_1v_1\ne0$.
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Pendule de Newton**
+>
+> Deux billes lancées contre trois : pourquoi deux billes repartent plutôt qu'une bille à vitesse double ? (Il faut **à la fois** $p$ et $E_c$ conservées.)
+>
+> **Prédire avant de calculer**
+>
+> Une balle de ping-pong frappe une boule de bowling immobile : que fait-elle ? Une boule de bowling frappe une balle de ping-pong immobile ?
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $m_2$ au repos : $v_1'=\dfrac{m_1-m_2}{m_1+m_2}v_1$, $v_2'=\dfrac{2m_1}{m_1+m_2}v_1$. $m_1=m_2$ : $v_1'=0$, $v_2'=v_1$. $m_1\gg m_2$ : $v_1'\approx v_1$, $v_2'\approx2v_1$. $m_1\ll m_2$ : $v_1'\approx-v_1$, $v_2'\approx0$.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Dans le référentiel du centre de masse

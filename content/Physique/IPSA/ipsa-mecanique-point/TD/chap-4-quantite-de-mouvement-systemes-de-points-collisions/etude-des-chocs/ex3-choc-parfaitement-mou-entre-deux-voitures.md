@@ -5,7 +5,7 @@ tags:
   - chap-4-quantite-de-mouvement-systemes-de-points-collisions
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td6_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 3. Choc parfaitement mou entre deux voitures
 
@@ -37,6 +37,12 @@ Pendant un crash test, deux voitures sont lancées l'une contre l'autre dans un 
 > **Résoudre un choc mou à deux dimensions et bilan d'énergie**
 >
 > Savoir projeter, calculer norme et direction de $\vec V$, calculer l'énergie perdue (par $E_c$ avant/après et par la formule $\tfrac12\mu_rv_{\rm rel}^2$) et comparer à une situation frontale.
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Une formule, deux vérifications**
+>
+> La perte d'énergie se calcule deux fois : directement ($E_{c,i}-E_{c,f}=80{,}4$ kJ) et par $\tfrac12\mu_rv_{\rm rel}^2=\tfrac12\cdot321{,}4\cdot(20^2+10^2)=80{,}4$ kJ : concordance parfaite (excellent contrôle). La comparaison avec le choc **frontal** (mêmes voitures face à face) est parlante : $v_{\rm rel}=30$ m/s, la perte atteint $144{,}6$ kJ soit $99{,}8~\%$ de l'énergie.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -99,6 +105,40 @@ Pendant un crash test, deux voitures sont lancées l'une contre l'autre dans un 
 > **Reconstitution d'accidents**
 >
 > La direction des véhicules après le choc permet de remonter à leurs vitesses avant le choc.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Oublier de convertir km/h en m/s**
+>
+> $72$ km/h $=20$ m/s ; $36$ km/h $=10$ m/s.
+>
+> **Additionner les normes**
+>
+> Les deux vitesses sont perpendiculaires : $V\ne\dfrac{m_1v_1+m_2v_2}{m_1+m_2}=11{,}6$ m/s mais $V=9{,}61$ m/s.
+>
+> **Garder $E_c$ conservée**
+>
+> Choc mou : $E_c$ perdue $=80$ kJ (déformation des carrosseries, chaleur).
+>
+> **Se tromper d'angle**
+>
+> $\theta=\arctan(V_y/V_x)=\arctan(6{,}43/7{,}14)=42{,}0^\circ$ avec $Ox$ (et non $\arctan(V_x/V_y)$).
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Demander une prédiction**
+>
+> La voiture la plus lourde impose sa direction : vers quel côté part l'ensemble ? (Plutôt vers $Oy$, direction de la plus lourde $m_2$, mais $v_1>v_2$ rééquilibre : $42^\circ$ de $Ox$.)
+>
+> **Comparer à un choc frontal**
+>
+> Même exercice avec les deux voitures face à face : calculer $V=(500\times20-900\times10)/1400=0{,}71$ m/s et l'énergie dissipée ($99{,}8~\%$).
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $V_x=\dfrac{m_1v_1}{m_1+m_2}=7{,}14$ m/s ; $V_y=\dfrac{m_2v_2}{m_1+m_2}=6{,}43$ m/s ; $V=9{,}61$ m/s ($34{,}6$ km/h) ; $\theta=42{,}0^\circ$ ; $E_{c,i}=145$ kJ, $E_{c,f}=64{,}6$ kJ, perte $80{,}4$ kJ $(55{,}4~\%)$ $=\tfrac12\mu_rv_{\rm rel}^2$.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Choc frontal et choc à $90^\circ$

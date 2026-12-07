@@ -5,7 +5,7 @@ tags:
   - chap-5-cinematique-et-dynamique-dans-des-referentiels-non-galileens
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-5-cinematique-et-dynamique-dans-des-referentiels-non-galileens/composition-du-mouvement-et-changement-de-referentiels/index|⬅ Retour]] · <a href="/pdfs/td7_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td7_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-5-cinematique-et-dynamique-dans-des-referentiels-non-galileens/composition-du-mouvement-et-changement-de-referentiels/index|⬅ Retour]] · <a href="/pdfs/td7_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td7_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td7_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td7_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 3. Vitesse et accélération en coordonnées polaires
 
@@ -47,6 +47,16 @@ Dans un plan fixe $Oxy$, on considère un système d'axes mobiles $OXY$, de mêm
 > Identifier $-r\dot\theta^2$ (centripète d'entraînement), $r\ddot\theta$ (tangentielle d'entraînement), $2\dot r\dot\theta$ (Coriolis), $\ddot r$ (relative).
 
 
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Le cas général dont l'exercice 4 est un cas particulier**
+>
+> Cet exercice **démontre** les formules polaires que les étudiants utilisent sans les justifier ; chaque terme de $\vec a$ en polaire a ici une origine physique : relative, d'entraînement (2 termes), Coriolis. Il prépare les exercices 4 et 6.
+>
+> **Méthode en quatre étapes**
+>
+> (1) Fixer $M$ dans $OXY$ (point coïncidant) $\Rightarrow$ $\vec v_e$, $\vec a_e$ ; (2) libérer $X$ $\Rightarrow$ $\vec v_r,\vec a_r$ ; (3) $\vec a_c$ ; (4) sommer et comparer au calcul direct.
+
+
 > [!tip]- 📖 Rappel de cours
 > **Rotation d'axe fixe non uniforme**
 >
@@ -70,6 +80,87 @@ Dans un plan fixe $Oxy$, on considère un système d'axes mobiles $OXY$, de mêm
 
 > [!tip]- 💡 Coup de pouce
 > (a) $\vec e_X$ est constant dans $OXY$. (b) Fixer $M$ dans $OXY$ : mouvement circulaire de rayon $X$, de vitesse angulaire $\dot\theta$ non constante. (c) $\vec a_c=2\vec\Omega\wedge\vec v_r$ avec $\vec\Omega=\dot\theta\vec e_z$.
+
+
+> [!success]- ✅ Correction
+> (a) $\vec v_r=\dot X\vec e_X$, $\vec a_r=\ddot X\vec e_X$ ; (b) $\vec v_e=X\dot\theta\vec e_Y$, $\vec a_e=-X\dot\theta^2\vec e_X+X\ddot\theta\vec e_Y$ ; (c) $\vec a_c=2\dot\theta\dot X\vec e_Y$ ; (d) $\vec v_a=\dot X\vec e_X+X\dot\theta\vec e_Y$, $\vec a_a=(\ddot X-X\dot\theta^2)\vec e_X+(X\ddot\theta+2\dot X\dot\theta)\vec e_Y$.
+
+
+> [!example]- 📝 Solution détaillée
+> **(a) Mouvement relatif**
+>
+> Dans $OXY$ (repère fixe pour l'observateur relatif), $\vec e_X$ est constant : $\overrightarrow{OM}=X\vec e_X$ donne
+> $$\boxed{\vec v_r=\dot X\,\vec e_X},\qquad\boxed{\vec a_r=\ddot X\,\vec e_X}.$$
+>
+> **(b) Mouvement d'entraînement**
+>
+> Le repère $OXY$ tourne autour de $Oz$ avec $\vec\Omega=\dot\theta\,\vec e_z$ ; $O'=O$ donc $\vec v_{O'}=\vec0$. Pour $M$ pris fixe dans $OXY$ :
+> $$\boxed{\vec v_e=\vec\Omega\wedge\overrightarrow{OM}=\dot\theta X\,\vec e_z\wedge\vec e_X=X\dot\theta\,\vec e_Y}.$$
+> $$\vec a_e=\frac{\mathrm d\vec\Omega}{\mathrm dt}\wedge\overrightarrow{OM}+\vec\Omega\wedge(\vec\Omega\wedge\overrightarrow{OM})=X\ddot\theta\,\vec e_Y+\dot\theta\vec e_z\wedge(X\dot\theta\vec e_Y)=\boxed{X\ddot\theta\,\vec e_Y-X\dot\theta^2\,\vec e_X}.$$
+> Interprétation : composante tangentielle $X\ddot\theta$ (accélération angulaire), composante centripète $-X\dot\theta^2$.
+>
+> **(c) Accélération de Coriolis**
+>
+> $$\vec a_c=2\vec\Omega\wedge\vec v_r=2\dot\theta\vec e_z\wedge\dot X\vec e_X=\boxed{2\dot\theta\dot X\,\vec e_Y}.$$
+> Elle est perpendiculaire à $\vec v_r$ (donc ne travaille pas) et n'existe que si $M$ **se déplace** dans un repère qui **tourne**.
+>
+> **(d) Résultats absolus et vérification**
+>
+> $$\vec v_a=\vec v_r+\vec v_e=\dot X\vec e_X+X\dot\theta\vec e_Y,$$
+> $$\vec a_a=\vec a_r+\vec a_e+\vec a_c=(\ddot X-X\dot\theta^2)\vec e_X+(X\ddot\theta+2\dot X\dot\theta)\vec e_Y.$$
+> C'est exactement la formule polaire avec $r=X$ : **les termes de l'accélération polaire ont chacun un sens physique**. Calcul direct de contrôle : $\overrightarrow{OM}=X\vec e_X$, $\vec v=\dot X\vec e_X+X\dot\theta\vec e_Y$ (en utilisant $\dot{\vec e}_X=\dot\theta\vec e_Y$), $\vec a=\ddot X\vec e_X+\dot X\dot\theta\vec e_Y+\dot X\dot\theta\vec e_Y+X\ddot\theta\vec e_Y-X\dot\theta^2\vec e_X$ $\surd$.
+
+
+> [!note]- 🔗 Liens avec d'autres disciplines
+> **Astronomie**
+>
+> Mouvement orbital en coordonnées polaires, loi des aires (Kepler).
+>
+> **Robotique**
+>
+> Bras articulés (coordonnées cylindriques/polaires), effet Coriolis sur le bras.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Oublier $X\ddot\theta$ dans $\vec a_e$**
+>
+> Si $\dot\theta$ n'est pas constant, il y a un terme d'accélération tangentielle d'entraînement $X\ddot\theta\vec e_Y$.
+>
+> **Oublier Coriolis**
+>
+> $\vec a_c=2\dot\theta\dot X\,\vec e_Y\ne\vec0$ dès que $M$ se déplace sur $OX$ ($\dot X\ne0$) et que $\mathcal R'$ tourne.
+>
+> **Oublier que $\vec e_X$ dépend du temps**
+>
+> Dériver $X\vec e_X$ comme si $\vec e_X$ était constant donne $\dot X\vec e_X$ seulement : faux dans $Oxy$.
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Calcul direct pour vérifier**
+>
+> Demander à la classe de dériver $\overrightarrow{OM}=X\cos\theta\,\vec e_x+X\sin\theta\,\vec e_y$ deux fois dans $Oxy$ : on retrouve $\vec a_a$ (lourd mais instructif).
+>
+> **Interprétation physique**
+>
+> Pour un point immobile sur l'axe ($\dot X=0$) tournant à $\dot\theta$ constant : accélération centripète pure $-X\dot\theta^2\vec e_X$. Pour un point sur un rayon qui s'éloigne à $\dot X=v_0$ avec $\dot\theta=\omega$ : le terme $2v_0\omega$ est Coriolis.
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $\vec v_r=\dot X\vec e_X$, $\vec a_r=\ddot X\vec e_X$ ; $\vec v_e=X\dot\theta\vec e_Y$, $\vec a_e=-X\dot\theta^2\vec e_X+X\ddot\theta\vec e_Y$ ; $\vec a_c=2\dot X\dot\theta\vec e_Y$ ; $\vec v_a=\dot X\vec e_X+X\dot\theta\vec e_Y$ ; $\vec a_a=(\ddot X-X\dot\theta^2)\vec e_X+(X\ddot\theta+2\dot X\dot\theta)\vec e_Y$ (formule polaire).
+
+
+> [!question]- 🔭 Aller plus loin — CPGE : Mouvement à force centrale
+> Pour une force centrale ($a_Y=0$), montrer que $X^2\dot\theta=C$ (loi des aires) : $\dfrac{1}{X}\dfrac{\mathrm d}{\mathrm dt}(X^2\dot\theta)=X\ddot\theta+2\dot X\dot\theta=0$. Interpréter chaque terme.
+
+
+> [!question]- 🔭 Aller plus loin — Licence : Passage à la base de Frenet
+> Relier les composantes polaires aux composantes tangentielle et normale ($a_t=\dot v$, $a_n=v^2/\rho$) pour une spirale d'Archimède $X=v_0t$, $\theta=\omega t$ ; calculer le rayon de courbure.
+
+
+> [!question]- 🔭 Aller plus loin — Master : Dérivation covariante et symboles de Christoffel
+> Retrouver $\vec a$ en polaire par la dérivation covariante et les symboles de Christoffel $\Gamma^r_{\theta\theta}=-r$, $\Gamma^\theta_{r\theta}=1/r$.
 
 
 > [!note] 🔗 Voir aussi

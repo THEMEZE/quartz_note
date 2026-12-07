@@ -5,7 +5,7 @@ tags:
   - chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td5_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 7. (*) Puits de potentiel de Lennard-Jones *(facultatif)*
 
@@ -47,6 +47,12 @@ où $r$ est la distance entre les centres, $\varepsilon>0$ la profondeur du puit
 > **Exploiter un potentiel réel**
 >
 > Savoir tracer et analyser un potentiel, trouver l'équilibre, la profondeur, la force maximale, la raideur effective et la période des petites oscillations, déterminer les points de rebroussement pour une énergie donnée et distinguer états liés et états de diffusion.
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Un modèle réel, des questions rigoureuses**
+>
+> L'exercice est calculatoire mais propre : tout se simplifie avec la variable $x=(\sigma/r)^6$ (les deux termes deviennent $4\varepsilon(x^2-x)$). Les points de rebroussement s'obtiennent par une équation du second degré en $x$, d'où $r_\pm=\sigma\Big[\tfrac12\big(1\pm\sqrt{1+E/\varepsilon}\big)\Big]^{-1/6}$ (**très élégant**). Points d'attention : (i) $E_p''$ est **positive** en $r_{\rm eq}$, (ii) la force n'est pas maximale en $r_{\rm eq}$ (où elle est nulle) mais au point d'inflexion $r_i=(26/7)^{1/6}\sigma$ ; (iii) la dissociation exige l'énergie $\varepsilon$ (classique), ordre de grandeur $T\approx120$ K : l'argon est liquide à $87$ K.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -154,6 +160,44 @@ où $r$ est la distance entre les centres, $\varepsilon>0$ la profondeur du puit
 > **Science des matériaux**
 >
 > Raideur d'un solide : le module d'Young s'exprime avec $k_{\rm eff}/a$ ($a$ distance interatomique).
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Confondre $E_p=0$ et équilibre**
+>
+> $E_p(\sigma)=0$ (à $r=\sigma$ le potentiel s'annule) mais l'équilibre est en $r_{\rm eq}=2^{1/6}\sigma\approx1{,}122\,\sigma$, où $E_p=-\varepsilon$.
+>
+> **Force maximale en $r_{\rm eq}$**
+>
+> Au minimum du potentiel la force est **nulle**. La force attractive maximale est en $r_i=(26/7)^{1/6}\sigma$, point d'inflexion ($E_p''=0$).
+>
+> **Oublier la masse réduite**
+>
+> Pour deux atomes identiques la masse effective est $m/2$ : la période est plus courte ($1{,}26$ ps) que celle d'un atome oscillant dans un puits fixe ($1{,}79$ ps).
+>
+> **Valeur de $k_{\rm eff}$ : oublier le facteur $2^{1/3}$**
+>
+> $k_{\rm eff}=\dfrac{72\varepsilon}{r_{\rm eq}^2}=\dfrac{72\,\varepsilon}{2^{1/3}\sigma^2}\approx57{,}1\,\dfrac\varepsilon{\sigma^2}$.
+>
+> **Mouvement symétrique ?**
+>
+> Le puits est asymétrique (mur raide à gauche, flanc doux à droite) : les rebroussements ne sont pas symétriques par rapport à $r_{\rm eq}$ ; la valeur moyenne de $r$ augmente avec l'énergie (dilatation thermique).
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Tracer le potentiel avec Python**
+>
+> Tracer $E_p/\varepsilon$ en fonction de $r/\sigma$ pour $r\in[0{,}9;\,3]\sigma$ avec les droites $E_m=-0{,}5\varepsilon$ et $E_m=+\varepsilon$ ; lire les rebroussements, comparer aux formules.
+>
+> **Comparer à la thermodynamique**
+>
+> L'énergie $\varepsilon\approx10$ meV est de l'ordre de $k_BT$ à $120$ K : à $300$ K les atomes d'argon ne sont plus liés (gaz).
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $r_{\rm eq}=2^{1/6}\sigma$, $E_p(r_{\rm eq})=-\varepsilon$ ; $F_{\max}^{\rm attr}=2{,}40\,\varepsilon/\sigma$ en $r_i=(26/7)^{1/6}\sigma=1{,}244\sigma$ ; $k_{\rm eff}=57{,}1\,\varepsilon/\sigma^2$ ; argon : $T_0\approx1{,}26$ ps ($f\approx0{,}79$ THz) ; rebroussements $r_\pm=\sigma\big[\tfrac12(1\pm\sqrt{1+E/\varepsilon})\big]^{-1/6}$ ; $E=-\varepsilon/2$ : $r_-=1{,}027\sigma$, $r_+=1{,}377\sigma$.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Anharmonicité et dilatation

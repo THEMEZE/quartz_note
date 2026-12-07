@@ -5,7 +5,7 @@ tags:
   - chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td5_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 5. (*) Bille sur une sphère : angle de décollage *(facultatif)*
 
@@ -49,6 +49,16 @@ Une petite bille de masse $m$, assimilée à un point matériel, est posée au s
 > **Aborder le formalisme de Lagrange (niveau licence)**
 >
 > Savoir écrire $L=T-V$ en coordonnées polaires, imposer la liaison $r=R$ avec un multiplicateur, et reconnaître que le multiplicateur est la réaction normale.
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Un résultat qui frappe : $\cos\theta_d=2/3$**
+>
+> Le décollage a lieu à la hauteur $\tfrac23R$ au-dessus du centre, soit à $\tfrac13R$ sous le sommet, **quelle que soit la masse et quel que soit le rayon**. Le résultat est un classique de concours. L'exercice reprend le schéma de l'exercice 4 (énergie pour $v$, Newton pour $N$) avec un contact sur la face **extérieure** : le poids tend à décoller la bille de la sphère (contrairement au looping). Trois niveaux : (i) questions (a)--(d) glissement pur ; (ii) (e)--(g) variantes (vitesse initiale, trajectoire après décollage) ; (iii) (h)--(k) roulement et adhérence limitée, Lagrange. Question (j) : **avec adhérence finie, la bille qui roule glisse avant de décoller** (le rapport $f/N$ diverge quand $N\to0$), résultat contre-intuitif que peu d'étudiants anticipent.
+>
+> **Pont vers la mécanique analytique**
+>
+> Avec $L=\tfrac12m(\dot r^2+r^2\dot\theta^2)-mgr\cos\theta$ et la liaison $f=r-R=0$, l'équation radiale d'Euler--Lagrange avec multiplicateur donne $\lambda=N$ : les **forces de liaison** apparaissent explicitement. Les étudiants de CPGE peuvent sauter la question (k).
 
 
 > [!tip]- 📖 Rappel de cours
@@ -242,6 +252,48 @@ Une petite bille de masse $m$, assimilée à un point matériel, est posée au s
 > **Astrophysique**
 >
 > Détachement d'une particule de la surface d'un corps en rotation rapide (équateur : $\omega^2R=g$).
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Confondre « sommet » et « décollage »**
+>
+> La bille ne quitte pas la sphère au sommet : elle n'y a pas de vitesse. Le décollage est à $\theta_d\approx48{,}2^\circ$.
+>
+> **Mauvais signe dans l'équation radiale**
+>
+> Contact extérieur : $mg\cos\theta-N=mv^2/R$ (le poids **aide** le centripète). À l'intérieur d'un cercle (looping) c'est $N-mg\cos\theta=mv^2/R$. Vérifier avec $\theta=0$ au repos : $N=mg$.
+>
+> **Prendre la hauteur de chute depuis le centre**
+>
+> La dénivelée entre le sommet et le point $\theta$ est $R(1-\cos\theta)$, et non $R\cos\theta$.
+>
+> **Oublier que la trajectoire après décollage est une parabole**
+>
+> Après $\theta_d$ le mouvement n'est plus circulaire ; la vitesse initiale est tangente au cercle ($v\,\vec e_\theta$), pas horizontale.
+>
+> **Roulement : ajouter $\tfrac12J\omega^2$ et garder $\cos\theta=2/3$**
+>
+> L'énergie de rotation change la relation $v(\theta)$ : $\cos\theta_d=10/17$ pour une bille pleine qui roule.
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Prédire avant de calculer**
+>
+> Demander à main levée : décolle-t-elle à $15^\circ$, $30^\circ$, $45^\circ$, $60^\circ$, $90^\circ$ ? La plupart des étudiants citent $60^\circ$ ou $90^\circ$.
+>
+> **Expérience : bille sur un ballon de basket**
+>
+> Poser une bille sur un ballon, filmer, mesurer l'angle de décollage (il est plus faible que $48^\circ$ car la bille roule ou glisse avec frottement). Comparer avec $\arccos(2/3)$ et $\arccos(10/17)$.
+>
+> **Lien avec le looping**
+>
+> Même équation, mais un **contact unilatéral extérieur**. Demander : « dans quel cas $N$ augmente-t-elle avec la vitesse ? » (intérieur du cercle : $N$ augmente ; extérieur : $N$ diminue).
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $v^2=2gR(1-\cos\theta)$ ; $N=mg(3\cos\theta-2)$ ; $\cos\theta_d=\tfrac23$, $\theta_d=48{,}19^\circ$, $z_d=\tfrac23R$, $v_d=\sqrt{2gR/3}=3{,}62$ m/s pour $R=2$ m ; avec $v_0$ au sommet : $\cos\theta_d=\tfrac23+\dfrac{v_0^2}{3gR}$ (décollage immédiat si $v_0^2\ge gR$) ; impact au sol à $x\approx1{,}46R$ de l'axe avec $v=\sqrt{4gR}=8{,}86$ m/s ; bille qui roule : $\cos\theta_d=\tfrac{10}{17}$, $\theta_d=53{,}97^\circ$ ; $f/N=\dfrac{2\sin\theta}{17\cos\theta-10}$.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Bille qui roule et arrive à un rebord

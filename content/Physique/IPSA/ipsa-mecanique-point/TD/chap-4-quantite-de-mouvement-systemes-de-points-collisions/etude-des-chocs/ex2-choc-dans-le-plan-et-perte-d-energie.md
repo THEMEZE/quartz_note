@@ -5,7 +5,7 @@ tags:
   - chap-4-quantite-de-mouvement-systemes-de-points-collisions
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-4-quantite-de-mouvement-systemes-de-points-collisions/etude-des-chocs/index|⬅ Retour]] · <a href="/pdfs/td6_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td6_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td6_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td6_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 2. Choc dans le plan et perte d'énergie
 
@@ -41,6 +41,12 @@ Deux boules identiques $A$ et $B$, de masse $m$, sont mobiles sans frottement su
 > **Résoudre un choc plan à partir des angles**
 >
 > Savoir projeter la conservation de $\vec p$, résoudre pour les deux normes, calculer l'énergie avant/après pour identifier la nature du choc, et démontrer le résultat de l'angle droit pour deux masses identiques.
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Deux inconnues, deux équations**
+>
+> Les deux angles sont donnés : $p$ suffit pour les deux normes ; la nature du choc est ensuite une **conséquence**, non une hypothèse. La question (f) est un résultat remarquable de billard : $\vec v_A=\vec v_A'+\vec v_B'$ et $v_A^2=v_A'^2+v_B'^2$ (choc élastique) donnent $\vec v_A'\cdot\vec v_B'=0$. La réciproque est vraie pour deux masses identiques. Ici, $30^\circ+45^\circ=75^\circ<90^\circ$ : le choc est inélastique, il reste $80{,}4~\%$ de l'énergie.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -132,6 +138,40 @@ Deux boules identiques $A$ et $B$, de masse $m$, sont mobiles sans frottement su
 > **Physique des particules**
 >
 > Diffusion de particules ; un angle de $90^\circ$ est un test de non-relativisme (aux hautes vitesses l'angle entre deux particules identiques est inférieur à $90^\circ$).
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Signe de la composante $y$ pour $B$**
+>
+> Les deux billes partent de part et d'autre de la direction incidente : si $A$ est déviée vers $+y$, $B$ est déviée vers $-y$ ($p_{B,y}'=-mv_B'\sin45^\circ$). Sans ce signe, la conservation de $p_y=0$ ne peut pas être satisfaite.
+>
+> **Conclure « élastique » parce que $p$ est conservée**
+>
+> La conservation de $\vec p$ est vraie pour **tout** choc (pseudo-isolé). Seule $E_c$ permet de distinguer élastique et inélastique.
+>
+> **Oublier les deux composantes**
+>
+> Ne pas additionner les normes des vitesses : $v_A\ne v_A'+v_B'$ ; seul $\vec v_A=\vec v_A'+\vec v_B'$ est vrai, vectoriellement.
+>
+> **Sommes d'angles**
+>
+> Les angles sont mesurés par rapport à la trajectoire incidente ; l'angle entre les deux trajectoires **finales** vaut $30^\circ+45^\circ=75^\circ$ (et non $15^\circ$).
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Billard**
+>
+> Sur une table de billard, une bille en percute une autre sans effet : les trajectoires sont perpendiculaires (si le choc est quasi élastique). Demander de mesurer l'angle.
+>
+> **Variante : angle de $B$ imposé à $60^\circ$**
+>
+> Pour $\theta_A=30^\circ$ et $\theta_B=60^\circ$ (somme $90^\circ$) : $v_A'=v\cos30^\circ=3{,}46$ m/s et $v_B'=v\sin30^\circ=2$ m/s, énergie conservée. Faire vérifier.
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $v_A'=\dfrac{2v_A}{1+\sqrt3}=2{,}93$ m/s ; $v_B'=\dfrac{\sqrt2v_A}{1+\sqrt3}=2{,}07$ m/s ; $\dfrac{E_c'}{E_c}=\dfrac6{(1+\sqrt3)^2}=0{,}804$ : choc partiellement élastique, $19{,}6~\%$ de l'énergie dissipée ; somme des angles $=90^\circ\Rightarrow$ choc élastique.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Billes de masses différentes

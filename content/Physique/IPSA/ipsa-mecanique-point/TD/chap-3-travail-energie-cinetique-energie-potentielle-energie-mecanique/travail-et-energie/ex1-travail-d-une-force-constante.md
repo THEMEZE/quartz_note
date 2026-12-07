@@ -5,7 +5,7 @@ tags:
   - chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td5_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 1. Travail d'une force constante
 
@@ -37,6 +37,12 @@ Cinq petites questions indépendantes qui installent la définition du travail :
 > **Définir et calculer un travail**
 >
 > Savoir écrire $\delta W$ puis $W$ ; savoir commenter le signe ; savoir projeter une force oblique ; savoir calculer un travail avec des vecteurs en composantes ; savoir passer du travail à la puissance.
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Les trois pièges du travail**
+>
+> (i) Le **signe** : $F_x<0$ et $\Delta x<0$ donnent $W>0$ ; (ii) la **projection** : seule la composante parallèle au déplacement travaille (question 2) ; (iii) le travail **minimal** pour soulever est celui qui équilibre le poids, vitesse constante (questions 4 et 5). Les questions 4 et 5 appellent la discussion « le travail du poids vaut $-mgh$, celui de l'opérateur $+mgh$ : somme nulle, $\Delta E_c=0$ ».
 
 
 > [!tip]- 📖 Rappel de cours
@@ -124,6 +130,36 @@ Cinq petites questions indépendantes qui installent la définition du travail :
 > **Physiologie**
 >
 > Rendement musculaire $\approx25~\%$ : un travail mécanique de $1$ J coûte $\approx4$ J au corps.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Oublier le cosinus de l'angle**
+>
+> Pour une force oblique, $W=F\,d\cos\varphi$ et non $F\,d$. La masse du bloc (52 kg dans la question 2) est une donnée inutile : elle ne sert pas pour le travail d'une force imposée.
+>
+> **Sens du déplacement et signe**
+>
+> Déplacement de $x=8$ à $x=3$ : $\Delta x=-5$ m (négatif). Avec $F_x=-12$ N, on trouve $W=(-12)(-5)=+60$ J.
+>
+> **Masse de $105$ g et non $100$ g**
+>
+> $m=0{,}105$ kg, donc $F=mg=1{,}03$ N et $W=1{,}03$ J. Arrondir à $1$ N/$1$ J est un ordre de grandeur, pas la valeur de la correction.
+>
+> **Confondre travail de l'opérateur et travail du poids**
+>
+> Pour soulever à vitesse constante, $W_{\rm op}=+mgh$ et $W_{\rm poids}=-mgh$.
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Demander le signe avant le calcul**
+>
+> Pour chaque question, faire annoncer « moteur, résistant ou nul ? ». C'est le contrôle le plus efficace.
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> (1) $W=+60$ J ; (2) $W=12\times5\times\cos35^\circ\approx49{,}1$ J ; (3) $W=\vec F\cdot\Delta\vec r=6$ J ; (4) $F_{\min}=mg\approx1{,}03$ N, $W=mgh\approx1{,}03$ J ; (5) $\bar P=\dfrac{mgh}{\Delta t}\approx1{,}72$ kW.
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Travail d'une force non constante

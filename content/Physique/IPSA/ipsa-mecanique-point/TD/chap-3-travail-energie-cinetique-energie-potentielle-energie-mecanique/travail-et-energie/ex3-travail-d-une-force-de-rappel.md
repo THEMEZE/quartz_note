@@ -5,7 +5,7 @@ tags:
   - chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/index|⬅ Retour]] · <a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td5_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
 ### Exercice 3. Travail d'une force de rappel
 
@@ -37,6 +37,12 @@ Un cube $M$ de masse $m$, assimilé à un point matériel, est relié à un ress
 > **Travail et énergie d'un ressort**
 >
 > Savoir intégrer le travail de la force de rappel, en déduire $E_p$, écrire $E_m$ et l'utiliser pour trouver une vitesse et une amplitude ; savoir prendre en compte un frottement constant.
+
+
+> [!info]- 🧑‍🏫 Objectifs pédagogiques
+> **Première force non constante**
+>
+> Le travail du ressort ne se calcule plus par $\vec F\cdot\Delta\vec r$ : il faut intégrer $-kx\,\mathrm dx$. Occasion d'introduire la notion de **différentielle exacte**. L'exercice contient trois pièges : (i) le signe de $W_{A\to O}=+\tfrac12ka^2$ (force motrice, on se rapproche de $O$) ; (ii) l'amplitude maximale $x_{\max}=\sqrt{2E_m/k}=5{,}29$ cm (**la correction papier écrit $5{,}3$ cm via une écriture $\sqrt{0{,}28\times10^{-4}}=0{,}53\times10^{-2}$ qui est fausse**, car $2E_m/k=2{,}8\times10^{-3}$ m$^2$ et non $0{,}28\times10^{-4}$ ; le résultat final est correct à l'arrondi) ; (iii) avec le frottement de la question (g), l'énergie cinétique en $O$ peut être négative : le cube s'arrête avant.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -142,6 +148,40 @@ Un cube $M$ de masse $m$, assimilé à un point matériel, est relié à un ress
 > **Physique des matériaux**
 >
 > Loi de Hooke et limite d'élasticité : au-delà, la déformation est plastique et l'énergie dissipée.
+
+
+> [!warning]- 🪤 Écueils classiques
+> **Signe du travail du ressort**
+>
+> De $A$ ($x=a>0$) vers $O$, la force est dirigée vers $-x$ et le déplacement aussi : $W_{A\to O}=+\tfrac12ka^2>0$. En s'éloignant de $O$, $W<0$ (le ressort freine).
+>
+> **Mettre $E_m=\tfrac12mv_A^2$ seulement**
+>
+> En $A$ il y a de l'énergie cinétique $\tfrac12mv_A^2$ **et** de l'énergie élastique $\tfrac12ka^2$. Oublier l'un des deux est l'erreur numéro un.
+>
+> **Unités : cm et cm/s**
+>
+> $v_A=4~\mathrm{cm/s}=0{,}04~\mathrm{m/s}$ ; $a=5~\mathrm{cm}=0{,}05$ m. Les convertir avant le calcul.
+>
+> **Frottement : $\mu$ trop grand**
+>
+> Avec $\mu=0{,}1$, $\mu mg\,a=0{,}29$ J $\gg E_m=0{,}045$ J : le terme sous la racine est négatif, **le cube n'atteint jamais $O$**. Interpréter, ne pas calculer une racine d'un nombre négatif.
+
+
+> [!tip]- 🎙️ Conseils d'animation
+> **Tracer le graphe $E_p(x)$ et $E_m$**
+>
+> Faire tracer la parabole $E_p=\tfrac12kx^2$ et la droite horizontale $E_m$ : les points d'intersection sont les rebroussements $\pm x_{\max}$ ; $E_c=E_m-E_p$ est l'écart vertical.
+>
+> **Adhérence au démarrage**
+>
+> Lorsque le cube est lâché sans vitesse, la force de rappel $ka$ doit dépasser l'adhérence maximale $\mu_smg$ pour qu'il bouge : $\mu_s<ka/(mg)=0{,}027$ ici.
+
+
+> [!success]- 🏁 Bilan pédagogique
+> **Résultats**
+>
+> $W_{A\to O}=\tfrac12ka^2$ ; $E_p=\tfrac12kx^2$ ; $E_m=\tfrac12mv_A^2+\tfrac12ka^2=44{,}8$ mJ ; $v_O=\sqrt{v_A^2+ka^2/m}=0{,}122$ m/s ; $x_{\max}=\sqrt{2E_m/k}=5{,}29$ cm ; avec frottement $v_O=\sqrt{v_A^2+ka^2/m-2\mu ga}$ (existe si $\mu<\mu_c\approx0{,}015$).
 
 
 > [!question]- 🔭 Aller plus loin — CPGE : Oscillateur avec frottement solide : amplitudes successives
