@@ -1,0 +1,16 @@
+---
+title: "Projet Technique et Interfaçage Systèmes (ProTIS) — Systèmes embarqués MBED / STM32"
+tags:
+  - matiere
+---
+
+TP/Projet de systèmes embarqués (ProTIS) : prise en main de Keil uVision, MBED-OS 6 et des cartes Nucléo L476RG / TUNIS, interruptions, traitement du signal embarqué et pilotage de composants de puissance.
+
+## TD
+
+- [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/index|Remise à niveau — Prise en main de Keil uVision, MBED-OS et de la Nucléo L476RG]] (<a href="/pdfs/td01_Protis_enonce.pdf" target="_blank" rel="noopener">Énoncé</a>, <a href="/pdfs/td01_Protis_aides.pdf" target="_blank" rel="noopener">Aides</a>, <a href="/pdfs/td01_Protis_corrige.pdf" target="_blank" rel="noopener">Corrigé</a>, <a href="/pdfs/td01_Protis_fiche.pdf" target="_blank" rel="noopener">Fiche enseignant</a>)
+- [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-a-systemes-embarques-et-interruptions-mesures-de-temps-a-l-oscilloscope/index|Phase 1-A — Systèmes embarqués et interruptions (mesures de temps à l'oscilloscope)]] (<a href="/pdfs/td02_Protis_enonce.pdf" target="_blank" rel="noopener">Énoncé</a>, <a href="/pdfs/td02_Protis_aides.pdf" target="_blank" rel="noopener">Aides</a>, <a href="/pdfs/td02_Protis_corrige.pdf" target="_blank" rel="noopener">Corrigé</a>, <a href="/pdfs/td02_Protis_fiche.pdf" target="_blank" rel="noopener">Fiche enseignant</a>)
+- [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-b-traitement-du-signal-embarque-moyenne-glissante-capteur-analogique/index|Phase 1-B — Traitement du signal embarqué (moyenne glissante, capteur analogique)]] (<a href="/pdfs/td03_Protis_enonce.pdf" target="_blank" rel="noopener">Énoncé</a>, <a href="/pdfs/td03_Protis_aides.pdf" target="_blank" rel="noopener">Aides</a>, <a href="/pdfs/td03_Protis_corrige.pdf" target="_blank" rel="noopener">Corrigé</a>, <a href="/pdfs/td03_Protis_fiche.pdf" target="_blank" rel="noopener">Fiche enseignant</a>)
+- [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-c-pilotage-d-un-composant-de-puissance-moteur-a-courant-continu-ou-bandeau-de-leds-rgb/index|Phase 1-C — Pilotage d'un composant de puissance (moteur à courant continu ou bandeau de LEDs RGB)]] (<a href="/pdfs/td04_Protis_enonce.pdf" target="_blank" rel="noopener">Énoncé</a>, <a href="/pdfs/td04_Protis_aides.pdf" target="_blank" rel="noopener">Aides</a>, <a href="/pdfs/td04_Protis_corrige.pdf" target="_blank" rel="noopener">Corrigé</a>, <a href="/pdfs/td04_Protis_fiche.pdf" target="_blank" rel="noopener">Fiche enseignant</a>)
+- [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-d-premier-systeme-du-capteur-analogique-au-moteur/index|Phase 1-D — Premier système : du capteur analogique au moteur]] (<a href="/pdfs/td05_Protis_enonce.pdf" target="_blank" rel="noopener">Énoncé</a>, <a href="/pdfs/td05_Protis_aides.pdf" target="_blank" rel="noopener">Aides</a>, <a href="/pdfs/td05_Protis_corrige.pdf" target="_blank" rel="noopener">Corrigé</a>, <a href="/pdfs/td05_Protis_fiche.pdf" target="_blank" rel="noopener">Fiche enseignant</a>)
+
