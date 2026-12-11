@@ -5,7 +5,7 @@ tags:
   - chap-2-dynamique-du-point-materiel-lois-de-newton
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-2-dynamique-du-point-materiel-lois-de-newton/lois-de-newton/index|⬅ Retour]] · <a href="/pdfs/td4_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td4_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td4_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td4_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-2-dynamique-du-point-materiel-lois-de-newton/lois-de-newton/index|⬅ Retour]] · <a href="/pdfs/td4_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td4_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
 
 ### Exercice 7. Chute avec frottement fluide : vitesse limite *(facultatif)*
 
@@ -37,12 +37,6 @@ Une bille de masse $m=50$ g est lâchée sans vitesse initiale dans un fluide vi
 > **Résoudre un mouvement à accélération non constante**
 >
 > Savoir établir l'équation différentielle de la vitesse, la résoudre avec la condition initiale, identifier la vitesse limite et le temps caractéristique, intégrer pour obtenir la position, et vérifier les cas limites (temps courts : chute libre ; temps longs : vitesse limite).
-
-
-> [!info]- 🧑‍🏫 Objectifs pédagogiques
-> **Premier mouvement non uniformément accéléré du cours**
->
-> Jusqu'ici l'accélération était constante : ici elle décroît de $g$ à $0$. L'exercice introduit l'équation différentielle, le temps caractéristique $\tau=m/\lambda$ et la vitesse limite $v_\ell=mg/\lambda$ (que l'on peut obtenir **sans résoudre l'équation** en posant $\mathrm dv/\mathrm dt=0$). La question (g) (lancer vers le haut) rend l'exercice difficile : la hauteur maximale se calcule exactement et on vérifie que la limite $\lambda\to0$ redonne $v_0^2/(2g)$ — un bon exemple de test par cas limite.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -77,27 +71,6 @@ Une bille de masse $m=50$ g est lâchée sans vitesse initiale dans un fluide vi
 > Avec $Oz$ descendant : poids $+mg$, frottement $-\lambda v$. La vitesse limite correspond à $\mathrm dv/\mathrm dt=0$. Solution de la forme $v=v_\ell+C\mathrm e^{-t/\tau}$.
 
 
-> [!success]- ✅ Correction
-> $m\dot v+\lambda v=mg$ ; $v_\ell=mg/\lambda\approx0{,}98$ m/s, $\tau=m/\lambda=0{,}10$ s ; $v=v_\ell(1-\mathrm e^{-t/\tau})$.
-
-
-> [!example]- 📝 Solution détaillée
-> **(a) Équation différentielle**
->
-> Système : la bille. Forces : poids $mg\,\vec u_z$, frottement $-\lambda v\,\vec u_z$. Projection de $m\vec a=\sum\vec F$ sur $Oz$ :
-> $$\boxed{m\,\dot v=mg-\lambda v}\iff\dot v+\frac v\tau=g\quad\text{avec}\quad\tau=\frac m\lambda .$$
->
-> **(b) Vitesse limite et temps caractéristique**
->
-> Vitesse limite : $\dot v=0\Rightarrow\boxed{v_\ell=\dfrac{mg}\lambda}=\dfrac{0{,}050\times9{,}81}{0{,}50}\approx\boxed{0{,}98~\mathrm{m/s}}$. Temps caractéristique : $\boxed{\tau=\dfrac m\lambda}=\dfrac{0{,}050}{0{,}50}=\boxed{0{,}10~\text{s}}$. On a $v_\ell=g\tau$ : la bille atteindrait $v_\ell$ en $\tau$ si l'accélération restait égale à $g$.
->
-> **(c) Résolution**
->
-> Solution : $v(t)=v_\ell+C\,\mathrm e^{-t/\tau}$. Condition $v(0)=0\Rightarrow C=-v_\ell$ :
-> $$\boxed{v(t)=v_\ell\big(1-\mathrm e^{-t/\tau}\big)}.$$
-> Courbe : part de $0$ avec la pente $g$ (tangente $v=gt$), croît en concavité vers le bas, tend vers l'asymptote horizontale $v_\ell$. À $t=\tau$ : $63\%$ de $v_\ell$ ($0{,}62$ m/s) ; à $t=0{,}2$ s : $0{,}85$ m/s.
-
-
 **q2.** - [(d)] Déterminer $z(t)$. Quelle distance la bille a-t-elle parcourue au bout de $0{,}50$ s ?
 - [(e)] À quel instant la vitesse atteint-elle $99\%$ de $v_\ell$ ? Quelle distance a été parcourue alors ?
 - [(f)] Montrer que pour $t\ll\tau$ on retrouve la chute libre.
@@ -106,111 +79,11 @@ Une bille de masse $m=50$ g est lâchée sans vitesse initiale dans un fluide vi
 > Intégrez $v(t)$ avec $z(0)=0$. Pour (e), résolvez $\mathrm e^{-t/\tau}=0{,}01$. Pour (f), développez l'exponentielle à l'ordre $2$.
 
 
-> [!success]- ✅ Correction
-> $z(t)=v_\ell\big[t-\tau(1-\mathrm e^{-t/\tau})\big]$ ; $z(0{,}5)\approx0{,}39$ m ; $t_{99}=\tau\ln100\approx0{,}46$ s, $z\approx0{,}35$ m ; $z\approx\tfrac12gt^2$ pour $t\ll\tau$.
-
-
-> [!example]- 📝 Solution détaillée
-> **(d) Position**
->
-> $$z(t)=\int_0^tv\,\mathrm dt'=\boxed{v_\ell\Big[t-\tau\big(1-\mathrm e^{-t/\tau}\big)\Big]}.$$
-> À $t=0{,}50$ s : $z=0{,}981\times[0{,}50-0{,}10\times(1-\mathrm e^{-5})]\approx0{,}981\times0{,}4007\approx\boxed{0{,}39~\text{m}}$ (contre $1{,}2$ m en chute libre).
->
-> **(e) Temps pour atteindre 99 \% de $v_\ell$**
->
-> $1-\mathrm e^{-t/\tau}=0{,}99\Rightarrow t_{99}=\tau\ln100\approx\boxed{0{,}46~\text{s}}$. Distance : $z=v_\ell[t_{99}-0{,}99\tau]=0{,}981\times(0{,}4605-0{,}099)\approx\boxed{0{,}35~\text{m}}$. Au-delà, le mouvement est quasi uniforme : environ $v_\ell\Delta t$ de plus par seconde.
->
-> **(f) Temps courts : chute libre**
->
-> Pour $x=t/\tau\ll1$ : $\mathrm e^{-x}\approx1-x+\dfrac{x^2}2$, d'où $v\approx v_\ell\Big(\dfrac t\tau-\dfrac{t^2}{2\tau^2}\Big)\approx gt$ (car $v_\ell/\tau=g$) et $z\approx v_\ell\dfrac{t^2}{2\tau}=\tfrac12gt^2$. Le frottement est négligeable tant que $t\ll\tau$ : c'est le régime de chute libre.
-
-
 **q3.** - [(g)] La bille est maintenant lancée **vers le haut** avec la vitesse $v_0=2{,}0~\mathrm{m/s}$ dans le même fluide (axe $Oz$ désormais ascendant). Établir la vitesse $v_z(t)$, l'instant $t_s$ du sommet et la hauteur maximale $h$. Application numérique.
 - [(h)] Vérifier que le résultat redonne $h=v_0^2/(2g)$ quand le frottement tend vers $0$ ($\lambda\to0$). Comparer à la valeur numérique sans frottement.
 
 > [!tip]- 💡 Coup de pouce
 > Avec $Oz$ ascendant : $m\dot v_z=-mg-\lambda v_z$. Posez $v_\ell=mg/\lambda$ : la solution est $v_z=-v_\ell+(v_0+v_\ell)\mathrm e^{-t/\tau}$. Le sommet est atteint quand $v_z=0$. Pour (h), développez $\ln(1+x)$ à l'ordre $2$.
-
-
-> [!success]- ✅ Correction
-> $t_s=\tau\ln\Big(1+\dfrac{v_0}{v_\ell}\Big)\approx0{,}111$ s ; $h=v_0\tau-v_\ell\tau\ln\Big(1+\dfrac{v_0}{v_\ell}\Big)\approx9{,}1$ cm (contre $20{,}4$ cm sans frottement) ; limite $\lambda\to0$ : $v_0^2/(2g)$.
-
-
-> [!example]- 📝 Solution détaillée
-> **(g) Lancer vers le haut**
->
-> Axe ascendant : $m\dot v_z=-mg-\lambda v_z\Rightarrow\dot v_z+\dfrac{v_z}\tau=-g$, solution $v_z=-v_\ell+C\,\mathrm e^{-t/\tau}$ avec $v_z(0)=v_0\Rightarrow C=v_0+v_\ell$ :
-> $$v_z(t)=-v_\ell+(v_0+v_\ell)\,\mathrm e^{-t/\tau}.$$
-> Sommet : $v_z=0\Rightarrow\mathrm e^{-t_s/\tau}=\dfrac{v_\ell}{v_0+v_\ell}$, soit
-> $$\boxed{t_s=\tau\ln\Big(1+\frac{v_0}{v_\ell}\Big)}=0{,}10\times\ln(3{,}04)\approx0{,}111~\text{s}.$$
-> Hauteur : $z(t)=-v_\ell t+(v_0+v_\ell)\tau\big(1-\mathrm e^{-t/\tau}\big)$, et en $t_s$, $1-\mathrm e^{-t_s/\tau}=\dfrac{v_0}{v_0+v_\ell}$ :
-> $$\boxed{h=v_0\tau-v_\ell\tau\ln\Big(1+\frac{v_0}{v_\ell}\Big)}=0{,}200-0{,}0981\times1{,}112\approx\boxed{0{,}091~\text{m}}.$$
->
-> **(h) Limite sans frottement**
->
-> Quand $\lambda\to0$, $v_\ell\to\infty$ avec $v_\ell/\tau=g$ fixé, donc $x=v_0/v_\ell\to0$. Avec $\ln(1+x)\approx x-\dfrac{x^2}2$ :
-> $$h\approx v_0\tau-v_\ell\tau\Big(\frac{v_0}{v_\ell}-\frac{v_0^2}{2v_\ell^2}\Big)=\frac{v_0^2\tau}{2v_\ell}=\frac{v_0^2}{2g}.\ \surd$$
-> Numériquement, sans frottement : $h_0=\dfrac{4}{2\times9{,}81}\approx0{,}204$ m : le frottement visqueux divise la hauteur atteinte par $\approx2{,}2$.
-
-
-> [!note]- 🔗 Liens avec d'autres disciplines
-> **Mécanique des fluides**
->
-> Loi de Stokes, nombre de Reynolds, viscosimètre à chute de bille.
->
-> **Électricité**
->
-> Même équation que la charge d'un condensateur $\tau=RC$ ou d'une bobine $\tau=L/R$ : relaxation exponentielle.
->
-> **Biologie et environnement**
->
-> Sédimentation de particules, de planctons, des poussières dans l'air : $v_\ell\propto r^2$ en régime de Stokes.
-
-
-> [!warning]- 🪤 Écueils classiques
-> **Prendre $a=g$ tout au long**
->
-> L'accélération $a=g\,\mathrm e^{-t/\tau}$ décroît et tend vers $0$ : la vitesse limite est atteinte asymptotiquement, jamais exactement.
->
-> **Se tromper de signe du frottement**
->
-> Axe descendant : poids $+mg$, frottement $-\lambda v$ (opposé à la vitesse). Axe ascendant : poids $-mg$, frottement $-\lambda v_z$ ; dans les deux cas le frottement s'oppose à la vitesse.
->
-> **Chercher la vitesse limite en intégrant**
->
-> Plus rapide : à la vitesse limite $\dot v=0$, donc $mg=\lambda v_\ell$. Garder les deux méthodes pour le contrôle.
->
-> **Confondre $\tau$ et le temps pour atteindre $v_\ell$**
->
-> À $t=\tau$, $v=63\%$ de $v_\ell$ ; $99\%$ à $t=\tau\ln100\approx4{,}6\tau$. Il n'existe pas de temps fini pour atteindre exactement $v_\ell$.
-
-
-> [!tip]- 🎙️ Conseils d'animation
-> **Manipulation : bille dans le glycérol**
->
-> Filmer une bille qui tombe dans une éprouvette de glycérol, pointer les positions (Tracker) et tracer $z(t)$ : au bout de quelques $\tau$ la courbe est une droite de pente $v_\ell$. Estimer $\lambda$.
->
-> **Linéaire ou quadratique ?**
->
-> Le frottement linéaire est valable aux faibles vitesses (nombre de Reynolds petit : fluide visqueux, bille petite). Pour un parachutiste, le frottement est en $v^2$ (voir « aller plus loin »).
-
-
-> [!success]- 🏁 Bilan pédagogique
-> **Relaxation vers une vitesse limite**
->
-> $\tau=m/\lambda=0{,}10$ s ; $v_\ell=mg/\lambda=0{,}98$ m/s ; $v(t)=v_\ell(1-\mathrm e^{-t/\tau})$ ; $z(t)=v_\ell[t-\tau(1-\mathrm e^{-t/\tau})]$ ; pour un lancer vers le haut à $v_0$, hauteur maximale $h=v_0\tau-v_\ell\tau\ln(1+v_0/v_\ell)\xrightarrow[\lambda\to0]{}\dfrac{v_0^2}{2g}$.
-
-
-> [!question]- 🔭 Aller plus loin — CPGE : Frottement quadratique
-> Avec $\vec f=-k\,v\,\vec v$ (parachutiste), montrer que $v_\ell=\sqrt{mg/k}$ et que $v(t)=v_\ell\tanh(gt/v_\ell)$. Comparer la montée vers la vitesse limite avec le cas linéaire.
-
-
-> [!question]- 🔭 Aller plus loin — Licence : Poussée d'Archimède
-> Tenir compte de la poussée d'Archimède $\rho_fV g$ : le poids apparent devient $(m-\rho_fV)g$ ; réexprimer $v_\ell$ en fonction des masses volumiques. Pour une bille d'acier ($7800~\mathrm{kg/m^3}$) dans de l'huile ($900~\mathrm{kg/m^3}$), estimer la correction relative sur $v_\ell$.
-
-
-> [!question]- 🔭 Aller plus loin — Master : Loi de Stokes et viscosimètre
-> Pour une sphère de rayon $r$ en régime laminaire, $\lambda=6\pi\eta r$ (loi de Stokes). En déduire la viscosité $\eta$ à partir de la mesure de $v_\ell$, et la limite de validité (nombre de Reynolds $Re=\rho_fv_\ell\,2r/\eta\ll1$).
 
 
 > [!note] 🔗 Voir aussi

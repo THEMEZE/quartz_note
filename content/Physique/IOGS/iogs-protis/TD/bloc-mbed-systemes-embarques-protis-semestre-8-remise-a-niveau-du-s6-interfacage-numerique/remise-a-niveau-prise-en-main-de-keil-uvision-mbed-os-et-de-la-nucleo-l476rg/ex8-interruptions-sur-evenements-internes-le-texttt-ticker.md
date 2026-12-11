@@ -1,5 +1,5 @@
 ---
-title: "Exercice 7 — Interruptions sur événements internes : le \\texttt{Ticker}"
+title: "Exercice 8 — Interruptions sur événements internes : le \\texttt{Ticker}"
 tags:
   - td
   - bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique
@@ -7,7 +7,7 @@ tags:
 
 [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/index|⬅ Retour]] · <a href="/pdfs/td01_Protis_enonce.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td01_Protis_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td01_Protis_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td01_Protis_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
-### Exercice 7. Interruptions sur événements internes : le \texttt{Ticker} *(facultatif)*
+### Exercice 8. Interruptions sur événements internes : le \texttt{Ticker} *(facultatif)*
 
 *⭐ Indispensable · Difficulté ●●●○○ · ⏱ 30 min · Type : Test de code fourni et programmation*
 
@@ -89,6 +89,30 @@ interruptions.
 >     while (true) { }
 > }
 > \end{verbatim}
+>
+> **Variante recommandée : drapeau levé par le Ticker**
+>
+> Même principe pour le \texttt{Ticker} : la routine ne fait que lever un
+> drapeau (ou accumuler une mesure) ; l'affichage est fait dans \texttt{main}.
+> \begin{verbatim}
+> Ticker horloge;
+> volatile bool evenement = false;
+>
+> void tick() { evenement = true; }
+>
+> int main() {
+>     horloge.attach(&tick, 500ms);     // toutes les 0,5 s
+>     while (true) {
+>         if (evenement) {
+>             evenement = false;
+>             /* traitement : lecture ADC, calcul, affichage... */
+>         }
+>         thread_sleep_for(10);
+>     }
+> }
+> \end{verbatim}
+> Condition : la durée du traitement doit rester inférieure à la période du
+> \texttt{Ticker}, sinon des événements sont fusionnés (le drapeau est déjà levé).
 
 
 **q1.** Tester et expliquer \texttt{interrupt\_on\_ticker.cpp} en traçant les chronogrammes.

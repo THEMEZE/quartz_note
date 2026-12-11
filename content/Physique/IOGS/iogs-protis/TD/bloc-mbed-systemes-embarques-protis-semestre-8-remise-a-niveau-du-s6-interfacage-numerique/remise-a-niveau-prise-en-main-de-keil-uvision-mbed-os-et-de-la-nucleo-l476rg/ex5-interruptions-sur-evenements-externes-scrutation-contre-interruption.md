@@ -1,5 +1,5 @@
 ---
-title: "Exercice 4 — Interruptions sur événements externes : scrutation contre interruption"
+title: "Exercice 5 — Interruptions sur événements externes : scrutation contre interruption"
 tags:
   - td
   - bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique
@@ -7,7 +7,7 @@ tags:
 
 [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/index|⬅ Retour]] · <a href="/pdfs/td01_Protis_enonce.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td01_Protis_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td01_Protis_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td01_Protis_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
-### Exercice 4. Interruptions sur événements externes : scrutation contre interruption *(facultatif)*
+### Exercice 5. Interruptions sur événements externes : scrutation contre interruption *(facultatif)*
 
 *⭐ Indispensable · Difficulté ●●●○○ · ⏱ 45 min · Type : Test de code fourni et programmation*
 
@@ -77,6 +77,34 @@ d'interruption.
 > \end{verbatim}
 > Les deux modes \texttt{rise} et \texttt{fall} peuvent être utilisés
 > ensemble, avec des routines identiques ou différentes.
+>
+> **Variante recommandée : drapeau et traitement dans la boucle principale**
+>
+> Version recommandée : la routine ne fait que lever un drapeau
+> \texttt{volatile} ; le traitement (affichage, calcul) se fait dans la
+> boucle principale. La routine reste de l'ordre de la microseconde, ce qui
+> évite de retarder les autres événements.
+> \begin{verbatim}
+> InterruptIn bouton(PC_13, PullUp);
+> DigitalOut  led(LED1);
+> volatile bool changement = false;     // drapeau partage ISR / main
+>
+> void appui() { changement = true; }   // ISR : tres courte
+>
+> int main() {
+>     bouton.fall(&appui);              // front descendant (bouton actif bas)
+>     while (true) {
+>         if (changement) {             // traitement dans la boucle
+>             changement = false;
+>             led = !led;
+>             printf("Appui detecte\r\n");
+>         }
+>         thread_sleep_for(10);
+>     }
+> }
+> \end{verbatim}
+> Les codes du dossier \texttt{codes/} utilisent cette structure
+> partout où l'affichage n'est pas l'objet de la mesure.
 
 
 **q1.** Tester \texttt{interrupt\_on\_input.cpp}. À quel moment la fonction \texttt{sw\_ISR()} est-elle appelée ?
@@ -144,5 +172,5 @@ d'interruption.
 
 
 > [!note] 🔗 Voir aussi
-> [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex5-sorties-modulees-en-largeur-d-impulsion-pwm-variation-de-luminosite-d-une-led|Exercice 5 — Sorties modulées en largeur d'impulsion (PWM) : variation de luminosité d'une LED]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-a-systemes-embarques-et-interruptions-mesures-de-temps-a-l-oscilloscope/ex1-interruption-externe-bouton-poussoir-et-mesure-d-un-temps-d-execution-texttt-protis-template-nucleo-interrupt-cpp|Exercice 1 — Interruption externe : bouton-poussoir et mesure d'un temps d'exécution (\texttt{PROTIS\_TEMPLATE\_NUCLEO\_INTERRUPT.CPP})]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-c-pilotage-d-un-composant-de-puissance-moteur-a-courant-continu-ou-bandeau-de-leds-rgb/ex1-pilotage-en-vitesse-d-un-moteur-a-courant-continu-par-pont-en-h-pololu-4843-encodeur-en-quadrature|Exercice 1 — Pilotage en vitesse d'un moteur à courant continu par pont en H (Pololu 4843, encodeur en quadrature)]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex3-acquerir-des-donnees-numeriques-boutons-poussoirs|Exercice 3 — Acquérir des données numériques : boutons-poussoirs]]
+> [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex6-sorties-modulees-en-largeur-d-impulsion-pwm-variation-de-luminosite-d-une-led|Exercice 6 — Sorties modulées en largeur d'impulsion (PWM) : variation de luminosité d'une LED]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-a-systemes-embarques-et-interruptions-mesures-de-temps-a-l-oscilloscope/ex1-interruption-externe-bouton-poussoir-et-mesure-d-un-temps-d-execution-texttt-protis-template-nucleo-interrupt-cpp|Exercice 1 — Interruption externe : bouton-poussoir et mesure d'un temps d'exécution (\texttt{PROTIS\_TEMPLATE\_NUCLEO\_INTERRUPT.CPP})]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-c-pilotage-d-un-composant-de-puissance-moteur-a-courant-continu-ou-bandeau-de-leds-rgb/ex1-pilotage-en-vitesse-d-un-moteur-a-courant-continu-par-pont-en-h-pololu-4843-encodeur-en-quadrature|Exercice 1 — Pilotage en vitesse d'un moteur à courant continu par pont en H (Pololu 4843, encodeur en quadrature)]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex4-acquerir-des-donnees-numeriques-boutons-poussoirs|Exercice 4 — Acquérir des données numériques : boutons-poussoirs]]
 

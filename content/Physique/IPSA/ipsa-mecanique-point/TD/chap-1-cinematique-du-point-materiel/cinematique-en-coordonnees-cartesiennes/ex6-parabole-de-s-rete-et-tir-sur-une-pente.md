@@ -5,7 +5,7 @@ tags:
   - chap-1-cinematique-du-point-materiel
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-1-cinematique-du-point-materiel/cinematique-en-coordonnees-cartesiennes/index|⬅ Retour]] · <a href="/pdfs/td1_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td1_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td1_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/test.pdf" target="_blank" rel="noopener">📄 PDF</a> · <a href="/pdfs/td1_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-1-cinematique-du-point-materiel/cinematique-en-coordonnees-cartesiennes/index|⬅ Retour]] · <a href="/pdfs/td1_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td1_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
 
 ### Exercice 6. Parabole de sûreté et tir sur une pente *(facultatif)*
 
@@ -49,12 +49,6 @@ Dans tout l'exercice, $v_0$ est fixé et **c'est $\alpha$ qui est l'inconnue**.
 > Savoir retourner l'équation de trajectoire pour en faire une équation en $\tan\alpha$, interpréter son discriminant comme une **condition d'atteignabilité**, identifier la **parabole de sûreté** comme frontière de la zone accessible, et transposer la méthode au tir sur une pente.
 
 
-> [!info]- 🧑‍🏫 Objectifs pédagogiques
-> **Un exercice de modélisation inversée**
->
-> Dans la plupart des exercices de projectile on fixe $\alpha$ et on cherche la trajectoire. Ici on **fixe le point d'arrivée** et on cherche les angles : le changement d'inconnue ($\tan\alpha$) transforme le problème en équation du second degré, dont le discriminant porte l'information physique (« peut-on atteindre ce point ? »). Le passage à la frontière $\Delta=0$ donne la parabole de sûreté, concept classique (Torricelli, XVII\textsuperscript{e} siècle). Le tir sur une pente (question g) montre que les formules du cours ne se « recollent » pas par cœur mais se redémontrent avec la même méthode. L'exercice est long : prévoir de scinder en deux séances, ou de réserver la partie pente aux plus avancés.
-
-
 > [!tip]- 📖 Rappel de cours
 > **Résultats génériques à connaître**
 >
@@ -93,63 +87,11 @@ Dans tout l'exercice, $v_0$ est fixé et **c'est $\alpha$ qui est l'inconnue**.
 > Pour (a), partez de $z=x\tan\alpha-\dfrac{g x^2}{2v_0^2}(1+\tan^2\alpha)$ et regroupez les termes en puissances de $u$. Pour (b), calculez $\Delta=B^2-4AC$ et résolvez $\Delta\ge0$ en $z$. Pour la vitesse d'arrivée, pensez à la conservation de l'énergie mécanique.
 
 
-> [!success]- ✅ Correction
-> $\dfrac{gx^2}{2v_0^2}u^2-xu+z+\dfrac{gx^2}{2v_0^2}=0$ ; atteignable ssi $z\le z_s(x)=\dfrac{v_0^2}{2g}-\dfrac{g x^2}{2v_0^2}$. Fenêtre : $z_s(25)\approx12{,}7$ m $>10$ m donc atteignable ; $\alpha_1\approx46{,}0^\circ$ ($t\approx1{,}80$ s) et $\alpha_2\approx65{,}8^\circ$ ($t\approx3{,}05$ s) ; même norme de vitesse d'arrivée $\approx14{,}3~\mathrm{m/s}$.
-
-
-> [!example]- 📝 Solution détaillée
-> **(a) Équation du second degré en $\tan\alpha$**
->
-> On pose $k=\dfrac{g x^2}{2v_0^2}$ et $u=\tan\alpha$. Le point $(x,z)$ est atteint si
-> $$z=x\,u-k\,(1+u^2)\iff\boxed{k\,u^2-x\,u+(z+k)=0}.$$
-> C'est un trinôme en $u$ de coefficients $A=k$, $B=-x$, $C=z+k$.
->
-> **(b) Condition d'existence et parabole de sûreté**
->
-> Le discriminant vaut $\Delta=x^2-4k\,(z+k)$. Il est positif ou nul si
-> $$z\le\frac{x^2}{4k}-k=\frac{v_0^2}{2g}-\frac{g\,x^2}{2v_0^2}.$$
-> (On a utilisé $\dfrac{x^2}{4k}=\dfrac{x^2\cdot2v_0^2}{4g\,x^2}=\dfrac{v_0^2}{2g}$.) La frontière est donc
-> $$\boxed{z_s(x)=\frac{v_0^2}{2g}-\frac{g\,x^2}{2v_0^2}}$$
-> C'est la **parabole de sûreté** : un point est atteignable si et seulement s'il est sur ou sous cette courbe. À l'intérieur, $\Delta>0$ et il y a deux angles ; sur la parabole, $\Delta=0$ et il y en a un seul.
->
-> **(c) Application à la fenêtre**
->
-> Avec $v_0=20~\mathrm{m/s}$ : $\dfrac{v_0^2}{2g}\approx20{,}39$ m et $k=\dfrac{9{,}81\times625}{2\times400}\approx7{,}664$ m. D'où $z_s(25)\approx20{,}39-7{,}66\approx12{,}7$ m. Comme $z=10$ m $<12{,}7$ m, la fenêtre est atteignable.
->
-> L'équation est $7{,}664\,u^2-25\,u+17{,}664=0$, avec $\Delta\approx83{,}5$ :
-> $$u=\frac{25\pm9{,}14}{15{,}33}\Rightarrow u_1\approx1{,}035,\;u_2\approx2{,}227,$$
-> soit $\boxed{\alpha_1\approx46{,}0^\circ\ \text{(tir tendu)},\quad\alpha_2\approx65{,}8^\circ\ \text{(tir en cloche)}}$.
->
-> Durées de vol : $t=\dfrac{x}{v_0\cos\alpha}$, d'où $t_1\approx1{,}80$ s et $t_2\approx3{,}05$ s : le tir tendu est plus rapide.
->
-> Vitesses d'arrivée : l'énergie mécanique étant conservée et les deux tirs partant de la même altitude à la même vitesse, la norme de la vitesse à l'altitude $z$ vérifie $v^2=v_0^2-2gz$ pour les deux angles, soit $v\approx\sqrt{400-196{,}2}\approx14{,}3~\mathrm{m/s}$. Seule la **direction** d'arrivée diffère (jet plus plongeant pour le tir en cloche).
-
-
 **q2.** - [(d)] Déterminer les points d'intersection de la parabole de sûreté avec le sol et avec l'axe $Oz$, et leur signification physique.
 - [(e)] Pour un point $P(x,z_s(x))$ de la parabole de sûreté, déterminer l'unique angle de tir. Vérifier que la trajectoire correspondante est **tangente** à la parabole de sûreté en $P$.
 
 > [!tip]- 💡 Coup de pouce
 > Pour (e), à $\Delta=0$ la racine double est $u=-B/(2A)$. Pour la tangence, comparez la pente $\mathrm dz/\mathrm dx$ de la trajectoire en $P$ avec celle de $z_s$.
-
-
-> [!success]- ✅ Correction
-> $z_s(0)=\dfrac{v_0^2}{2g}$ (hauteur maximale, tir vertical) ; $z_s(x)=0$ en $x=\dfrac{v_0^2}{g}$ (portée maximale, $\alpha=45^\circ$). Sur la parabole : $\tan\alpha=\dfrac{v_0^2}{g\,x}$. Les deux courbes ont la même pente $-\dfrac{g x}{v_0^2}$ en $P$.
-
-
-> [!example]- 📝 Solution détaillée
-> **(d) Intersections avec les axes**
->
-> En $x=0$ : $z_s(0)=\dfrac{v_0^2}{2g}\approx20{,}4$ m : c'est la hauteur maximale atteignable, par un tir vertical.
->
-> En $z_s(x)=0$ : $x^2=\dfrac{v_0^4}{g^2}$, soit $x=\dfrac{v_0^2}{g}\approx40{,}8$ m : c'est la portée maximale, obtenue pour $\alpha=45^\circ$ (cohérent avec l'exercice « balle de golf »).
->
-> **(e) Angle sur la frontière et tangence**
->
-> Sur la parabole, $\Delta=0$ et la racine double vaut
-> $$u=-\frac{B}{2A}=\frac{x}{2k}=\frac{x\cdot2v_0^2}{2g\,x^2}=\boxed{\frac{v_0^2}{g\,x}}.$$
-> Pente de la trajectoire en $x$ : $\dfrac{\mathrm dz}{\mathrm dx}=u-\dfrac{g x}{v_0^2}(1+u^2)$. Avec $u=\dfrac{v_0^2}{g x}$ :
-> $$\frac{g x}{v_0^2}\,u^2=\frac{v_0^2}{g x},\qquad\text{donc}\qquad\frac{\mathrm dz}{\mathrm dx}=\frac{v_0^2}{g x}-\frac{g x}{v_0^2}-\frac{v_0^2}{g x}=-\frac{g x}{v_0^2}.$$
-> Pente de la parabole de sûreté : $z_s'(x)=-\dfrac{g x}{v_0^2}$. Les pentes sont égales et les courbes ont le point $P$ en commun : elles sont **tangentes**. Chaque trajectoire touche la parabole en un point, qui est son point le plus « avancé » dans la zone atteignable.
 
 
 **q3.** Le jet est maintenant dirigé vers un talus plan, montant, faisant l'angle $\beta=30^\circ$ avec l'horizontale (le plan du talus contient l'axe $Ox$ et la direction de plus grande pente). On note $d$ la distance, mesurée le long du talus, entre $O$ et le point d'impact.
@@ -161,110 +103,6 @@ Dans tout l'exercice, $v_0$ est fixé et **c'est $\alpha$ qui est l'inconnue**.
 
 > [!tip]- 💡 Coup de pouce
 > Le point d'impact est sur le talus : $(x,z)=(d\cos\beta,\,d\sin\beta)$. Reportez dans l'équation de trajectoire et simplifiez par $d\ne0$. Utilisez ensuite $2\cos\alpha\sin(\alpha-\beta)=\sin(2\alpha-\beta)-\sin\beta$. Pour (h), cherchez l'intersection de la droite $z=x\tan\beta$ avec $z_s(x)$.
-
-
-> [!success]- ✅ Correction
-> $d(\alpha)=\dfrac{2v_0^2\cos\alpha\sin(\alpha-\beta)}{g\cos^2\beta}$ ; $\alpha^\star=\dfrac\pi4+\dfrac\beta2=60^\circ$, $d_{\max}=\dfrac{v_0^2}{g(1+\sin\beta)}\approx27{,}2$ m ; en descente : $\alpha^\star=30^\circ$ et $d_{\max}=\dfrac{v_0^2}{g(1-\sin\beta)}\approx81{,}5$ m.
-
-
-> [!example]- 📝 Solution détaillée
-> **(f) Portée sur la pente**
->
-> En reportant $x=d\cos\beta$, $z=d\sin\beta$ dans $z=x\tan\alpha-\dfrac{g x^2}{2v_0^2\cos^2\alpha}$ et en divisant par $d\ne0$ :
-> $$\sin\beta=\cos\beta\tan\alpha-\frac{g\,d\cos^2\beta}{2v_0^2\cos^2\alpha}.$$
-> D'où
-> $$d=\frac{2v_0^2\cos^2\alpha\,(\cos\beta\tan\alpha-\sin\beta)}{g\cos^2\beta}=\boxed{\frac{2v_0^2\cos\alpha\,\sin(\alpha-\beta)}{g\cos^2\beta}}.$$
-> Pour $\beta=0$, on retrouve $d=\dfrac{v_0^2\sin2\alpha}{g}$.
->
-> **(g) Angle optimal et portée maximale**
->
-> On linéarise : $2\cos\alpha\sin(\alpha-\beta)=\sin(2\alpha-\beta)-\sin\beta$. Ce terme est maximal quand $\sin(2\alpha-\beta)=1$, soit $2\alpha-\beta=\dfrac\pi2$ :
-> $$\boxed{\alpha^\star=\frac\pi4+\frac\beta2},\qquad d_{\max}=\frac{v_0^2\,(1-\sin\beta)}{g\cos^2\beta}=\boxed{\frac{v_0^2}{g\,(1+\sin\beta)}},$$
-> en utilisant $\cos^2\beta=(1-\sin\beta)(1+\sin\beta)$.
->
-> Application : $\beta=30^\circ$, $\alpha^\star=45^\circ+15^\circ=\mathbf{60^\circ}$ et $d_{\max}=\dfrac{40{,}77}{1{,}5}\approx\boxed{27{,}2~\text{m}}$ (contre $40{,}8$ m sur sol plat).
->
-> **Talus descendant** : on remplace $\beta$ par $-\beta$. Alors $\alpha^\star=\dfrac\pi4-\dfrac\beta2=30^\circ$ et $d_{\max}=\dfrac{v_0^2}{g(1-\sin\beta)}\approx\boxed{81{,}5~\text{m}}$, soit exactement $3$ fois la portée en montée : le rapport vaut $\dfrac{1+\sin\beta}{1-\sin\beta}=3$ pour $\beta=30^\circ$.
->
-> **(h) Méthode par la parabole de sûreté ; interprétation**
->
-> Le point d'impact le plus lointain sur le talus est le point où la droite $z=x\tan\beta$ sort de la zone atteignable, c'est-à-dire où elle coupe la parabole de sûreté. Avec $X=\dfrac{g x}{v_0^2}$, l'équation $x\tan\beta=z_s(x)$ s'écrit
-> $$X^2+2X\tan\beta-1=0\Longrightarrow X=\frac{1-\sin\beta}{\cos\beta},$$
-> d'où $d_{\max}=\dfrac{x}{\cos\beta}=\dfrac{v_0^2}{g}\,\dfrac{1-\sin\beta}{\cos^2\beta}=\dfrac{v_0^2}{g\,(1+\sin\beta)}$ : même résultat, sans maximiser aucune fonction de $\alpha$.
->
-> Interprétation : $\alpha^\star=\dfrac\pi4+\dfrac\beta2=\dfrac12\Big(\beta+\dfrac\pi2\Big)$ est l'angle de la **bissectrice** entre la direction de la pente (angle $\beta$) et la verticale (angle $\pi/2$) : pour tirer le plus loin sur une pente, on vise à mi-chemin entre la pente et le zénith.
-
-
-> [!note]- 🔗 Liens avec d'autres disciplines
-> **Mathématiques**
->
-> Enveloppe d'une famille de courbes, tangence, discriminant, optimisation par factorisation trigonométrique.
->
-> **Sécurité incendie et génie civil**
->
-> Portée d'une lance à incendie, positionnement du camion par rapport à un bâtiment, tirs « tendu » et « en cloche » selon que l'on veut passer sous un obstacle ou atteindre un étage élevé.
->
-> **Sport**
->
-> Golf en montée ou en descente : le joueur ajuste la loft (angle) pour compenser la pente. Lancer de javelot et de poids : angle optimal $<45^\circ$ car le point de lâcher est en hauteur.
->
-> **Histoire des sciences**
->
-> La parabole de sûreté a été décrite par Torricelli au XVII\textsuperscript{e} siècle pour l'artillerie : elle délimite la zone qu'un canon de vitesse donnée peut atteindre.
->
-> **Astronomie**
->
-> En gravitation képlérienne, la zone atteignable d'un missile ou d'une sonde est délimitée par une ellipse de sûreté.
-
-
-> [!warning]- 🪤 Écueils classiques
-> **Chercher $\alpha$ au lieu de $\tan\alpha$**
->
-> Écrire l'équation en $\alpha$ conduit à un mélange de $\sin$ et de $\cos$ non soluble simplement. Le bon réflexe est de poser $u=\tan\alpha$ pour obtenir un polynôme. Il faut ensuite penser à repasser aux angles par $\alpha=\arctan u$ (en radians ou degrés, selon la calculatrice).
->
-> **Ne garder qu'une solution**
->
-> Les deux racines sont **physiques** (tir tendu et tir en cloche). Il ne faut pas rejeter l'une des deux sans raison : on discute ensuite laquelle choisir (durée de vol, angle d'arrivée).
->
-> **Confondre trajectoire et parabole de sûreté**
->
-> La parabole de sûreté n'est **pas** une trajectoire (elle est $\alpha$-indépendante). Ce n'est pas une courbe parcourue par une particule, mais une frontière sur laquelle chaque trajectoire pour un angle donné est tangente en un point.
->
-> **Sur la pente : confondre $x$ et la distance $d$ le long de la pente**
->
-> Le point d'arrivée est à la distance $d$ le long de la pente : ses coordonnées sont $(d\cos\beta,\;d\sin\beta)$, pas $(d,0)$. Beaucoup d'erreurs viennent d'un oubli de projection.
-
-
-> [!tip]- 🎙️ Conseils d'animation
-> **Visualiser avec Python**
->
-> Faire tracer, pour $\alpha$ de $10^\circ$ à $80^\circ$ par pas de $10^\circ$, les trajectoires, puis superposer la parabole $z_s(x)$. L'enveloppe apparaît visuellement. Demander de repérer les deux trajectoires qui passent par la fenêtre.
->
-> **Défi : le point le plus lointain sur la pente**
->
-> Avant le calcul, demander aux étudiants d'estimer l'angle de tir optimal sur une montée de $30^\circ$. Une majorité répond $45^\circ$ ; le calcul donne $60^\circ$ (bissectrice de la pente et de la verticale), ce qui crée un déclic.
-
-
-> [!success]- 🏁 Bilan pédagogique
-> **Deux angles, une frontière, une bissectrice**
->
-> Pour atteindre un point $(x,z)$ avec $v_0$ fixé, $\tan\alpha$ vérifie $\dfrac{g x^2}{2v_0^2}u^2-x\,u+z+\dfrac{g x^2}{2v_0^2}=0$. Le point est atteignable si et seulement si $z\le z_s(x)=\dfrac{v_0^2}{2g}-\dfrac{g x^2}{2v_0^2}$, avec deux angles si l'inégalité est stricte. Sur une pente d'angle $\beta$, la portée est maximale pour $\alpha^\star=\dfrac\pi4+\dfrac\beta2$ (bissectrice entre la pente et la verticale) et vaut $d_{\max}=\dfrac{v_0^2}{g\,(1+\sin\beta)}$ (montée), $\dfrac{v_0^2}{g\,(1-\sin\beta)}$ (descente).
-
-
-> [!question]- 🔭 Aller plus loin — CPGE : Le singe et le chasseur
-> Un chasseur vise directement un singe pendu à une branche, à la hauteur $H$ et à la distance horizontale $L$. Au moment précis où le coup part, le singe se lâche. Montrer que la balle (vitesse initiale $v_0$ dirigée vers la position initiale du singe) l'atteint toujours, à condition que le temps de vol soit suffisamment court pour qu'il n'ait pas touché le sol. Indication : écrire $\overrightarrow{OM_{\rm balle}}-\overrightarrow{OM_{\rm singe}}$ ; la gravité s'annule dans la différence (principe d'équivalence en miniature).
-
-
-> [!question]- 🔭 Aller plus loin — Licence : Enveloppe d'une famille de courbes
-> La famille de trajectoires $F(x,z,u)=z-xu+\dfrac{gx^2}{2v_0^2}(1+u^2)=0$ dépend du paramètre $u=\tan\alpha$. Son enveloppe est obtenue en éliminant $u$ entre $F=0$ et $\partial F/\partial u=0$. Retrouver ainsi $z_s(x)$ et vérifier que l'on obtient bien la condition $\Delta=0$ de la question (d). Même méthode pour l'enveloppe d'une famille de droites (caustique de la lumière).
-
-
-> [!question]- 🔭 Aller plus loin — Master : Frottement quadratique : l'angle optimal diminue
-> Avec une résistance de l'air en $-kv\,\vec v$, l'angle de portée maximale devient strictement inférieur à $45^\circ$ et la trajectoire est asymétrique. Étudier numériquement (Runge--Kutta) $\alpha^\star(k)$ et tracer la nouvelle enveloppe : elle n'est plus une parabole. Comparer à un tir de balle de golf réel (angle de $10$--$15^\circ$ pour un driver, avec effet Magnus).
-
-
-> [!question]- 🔭 Aller plus loin — Doctorat : Ellipse de sûreté en gravitation de Kepler
-> Pour un lancement depuis un point $P$ d'un champ central (missile balistique), l'enveloppe des trajectoires képlériennes de **même énergie** est une ellipse dont les foyers sont le centre attracteur et le point $P$. Retrouver la parabole de sûreté comme limite $r\to\infty$ de cette ellipse (champ uniforme).
 
 
 > [!note] 🔗 Voir aussi

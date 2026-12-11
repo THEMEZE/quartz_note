@@ -1,5 +1,5 @@
 ---
-title: "Exercice 6 — Acquérir des données analogiques : potentiomètre et convertisseur analogique-numérique"
+title: "Exercice 7 — Acquérir des données analogiques : potentiomètre et convertisseur analogique-numérique"
 tags:
   - td
   - bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique
@@ -7,7 +7,7 @@ tags:
 
 [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/index|⬅ Retour]] · <a href="/pdfs/td01_Protis_enonce.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td01_Protis_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td01_Protis_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td01_Protis_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
-### Exercice 6. Acquérir des données analogiques : potentiomètre et convertisseur analogique-numérique *(facultatif)*
+### Exercice 7. Acquérir des données analogiques : potentiomètre et convertisseur analogique-numérique *(facultatif)*
 
 *⭐ Indispensable · Difficulté ●●●○○ · ⏱ 45 min · Type : Câblage, test de code fourni et programmation*
 
@@ -137,4 +137,8 @@ luminosité de la LED sur \texttt{D7} avec la valeur convertie.
 > **À retenir**
 >
 > \texttt{read()} $\in[0\,;1]$ ; tension $=\text{read}\times3{,}3$ ; attention à \texttt{int} contre \texttt{float}.
+
+
+> [!note] 🔗 Voir aussi
+> [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex9-application-integree-regler-la-luminosite-d-une-led-avec-un-potentiometre-acquisition-traitement-commande|Exercice 9 — Application intégrée : régler la luminosité d'une LED avec un potentiomètre (acquisition, traitement, commande)]]
 

@@ -5,7 +5,7 @@ tags:
   - chap-1-cinematique-du-point-materiel
 ---
 
-[[physique/IPSA/ipsa-mecanique-point/TD/chap-1-cinematique-du-point-materiel/cinematique-en-coordonnees-cartesiennes/index|⬅ Retour]] · <a href="/pdfs/td1_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td1_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td1_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/test.pdf" target="_blank" rel="noopener">📄 PDF</a> · <a href="/pdfs/td1_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
+[[physique/IPSA/ipsa-mecanique-point/TD/chap-1-cinematique-du-point-materiel/cinematique-en-coordonnees-cartesiennes/index|⬅ Retour]] · <a href="/pdfs/td1_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td1_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
 
 ### Exercice 2. Balle de golf (mouvement de projectile)
 
@@ -39,12 +39,6 @@ $$x(t) = v_0\cos(\alpha)\,t, \qquad y(t)=0, \qquad z(t) = -\frac{1}{2}g\,t^2 + v
 > **Étudier complètement un mouvement de projectile**
 >
 > Savoir déterminer l'équation de trajectoire, la portée et la flèche d'un tir, discuter l'angle optimal, et transposer un résultat d'un champ de pesanteur à un autre (application lunaire).
-
-
-> [!info]- 🧑‍🏫 Objectifs pédagogiques
-> **Exercice de synthèse sur le tir parabolique**
->
-> Cet exercice classique permet de mobiliser simultanément le calcul vectoriel (vitesse, accélération), l'algèbre (résolution de $z(t)=0$), et un raisonnement physique de mise à l'échelle (question (g), transposition Terre/Lune) sans necessiter de refaire tout le calcul depuis le début — il s'agit de repérer que $d$ est proportionnel à $1/g$ à $v_0,\alpha$ fixés.
 
 
 > [!tip]- 📖 Rappel de cours
@@ -85,30 +79,6 @@ $$x(t) = v_0\cos(\alpha)\,t, \qquad y(t)=0, \qquad z(t) = -\frac{1}{2}g\,t^2 + v
 > Isolez $t$ dans $x(t)$ et reportez dans $z(t)$, comme dans l'exercice précédent.
 
 
-> [!success]- ✅ Correction
-> $z(x) = x\tan\alpha - \dfrac{g}{2v_0^2\cos^2\alpha}x^2$ : parabole. $v_x$ constant, $v_z$ affine décroissante (change de signe au sommet).
-
-
-> [!example]- 📝 Solution détaillée
-> **(a) Équation de la trajectoire**
->
-> De $x(t) = v_0\cos\alpha\, t$, on tire $t = x/(v_0\cos\alpha)$. En reportant dans $z(t)$ :
-> $$z(x) = -\frac{1}{2}g\left(\frac{x}{v_0\cos\alpha}\right)^2 + v_0\sin\alpha \cdot \frac{x}{v_0\cos\alpha} = \boxed{x\tan\alpha - \frac{g}{2v_0^2\cos^2\alpha}\,x^2}.$$
-> C'est une **parabole**, passant par l'origine, tournée vers le bas (coefficient de $x^2$ négatif), de tangente à l'origine de pente $\tan\alpha$ (conforme au fait que la balle part avec un angle $\alpha$).
->
-> **(b) Vecteur vitesse**
->
-> En dérivant chaque coordonnée :
-> $$\boxed{\vec v(t) = v_0\cos\alpha\,\vec u_x + (v_0\sin\alpha - g\,t)\,\vec u_z}.$$
-> À $t=0$ : $\vec v(0) = v_0\cos\alpha\,\vec u_x + v_0\sin\alpha\,\vec u_z = v_0(\cos\alpha\,\vec u_x + \sin\alpha\,\vec u_z)$, vecteur de norme $v_0$ faisant l'angle $\alpha$ avec $Ox$ — on le représente tangent à la trajectoire à l'origine.
->
-> **(c) Évolution des composantes de la vitesse**
->
-> $v_x(t) = v_0\cos\alpha$ est **constante** : le mouvement est uniforme suivant $Ox$ (aucune force horizontale).
->
-> $v_z(t) = v_0\sin\alpha - gt$ est **affine décroissante** : le mouvement est uniformément décéléré tant que $v_z>0$ (montée), s'annule au sommet de la trajectoire (flèche), puis devient négatif (la balle redescend, accélérée vers le bas).
-
-
 **q2.** - [(d)] Donner l'expression de l'altitude maximale $h$ atteinte par la balle (la flèche) et de la portée horizontale $d$ du tir.
 - [(e)] Pour quelle valeur de $\alpha$ la portée est-elle maximale ?
 - [(f)] Montrer qu'une même portée peut être atteinte pour deux valeurs différentes de $\alpha$.
@@ -117,99 +87,10 @@ $$x(t) = v_0\cos(\alpha)\,t, \qquad y(t)=0, \qquad z(t) = -\frac{1}{2}g\,t^2 + v
 > La flèche est atteinte quand $v_z=0$ ; la portée correspond au second instant où $z=0$ (l'autre que $t=0$).
 
 
-> [!success]- ✅ Correction
-> $h=\dfrac{v_0^2\sin^2\alpha}{2g}$, $d=\dfrac{v_0^2\sin(2\alpha)}{g}$ ; portée max pour $\alpha=45°$ ; $d(\alpha)=d(90°-\alpha)$.
-
-
-> [!example]- 📝 Solution détaillée
-> **(d) Flèche**
->
-> La flèche est atteinte à l'instant $t^\star$ tel que $v_z(t^\star)=0$, soit $t^\star = v_0\sin\alpha/g$. En reportant dans $z(t)$ :
-> $$h = z(t^\star) = -\frac{1}{2}g\left(\frac{v_0\sin\alpha}{g}\right)^2 + v_0\sin\alpha\cdot\frac{v_0\sin\alpha}{g} = \boxed{\frac{v_0^2\sin^2\alpha}{2g}}.$$
->
-> **(d) Portée**
->
-> La portée correspond à l'instant $t_d\neq 0$ tel que $z(t_d)=0$ :
-> $$z(t)=t\left(v_0\sin\alpha - \frac{1}{2}gt\right)=0 \quad\Longrightarrow\quad t_d = \frac{2v_0\sin\alpha}{g}.$$
-> D'où :
-> $$d = x(t_d) = v_0\cos\alpha \cdot \frac{2v_0\sin\alpha}{g} = \boxed{\frac{v_0^2\sin(2\alpha)}{g}} \qquad (\text{en utilisant } 2\sin\alpha\cos\alpha=\sin(2\alpha)).$$
->
-> **(e) Angle de portée maximale**
->
-> À $v_0$ fixé, $d(\alpha)$ est maximale quand $\sin(2\alpha)=1$, c'est-à-dire $2\alpha = 90°$, soit :
-> $$\boxed{\alpha = 45°}.$$
->
-> **(f) Deux angles pour une même portée**
->
-> On utilise l'identité $\sin(180°-2\alpha) = \sin(2\alpha)$. Ainsi, pour un angle $\alpha' = 90°-\alpha$, on a $\sin(2\alpha') = \sin(180°-2\alpha)=\sin(2\alpha)$, donc :
-> $$d(\alpha') = \frac{v_0^2\sin(2\alpha')}{g} = \frac{v_0^2\sin(2\alpha)}{g} = d(\alpha).$$
-> Les angles $\alpha$ et $90°-\alpha$ (complémentaires) donnent donc la même portée — l'un correspondant à un tir tendu (angle faible), l'autre à un tir plus haut (angle proche de la verticale), à la même vitesse initiale $v_0$.
-
-
 **q3.** - [(g)] Une balle de golf tapée avec une vitesse oblique retombe à une distance $d_T=340$ m du joueur, sur Terre. À quelle distance $d_L$ du joueur retomberait une balle tapée dans les mêmes conditions de lancement, mais sur la Lune, où $g_L=1{,}6$ m/s² ?
 
 > [!tip]- 💡 Coup de pouce
 > "Mêmes conditions de lancement" signifie même $v_0$ et même $\alpha$. Utilisez l'expression de la portée $d=v_0^2\sin(2\alpha)/g$ pour comparer directement les deux situations sans recalculer $v_0$ ni $\alpha$.
-
-
-> [!success]- ✅ Correction
-> $d_L = d_T\,g_T/g_L \approx 2{,}08$ km.
-
-
-> [!example]- 📝 Solution détaillée
-> **Mise à l'échelle par le rapport des $g$**
->
-> D'après la formule générale établie en (d), $d = v_0^2\sin(2\alpha)/g$. Comme $v_0$ et $\alpha$ sont **identiques** dans les deux situations (mêmes conditions de lancement), le produit $v_0^2\sin(2\alpha)$ est le même sur Terre et sur la Lune. On peut donc écrire, sans connaître ni $v_0$ ni $\alpha$ individuellement :
-> $$d_T\,g_T = v_0^2\sin(2\alpha) = d_L\,g_L \quad\Longrightarrow\quad d_L = d_T\,\frac{g_T}{g_L}.$$
->
-> **Application numérique**
->
-> $$d_L = 340 \times \frac{9{,}81}{1{,}6} \approx 340 \times 6{,}13 \approx \boxed{2085~\text{m} \approx 2{,}08~\text{km}}.$$
-> La balle irait donc presque 6,1 fois plus loin sur la Lune que sur Terre — un ordre de grandeur cohérent avec les images des astronautes d'Apollo 14 frappant des balles de golf sur la Lune. (En pratique, l'absence d'atmosphère lunaire supprime aussi les frottements de l'air, ce qui augmenterait encore un peu plus la portée réelle par rapport à ce facteur purement gravitationnel.)
-
-
-> [!note]- 🔗 Liens avec d'autres disciplines
-> **Mathématiques**
->
-> Trigonométrie (symétries du cercle), primitives et conditions initiales, optimisation d'une fonction ($d(\alpha)$ maximale).
->
-> **Astronomie / planétologie**
->
-> Changer de planète revient à changer $g$ : $g_{\rm Lune}\approx g_{\rm Terre}/6$, d'où un tir environ 6 fois plus long à conditions de lancement identiques.
->
-> **Électricité**
->
-> Un ion ou un électron dans un champ électrique uniforme suit la même parabole, avec $g$ remplacé par $qE/m$.
->
-> **Sport et ingénierie**
->
-> Lancer du poids, jet d'eau d'une fontaine, tir au basket : on retrouve les deux angles complémentaires. Pour un lancer réel, la résistance de l'air déforme la parabole (voir « aller plus loin »).
-
-
-> [!warning]- 🪤 Écueils classiques
-> **Oublier que $y(t)=0$**
->
-> Certains étudiants cherchent à tort une trajectoire en 3D alors que l'énoncé précise $y(t)=0$ : le mouvement est plan, contenu dans le plan vertical $Oxz$ défini par $\vec v_0$.
->
-> **Chercher $\alpha$ optimal en dérivant $h$ au lieu de $d$**
->
-> Bien relire la question : c'est la portée $d(\alpha)$ qu'il faut maximiser en question (e), pas la flèche $h(\alpha)$ (qui, elle, est maximale pour $\alpha=90°$, tir vertical, portée nulle).
-
-
-> [!tip]- 🎙️ Conseils d'animation
-> **Lien avec le sport**
->
-> On peut demander aux étudiants d'estimer l'angle de frappe réel d'un practice de golf (typiquement 10-15° pour un driver, car il y a portance et rotation du fluide non modélisées ici) et de discuter pourquoi le modèle simple du tir parabolique ne prédit pas exactement les performances réelles (effet Magnus, résistance de l'air).
-
-
-> [!success]- 🏁 Bilan pédagogique
-> **Le tir parabolique, un mouvement à accélération constante**
->
-> Ce mouvement illustre le cas générique d'une accélération constante non colinéaire à la vitesse initiale : la trajectoire est une parabole, la composante de vitesse parallèle à $\vec a$ varie linéairement (ici $v_z$), tandis que la composante perpendiculaire à $\vec a$ reste constante (ici $v_x$). La portée dépend de $v_0^2$, de $\sin(2\alpha)$ et de $1/g$ : ce dernier point explique directement la question de la transposition sur la Lune.
-
-
-> [!question]- 🔭 Aller plus loin — Licence : Tir avec frottement quadratique
-> En présence d'une résistance de l'air en $-k v^2\vec u_v$ (régime turbulent, plus réaliste pour une balle de golf), les équations du mouvement se couplent et n'ont plus de solution analytique simple ; on peut alors discuter qualitativement (ou numériquement) l'asymétrie de la trajectoire réelle par rapport à la parabole symétrique du modèle sans frottement, la balle réelle retombant plus abruptement qu'elle n'est montée.
 
 
 > [!note] 🔗 Voir aussi

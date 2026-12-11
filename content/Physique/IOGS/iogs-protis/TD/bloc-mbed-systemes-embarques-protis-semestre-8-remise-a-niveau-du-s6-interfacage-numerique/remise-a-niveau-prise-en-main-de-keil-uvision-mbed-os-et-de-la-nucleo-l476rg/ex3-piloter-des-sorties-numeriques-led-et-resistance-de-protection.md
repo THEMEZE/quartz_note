@@ -1,5 +1,5 @@
 ---
-title: "Exercice 2 — Piloter des sorties numériques : LED et résistance de protection"
+title: "Exercice 3 — Piloter des sorties numériques : LED et résistance de protection"
 tags:
   - td
   - bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique
@@ -7,7 +7,7 @@ tags:
 
 [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/index|⬅ Retour]] · <a href="/pdfs/td01_Protis_enonce.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td01_Protis_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td01_Protis_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td01_Protis_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
-### Exercice 2. Piloter des sorties numériques : LED et résistance de protection *(facultatif)*
+### Exercice 3. Piloter des sorties numériques : LED et résistance de protection *(facultatif)*
 
 *⭐ Indispensable · Difficulté ●●○○○ · ⏱ 45 min · Type : Câblage et programmation*
 
@@ -78,7 +78,7 @@ programme qui les allume de manière complémentaire chaque seconde.
 
 
 > [!success]- ✅ Correction
-> R > (3,3 - V_F) / I_Fmax ; valeur normalisée supérieure.
+> R > (3,3 − V_F) / I_Fmax ; valeur normalisée supérieure.
 
 
 > [!example]- 📝 Solution détaillée

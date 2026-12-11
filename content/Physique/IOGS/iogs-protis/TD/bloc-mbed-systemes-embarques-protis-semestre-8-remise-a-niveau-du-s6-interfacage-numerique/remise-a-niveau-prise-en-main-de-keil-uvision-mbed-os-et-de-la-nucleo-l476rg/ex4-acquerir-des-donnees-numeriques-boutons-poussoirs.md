@@ -1,5 +1,5 @@
 ---
-title: "Exercice 3 — Acquérir des données numériques : boutons-poussoirs"
+title: "Exercice 4 — Acquérir des données numériques : boutons-poussoirs"
 tags:
   - td
   - bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique
@@ -7,7 +7,7 @@ tags:
 
 [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/index|⬅ Retour]] · <a href="/pdfs/td01_Protis_enonce.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td01_Protis_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td01_Protis_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td01_Protis_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
 
-### Exercice 3. Acquérir des données numériques : boutons-poussoirs *(facultatif)*
+### Exercice 4. Acquérir des données numériques : boutons-poussoirs *(facultatif)*
 
 *⭐ Indispensable · Difficulté ●●○○○ · ⏱ 45 min · Type : Câblage et programmation*
 
@@ -122,5 +122,5 @@ l'état des entrées.
 
 
 > [!note] 🔗 Voir aussi
-> [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex4-interruptions-sur-evenements-externes-scrutation-contre-interruption|Exercice 4 — Interruptions sur événements externes : scrutation contre interruption]]
+> [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex5-interruptions-sur-evenements-externes-scrutation-contre-interruption|Exercice 5 — Interruptions sur événements externes : scrutation contre interruption]]
 

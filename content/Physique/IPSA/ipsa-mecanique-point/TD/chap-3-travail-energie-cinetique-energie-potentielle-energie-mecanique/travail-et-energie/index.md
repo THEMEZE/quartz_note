@@ -11,7 +11,7 @@ tags:
 > Séance 5
 
 
-<a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a> · <a href="/pdfs/td5_PhV111_corrige.pdf" target="_blank" rel="noopener">📄 Corrigé</a> · <a href="/pdfs/td5_PhV111_fiche.pdf" target="_blank" rel="noopener">📄 Fiche enseignant</a>
+<a href="/pdfs/td5_PhV111_enonces.pdf" target="_blank" rel="noopener">📄 Énoncé</a> · <a href="/pdfs/td5_PhV111_aides.pdf" target="_blank" rel="noopener">📄 Aides</a>
 
 > [!question]- 🪝 Accroche
 > **Sans calculer l'accélération : la hauteur d'une montagne russe**
@@ -55,27 +55,6 @@ tags:
 > **Articuler énergie et dynamique**
 >
 > Savoir utiliser l'énergie pour la vitesse, puis la loi de Newton projetée (radialement) pour la réaction, et en déduire des conditions de décollage ($N=0$), de passage ou de glissement.
-
-> [!info]- 🧑‍🏫 Objectifs pédagogiques
-> **Positionnement du TD**
->
-> Le TD4 traitait tout par $\sum\vec F=m\vec a$. Le TD5 montre que **l'énergie est un intégrale première** : elle évite la résolution d'une équation différentielle quand on ne cherche que la vitesse en fonction de la position. Le message à faire passer : **énergie pour la vitesse, Newton pour les forces de liaison**. Les exercices 5 (bille sur sphère) et 7 (puits de potentiel) servent de pont vers le formalisme de Lagrange (multiplicateur de Lagrange $=$ réaction ; $E_p''$ $=$ raideur effective).
->
-> **Trois parcours selon le temps disponible**
->
-> **Parcours essentiel** (environ 2 h 30) : exercices 1, 2, 3, 4.
->
-> **Parcours renforcé** (environ $+1$ h) : exercice 5 (bille sur sphère, questions (a) à (e)) et exercice 6 (chaîne sur table).
->
-> **Parcours approfondi** (CPGE/licence) : exercice 5 complet (Lagrange, roulement) et exercice 7 (Lennard-Jones, petites oscillations).
->
-> **Compétences évaluables**
->
-> **S'approprier** : identifier système, état initial et état final. **Analyser** : choisir le théorème (énergie cinétique, mécanique, Newton radial) et dire quelles forces travaillent. **Réaliser** : calculs littéraux, intégrales, développements limités. **Valider** : cas limites, dimension, ordre de grandeur. **Communiquer** : tableau d'énergie « état initial / état final ».
->
-> **Erreurs de rédaction à sanctionner**
->
-> Écrire $E_m$ conservée sans dire pourquoi ; oublier de nommer les forces qui ne travaillent pas ; mélanger l'énergie potentielle $E_p$ et le travail ($W=-\Delta E_p$) ; donner un travail sans préciser le chemin et le signe ; calculer une force de réaction avec l'énergie seule (elle ne s'en déduit pas).
 
 > [!tip]- 📖 Rappel de cours
 > **Travail d'une force**
@@ -147,93 +126,3 @@ tags:
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/ex5-bille-sur-une-sphere-angle-de-decollage|Exercice 5 — (*) Bille sur une sphère : angle de décollage]]
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/ex6-chaine-qui-glisse-d-une-table|Exercice 6 — (*) Chaîne qui glisse d'une table]]
 - [[physique/IPSA/ipsa-mecanique-point/TD/chap-3-travail-energie-cinetique-energie-potentielle-energie-mecanique/travail-et-energie/ex7-puits-de-potentiel-de-lennard-jones|Exercice 7 — (*) Puits de potentiel de Lennard-Jones]]
-
-> [!note]- 🔗 Liens avec d'autres disciplines
-> **Génie mécanique**
->
-> Puissance et couple moteur, rendement ; freinage : l'énergie cinétique est dissipée en chaleur dans les disques ($d\propto v^2$).
->
-> **Chimie et physique moléculaire**
->
-> Potentiel de Lennard-Jones : modèle des liaisons faibles entre atomes de gaz rares ; énergie de liaison, longueur de liaison, vibration.
->
-> **Parcs d'attractions et sécurité**
->
-> Dimensionnement d'un looping non circulaire (clothoïde) pour limiter l'accélération verticale ; hauteur minimale de la première descente.
->
-> **Énergétique**
->
-> Énergie hydraulique : $E=mgh$ ; puissance d'un barrage $P=\rho\,Q\,g\,h\,\eta$.
-
-> [!warning]- 🪤 Écueils classiques
-> **Confondre travail et énergie potentielle**
->
-> $W_{\rm poids}=-mg\Delta z$ est le travail ; $E_p=mgz$ est l'énergie potentielle. Le premier est un échange entre deux états, la seconde une fonction d'état définie à une constante près. On écrit $W=-\Delta E_p$, jamais $W=E_p$.
->
-> **Penser que « la tension ne travaille pas » signifie « conservative »**
->
-> La tension d'un fil de pendule est perpendiculaire à $\vec v$ : $\vec T\cdot\vec v=0$, donc $W=0$. On peut alors écrire $E_m$ conservée, mais $\vec T$ n'a pas d'énergie potentielle associée.
->
-> **Appliquer $E_m$ conservée en présence de frottement**
->
-> Avec un frottement de glissement : $\Delta E_m=W_f<0$, avec $W_f=-\mu N\ell$ ($\ell$ longueur parcourue, et non déplacement net). L'énergie dissipée est convertie en chaleur.
->
-> **Déduire une réaction de l'énergie seule**
->
-> Les forces de liaison ne travaillent pas : l'énergie ne les « voit » pas. Pour $N$ ou $T$ il faut projeter la loi de Newton sur la normale.
->
-> **Oublier la constante dans $E_p$**
->
-> Seules les **différences** $E_p(B)-E_p(A)$ ont un sens physique. Choisir une origine commode ($E_p(0)=0$), mais ne pas en changer au milieu du raisonnement.
->
-> **Mauvaise lecture de la distance dans le TEC**
->
-> Pour une force constante parallèle au mouvement : $W=F\,d$ avec $d$ distance parcourue. Pour arrêter un mobile de $E_c=\tfrac12mv^2$ avec $F$ : $d=\dfrac{mv^2}{2F}$, **proportionnelle à $v^2$** (distance de freinage $\times4$ quand $v$ double).
->
-> **Résultats contre-intuitifs dans le looping et la sphère**
->
-> Le point le plus critique n'est pas toujours le sommet : pour un contact unilatéral ($N\ge0$), on cherche le **pire cas** sur tout le trajet (cf. TD4, voiture sur une bosse).
-
-> [!tip]- 🎙️ Conseils d'animation
-> **Un tableau d'énergie avant tout calcul**
->
-> Faire remplir « état initial / état final » avec $E_c$, $E_p$, travaux des forces non conservatives. Beaucoup d'erreurs de signe disparaissent quand le tableau est écrit.
->
-> **Expérience flash : bille sur un rail avec looping**
->
-> Lâcher une bille de différentes hauteurs sur un rail à looping : mesurer $H_{\min}$ et comparer à $\tfrac52R$ (la valeur mesurée est plus grande car la bille roule ; voir exercice 5, version « roulement »).
->
-> **Prédire avant de calculer**
->
-> Bille sur sphère : à quelle hauteur décolle-t-elle (à $\tfrac12R$, $\tfrac23R$, au sol) ? Demander un vote avant le calcul ; la valeur $\cos\theta_d=2/3$ surprend et frappe les esprits.
->
-> **Python pour les diagrammes d'énergie**
->
-> Tracer $E_p(x)$ de Lennard-Jones et la droite $E_m$ pour différentes valeurs ; résoudre numériquement l'équation du mouvement et comparer la période à $2\pi\sqrt{m/E_p''}$.
->
-> **Gestion de l'hétérogénéité**
->
-> Les étudiants rapides abordent les exercices 5, 6, 7. Les autres consolident sur 1 à 4. Réserver cinq minutes en fin de séance pour « énergie ou Newton ? : comment choisir ».
-
-> [!success]- 🏁 Bilan pédagogique
-> **Ce qu'il faut savoir faire à la fin du TD**
->
-> Calculer un travail et une puissance ; écrire le TEC et en tirer une distance ou une vitesse ; justifier la conservation de $E_m$ ; reconnaître une force conservative et trouver son $E_p$ ; lire un diagramme d'énergie ; combiner énergie (pour $v$) et Newton (pour $N$) afin d'obtenir une condition de décollage.
->
-> **Résultats marquants du TD**
->
-> Force constante : $W=\vec F\cdot\overrightarrow{AB}$ ; TEC : $\Delta E_c=\sum W$ ; ressort : $E_p=\tfrac12kx^2$, $v_O=\sqrt{v_A^2+ka^2/m}$ ; looping : $v_{\min}=\sqrt{gR}$ en haut, $H_{\min}=\tfrac52R$, $N_{\rm bas}=6mg$ ; bille sur sphère : $\cos\theta_d=\tfrac23$, $v_d=\sqrt{2gR/3}$ ; chaîne sur table : $x(t)=x_0\cosh\sqrt{g/L}\,t$ ; Lennard-Jones : $r_{\rm eq}=2^{1/6}\sigma$, $k_{\rm eff}=72\varepsilon/(2^{1/3}\sigma^2)$.
->
-> **Ce qui sera réutilisé dans la suite**
->
-> Les états liés et le diagramme d'énergie reviennent pour les forces centrales (potentiel effectif de Kepler). L'énergie comme intégrale première prépare le formalisme de Lagrange et de Hamilton. Les chocs du TD6 sont l'inverse : l'énergie n'y est **pas** conservée, la quantité de mouvement oui.
-
-> [!question]- 🔭 Aller plus loin — CPGE : Portrait de phase d'un oscillateur
-> Tracer dans le plan $(x,\dot x)$ les courbes à $E_m$ constante pour l'oscillateur harmonique (ellipses) et pour le pendule simple (ellipses déformées, séparatrice, mouvement de rotation). Relier la séparatrice à l'énergie $E_m=2mgL$.
-
-> [!question]- 🔭 Aller plus loin — Licence : Formalisme de Lagrange
-> Pour un système à une coordonnée généralisée $q$ : $L=T-V$, équation d'Euler--Lagrange $\dfrac{\mathrm d}{\mathrm dt}\dfrac{\partial L}{\partial\dot q}-\dfrac{\partial L}{\partial q}=0$. Retrouver le pendule simple ($L=\tfrac12mR^2\dot\theta^2+mgR\cos\theta$) et le ressort. Avec une liaison $f(q)=0$ ajouter un multiplicateur $\lambda$ : $\lambda$ s'identifie à la réaction (voir exercice 5).
-
-> [!question]- 🔭 Aller plus loin — Master : Énergie et invariance par translation du temps
-> L'énergie $H=\sum p\dot q-L$ est conservée quand $L$ ne dépend pas explicitement du temps (théorème de Noether). Discuter pourquoi l'énergie d'un oscillateur dont la raideur dépend du temps n'est pas conservée.
-

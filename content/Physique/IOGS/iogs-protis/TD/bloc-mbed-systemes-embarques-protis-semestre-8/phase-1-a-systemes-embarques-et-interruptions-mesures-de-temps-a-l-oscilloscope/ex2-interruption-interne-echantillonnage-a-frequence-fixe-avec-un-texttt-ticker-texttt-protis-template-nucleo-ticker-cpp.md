@@ -150,6 +150,30 @@ et évaluer l'impact de l'affichage.
 > Au-delà, les appels se chevauchent ou sont perdus : la fréquence
 > mesurée sur \texttt{S1} cesse de suivre la consigne et la boucle
 > principale n'est plus exécutée.
+>
+> **Variante recommandée : drapeau levé par le Ticker**
+>
+> Même principe pour le \texttt{Ticker} : la routine ne fait que lever un
+> drapeau (ou accumuler une mesure) ; l'affichage est fait dans \texttt{main}.
+> \begin{verbatim}
+> Ticker horloge;
+> volatile bool evenement = false;
+>
+> void tick() { evenement = true; }
+>
+> int main() {
+>     horloge.attach(&tick, 500ms);     // toutes les 0,5 s
+>     while (true) {
+>         if (evenement) {
+>             evenement = false;
+>             /* traitement : lecture ADC, calcul, affichage... */
+>         }
+>         thread_sleep_for(10);
+>     }
+> }
+> \end{verbatim}
+> Condition : la durée du traitement doit rester inférieure à la période du
+> \texttt{Ticker}, sinon des événements sont fusionnés (le drapeau est déjà levé).
 
 
 **q1.** Décrire le fonctionnement du code (organigramme et chronogramme) et
@@ -316,5 +340,5 @@ fréquence maximale ?
 
 
 > [!note] 🔗 Voir aussi
-> [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex7-interruptions-sur-evenements-internes-le-texttt-ticker|Exercice 7 — Interruptions sur événements internes : le \texttt{Ticker}]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-b-traitement-du-signal-embarque-moyenne-glissante-capteur-analogique/ex1-moyenne-glissante-sur-10-echantillons-acquisition-filtrage-et-restitution-analogique|Exercice 1 — Moyenne glissante sur 10 échantillons : acquisition, filtrage et restitution analogique]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-b-traitement-du-signal-embarque-moyenne-glissante-capteur-analogique/ex2-capteur-analogique-acquisition-a-intervalle-regulier-avec-moyennage-sur-n-points|Exercice 2 — Capteur analogique : acquisition à intervalle régulier avec moyennage sur $N$ points]]
+> [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex8-interruptions-sur-evenements-internes-le-texttt-ticker|Exercice 8 — Interruptions sur événements internes : le \texttt{Ticker}]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-b-traitement-du-signal-embarque-moyenne-glissante-capteur-analogique/ex1-moyenne-glissante-sur-10-echantillons-acquisition-filtrage-et-restitution-analogique|Exercice 1 — Moyenne glissante sur 10 échantillons : acquisition, filtrage et restitution analogique]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-b-traitement-du-signal-embarque-moyenne-glissante-capteur-analogique/ex2-capteur-analogique-acquisition-a-intervalle-regulier-avec-moyennage-sur-n-points|Exercice 2 — Capteur analogique : acquisition à intervalle régulier avec moyennage sur $N$ points]]
 

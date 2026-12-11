@@ -129,11 +129,39 @@ d'exécution ou de répétition.
 > durée de l'appel à \texttt{printf}, plus celle de l'écriture de la
 > broche (négligeable). Entre deux appuis, rien ne bouge : le
 > microcontrôleur n'exécute que la boucle vide.
-> %\begin{verbatim}
-> %Bouton   ‾‾‾‾‾‾\_______/‾‾‾‾‾‾‾‾‾‾‾‾‾\_____/‾‾‾‾‾
-> %S1       ______/‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾\_________
-> %S2       ______|‾|______________________|‾|______   (largeur = durée printf)
-> %\end{verbatim}
+> \begin{verbatim}
+> Bouton   ‾‾‾‾‾‾\_______/‾‾‾‾‾‾‾‾‾‾‾‾‾\_____/‾‾‾‾‾
+> S1       ______/‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾\_________
+> S2       ______|‾|______________________|‾|______   (largeur = durée printf)
+> \end{verbatim}
+>
+> **Variante recommandée : drapeau et traitement dans la boucle principale**
+>
+> Version recommandée : la routine ne fait que lever un drapeau
+> \texttt{volatile} ; le traitement (affichage, calcul) se fait dans la
+> boucle principale. La routine reste de l'ordre de la microseconde, ce qui
+> évite de retarder les autres événements.
+> \begin{verbatim}
+> InterruptIn bouton(PC_13, PullUp);
+> DigitalOut  led(LED1);
+> volatile bool changement = false;     // drapeau partage ISR / main
+>
+> void appui() { changement = true; }   // ISR : tres courte
+>
+> int main() {
+>     bouton.fall(&appui);              // front descendant (bouton actif bas)
+>     while (true) {
+>         if (changement) {             // traitement dans la boucle
+>             changement = false;
+>             led = !led;
+>             printf("Appui detecte\r\n");
+>         }
+>         thread_sleep_for(10);
+>     }
+> }
+> \end{verbatim}
+> Les codes du dossier \texttt{codes/} utilisent cette structure
+> partout où l'affichage n'est pas l'objet de la mesure.
 
 
 **q1.** Quels sont les éléments mis en œuvre dans ce programme (entrées,
@@ -324,5 +352,5 @@ d'une action.
 
 
 > [!note] 🔗 Voir aussi
-> [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex4-interruptions-sur-evenements-externes-scrutation-contre-interruption|Exercice 4 — Interruptions sur événements externes : scrutation contre interruption]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex5-sorties-modulees-en-largeur-d-impulsion-pwm-variation-de-luminosite-d-une-led|Exercice 5 — Sorties modulées en largeur d'impulsion (PWM) : variation de luminosité d'une LED]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-c-pilotage-d-un-composant-de-puissance-moteur-a-courant-continu-ou-bandeau-de-leds-rgb/ex1-pilotage-en-vitesse-d-un-moteur-a-courant-continu-par-pont-en-h-pololu-4843-encodeur-en-quadrature|Exercice 1 — Pilotage en vitesse d'un moteur à courant continu par pont en H (Pololu 4843, encodeur en quadrature)]]
+> [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex5-interruptions-sur-evenements-externes-scrutation-contre-interruption|Exercice 5 — Interruptions sur événements externes : scrutation contre interruption]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8-remise-a-niveau-du-s6-interfacage-numerique/remise-a-niveau-prise-en-main-de-keil-uvision-mbed-os-et-de-la-nucleo-l476rg/ex6-sorties-modulees-en-largeur-d-impulsion-pwm-variation-de-luminosite-d-une-led|Exercice 6 — Sorties modulées en largeur d'impulsion (PWM) : variation de luminosité d'une LED]] · [[physique/IOGS/iogs-protis/TD/bloc-mbed-systemes-embarques-protis-semestre-8/phase-1-c-pilotage-d-un-composant-de-puissance-moteur-a-courant-continu-ou-bandeau-de-leds-rgb/ex1-pilotage-en-vitesse-d-un-moteur-a-courant-continu-par-pont-en-h-pololu-4843-encodeur-en-quadrature|Exercice 1 — Pilotage en vitesse d'un moteur à courant continu par pont en H (Pololu 4843, encodeur en quadrature)]]
 
