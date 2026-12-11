@@ -125,7 +125,9 @@ On considère deux oscillateurs mécaniques dissymétriques. Les masses sont ide
 > [!success]- ✅ Correction
 > **Système**
 >
-> $$m\ddot x_1=-kx_1+2k(x_2-x_1),\qquad m\ddot x_2=-2k(x_2-x_1)-4kx_2,$$
+> $$
+> m\ddot x_1=-kx_1+2k(x_2-x_1),\qquad m\ddot x_2=-2k(x_2-x_1)-4kx_2,
+> $$
 > soit, avec $\omega_0^2=k/m$ : $\ddot x_1+3\omega_0^2x_1-2\omega_0^2x_2=0$ et $\ddot x_2+6\omega_0^2x_2-2\omega_0^2x_1=0$. Le changement $S,D$ n'est pas adapté.
 
 
@@ -137,7 +139,9 @@ On considère deux oscillateurs mécaniques dissymétriques. Les masses sont ide
 >
 >
 > Le mouvement est horizontal : la pesanteur et la réaction du support se compensent ; le principe fondamental projeté sur $\vec e_x$ est exact (les ressorts sont rectilignes) : ici *aucune approximation n'est nécessaire*, le système est linéaire exactement. **Équations :**
-> $$m\ddot x_1=-kx_1+2k(x_2-x_1)=-3kx_1+2kx_2,\qquad m\ddot x_2=-2k(x_2-x_1)-4kx_2=2kx_1-6kx_2.$$
+> $$
+> m\ddot x_1=-kx_1+2k(x_2-x_1)=-3kx_1+2kx_2,\qquad m\ddot x_2=-2k(x_2-x_1)-4kx_2=2kx_1-6kx_2.
+> $$
 >
 > **Contrôle des signes par l'absurde**
 >
@@ -146,7 +150,9 @@ On considère deux oscillateurs mécaniques dissymétriques. Les masses sont ide
 > **Forme canonique**
 >
 > Avec $\omega_0^2=k/m$ :
-> $$\boxed{\ddot x_1+3\omega_0^2x_1-2\omega_0^2x_2=0},\qquad\boxed{\ddot x_2+6\omega_0^2x_2-2\omega_0^2x_1=0}.$$
+> $$
+> \boxed{\ddot x_1+3\omega_0^2x_1-2\omega_0^2x_2=0},\qquad\boxed{\ddot x_2+6\omega_0^2x_2-2\omega_0^2x_1=0}.
+> $$
 > Le corrigé de l'établissement écrit « $\omega_0^2=\sqrt{k/m}$ » : c'est $\omega_0^2=k/m$.
 >
 > **Le changement de variables $S$, $D$ est-il adapté ?**
@@ -154,7 +160,9 @@ On considère deux oscillateurs mécaniques dissymétriques. Les masses sont ide
 > La condition établie à l'exercice 1 est : coefficients diagonaux égaux et couplage réciproque. Ici les diagonales valent $3\omega_0^2$ et $6\omega_0^2$ : elles diffèrent, car la masse 1 est reliée à un ressort $k$ et la masse 2 à un ressort $4k$. Le système n'est pas invariant par échange des deux masses. **La réponse est non.**
 >
 > Pour s'en convaincre, *sans que le calcul soit demandé*, on obtient en additionnant et en soustrayant et en posant $x_1=(S+D)/2$, $x_2=(S-D)/2$ :
-> $$\ddot S+\omega_0^2\Big(\tfrac52S-\tfrac32D\Big)=0,\qquad\ddot D+\omega_0^2\Big(-\tfrac32S+\tfrac{13}2D\Big)=0.$$
+> $$
+> \ddot S+\omega_0^2\Big(\tfrac52S-\tfrac32D\Big)=0,\qquad\ddot D+\omega_0^2\Big(-\tfrac32S+\tfrac{13}2D\Big)=0.
+> $$
 > Les équations restent couplées : on a seulement remplacé un couplage par un autre. (Les équations en $S$ et $D$ du corrigé de l'établissement ne sont pas correctes : coefficients $\omega_0^2/2$ au lieu de $5\omega_0^2/2$ dans la première, et rôles de $S$ et $D$ intervertis dans la seconde.) L'idée reste valable sous une forme généralisée : voir la question suivante.
 
 
@@ -181,7 +189,9 @@ On considère deux oscillateurs mécaniques dissymétriques. Les masses sont ide
 >
 > **Solution générale**
 >
-> $$x_1=A'\cos(\omega't+\varphi')+A''\cos(\omega''t+\varphi''),\qquad x_2=\frac{A'}2\cos(\omega't+\varphi')-2A''\cos(\omega''t+\varphi'').$$
+> $$
+> x_1=A'\cos(\omega't+\varphi')+A''\cos(\omega''t+\varphi''),\qquad x_2=\frac{A'}2\cos(\omega't+\varphi')-2A''\cos(\omega''t+\varphi'').
+> $$
 >
 > **Battements**
 >
@@ -196,18 +206,138 @@ On considère deux oscillateurs mécaniques dissymétriques. Les masses sont ide
 > **Méthode du mathématicien : déterminant et vecteurs propres**
 >
 > Posons $\lambda=\omega^2/\omega_0^2$ :
-> $$\det\begin{pmatrix}3-\lambda&-2\\-2&6-\lambda\end{pmatrix}=(3-\lambda)(6-\lambda)-4=\lambda^2-9\lambda+14=(\lambda-2)(\lambda-7).$$
+> $$
+> \det\begin{pmatrix}3-\lambda&-2\\-2&6-\lambda\end{pmatrix}=(3-\lambda)(6-\lambda)-4=\lambda^2-9\lambda+14=(\lambda-2)(\lambda-7).
+> $$
 > Donc $\omega'^2=2\omega_0^2$ et $\omega''^2=7\omega_0^2$ ; contrôle : $\mathrm{tr}=9=2+7$, $\det=14=2\times7$.
->
 > **Vecteurs propres.** $\lambda=2$ : $(3-2)A_1-2A_2=0$, donc $A_1=2A_2$, vecteur $u'=(2,1)$. $\lambda=7$ : $(3-7)A_1-2A_2=0$, donc $A_2=-2A_1$, vecteur $u''=(1,-2)$. Ils sont orthogonaux : $u'\cdot u''=2-2=0$ (matrice symétrique, $M=mI$).
 >
 > **Méthode du physicien : combinaisons qui se referment**
 >
 > Cherchons $c=x_1+\beta x_2$ avec $\ddot c=-\omega^2c$. On calcule $\ddot c=-\omega_0^2\big[(3-2\beta)x_1+(6\beta-2)x_2\big]$. Pour que ce soit proportionnel à $c$, il faut $\dfrac{6\beta-2}{3-2\beta}=\beta$, soit $2\beta^2+3\beta-2=0$, de racines $\beta=\tfrac12$ et $\beta=-2$. Les combinaisons sont donc
-> $$q'=x_1+\tfrac12x_2\ \propto\ 2x_1+x_2:\ \ddot q'=-2\omega_0^2q',\qquad q''=x_1-2x_2:\ \ddot q''=-7\omega_0^2q''.$$
+> $$
+> q'=x_1+\tfrac12x_2\ \propto\ 2x_1+x_2:\ \ddot q'=-2\omega_0^2q',\qquad q''=x_1-2x_2:\ \ddot q''=-7\omega_0^2q''.
+> $$
 > (Vérification : $2\ddot x_1+\ddot x_2=-\omega_0^2(4x_1+2x_2)$ et $\ddot x_1-2\ddot x_2=-7\omega_0^2(x_1-2x_2)$.) Dans le cas symétrique de l'exercice 1 la même équation donne $\beta=\pm1$, c'est-à-dire $S$ et $D$ : **$S$ et $D$ étaient le cas particulier $\beta=\pm1$**. Ici les bons coefficients sont $\tfrac12$ et $-2$ ; leur produit vaut $-1$, ce qui traduit l'orthogonalité des modes. On retrouve exactement les valeurs propres, sans le dire.
 >
 > **Angle de mélange.** Les axes propres sont tournés de $\theta=\arctan\tfrac12\simeq26{,}6^\circ$ par rapport aux axes $(x_1,x_2)$, avec $\tan2\theta=\dfrac{2b}{a-c}=\dfrac43$ (en prenant $a=3$, $c=6$, $b=-2$). Le cas symétrique $a=c$ donnerait $\theta=45^\circ$.
+>
+> **Méthode du mathématicien : déterminant et vecteurs propres**
+>
+> **Écriture matricielle .**\\
+> $$
+> \left \{ 
+> \begin{array}{rclll}
+> m \ddot{x}_1 & = & -3 k x_1 & + & 2 k x_2 \\
+> m \ddot{x}_2 & = & +2 k x_1 & - & 6 k x_2 
+> \end{array}
+> \right .
+> \quad 
+> \Longrightarrow 
+> \quad 
+> m 
+> \underbrace{
+> \left (
+> \begin{array}{c}
+> \ddot{x}_1 \\
+> \ddot{x}_2
+> \end{array}
+> \right )
+> }_{\ddot{X}}
+> = 
+> \underbrace{
+> k
+> \left ( 
+> \begin{array}{cc}
+> -3 & 2  \\
+> 2 & -6
+> \end{array}
+> \right )
+> }_{-K}
+> \underbrace{
+> \left (
+> \begin{array}{c}
+> x_1 \\
+> x_2
+> \end{array}
+> \right )
+> }_{X}
+> $$
+> Ou encore 
+> $$
+> M \ddot{X} + K X = 0 \quad \mbox{avec} \quad M = m \underbrace{\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}}_{I_2} \quad \mbox{et} \quad K = k \underbrace{\begin{pmatrix} 3 & -2 \\ -2 & 6 \end{pmatrix}}_{A} 
+> $$
+>
+> **Diagonalisation de la matrce $A$ .**
+>
+>
+> - $A$ est symetrique donc d'après le **théorme spectrale** : (i) les valeurs propres de $A$ sont réelles; (ii) $A$ est diagonalisable; (iii) il existe une base orthonormée de vecteurs propres de $A$
+>   % 
+>
+> 1. %
+> 2. les valeurs propres de $A$ sont réelles
+>   %
+> 3. $A$ est diagonalisable
+>   %
+> 4. il existe une base orthonormée de vecteurs propres de $A$
+>   %
+> - On définit son **polynôme caractéristique :** $\chi_A(X)=\det(X\operatorname{Id}_E-A)$ :
+>   $$
+>     \chi_A(X) = \det \begin{vmatrix} X - 3 & 2 \\ 2 & X - 6 \end{vmatrix} = (X -3)(X-6) -4 = X^2 -9X +18 -4 = (X -2)(X -7)
+>   $$
+> - d'après le **théorème de Cayley-Hamilton :** $\chi_A(A) = 0$. Or les valeurs propres $\lambda$ de $A$ sont aussi racine d'un polynôme annulateur de $A$ donc $\chi_A(\lambda) = 0$. De plus le dégrès de $\chi_A$ est identique à la dimension de $A$ donc la racine de $\chi_A$ est les spectre de $A$. Donc les valeur propre de $A$ sont $2$ et $7$ ( le spectre $ Sp(A) = \{ 2 , 7 \}$ )
+>
+>
+>
+> **Calculer les vecteur propre de $A$ .**
+> On note $X$ un vecteur propre non nul associè à $\lambda$ une valeur propre de $A$. Soit $A X = \lambda X$ ou encore $(A - \lambda I_2 ) X = 0$. On note $X = ( a , b )^T \in \mathcal {M}_{2,1}(\mathbb{R})$.
+> Si $\lambda = 2$ alors  $A - \lambda I_2 = \begin{pmatrix}  1 & -2 \\ -2 & 4 \end{pmatrix} $. Donc 
+> $$
+> (A - \lambda I_2 ) X = 0 \Rightarrow \left \{ \begin{array}{rcl} a -2b & = & 0 \\ -2a + 4b & = & 0 \end{array} \right . \Rightarrow  a = 2 b \Rightarrow E_2 \doteq \mbox{Ker} ( A -2 I_2 ) = \mbox{Vect} \left \{ \frac{1}{\sqrt{5}} \begin{pmatrix}  2 \\ 1\end{pmatrix} \right \} 
+> $$
+> $A$ est symétrique donc $\displaystyle E_2 \perp E_7 \doteq \mbox{Ker} ( A -7 I_2 ) = \mbox{Vect} \left \{ \frac{1}{\sqrt{5}} \begin{pmatrix}  1 \\ -2\end{pmatrix} \right \} $.\\
+>
+> **La matrice de passage  $P$ .**
+> % $$
+> % P = \frac{1}{\sqrt{5}}\begin{pmatrix} 2 & 1 \\ 1 & -2 \end{pmatrix}
+> % $$
+> Les vecteur propres son orthogonales entre eux donc $P^{-1} = P^T$. Et on a la matrice diagonale 
+> $$
+> P^{-1} A P = D \quad \mbox{avec} \quad P = \frac{1}{\sqrt{5}}\begin{pmatrix} 2 & 1 \\ 1 & -2 \end{pmatrix} \quad \mbox{et}\quad D = \begin{pmatrix} 2 & 0 \\ 0 & 7 \end{pmatrix}.
+> $$
+>
+> **Changement de variable: les coordonnées normales .**
+> $$
+> X = P Q \quad \mbox{avec} \quad Q = \begin{pmatrix} q_1 \\ q_2 \end{pmatrix} \in \mathcal {M}_{2,1}(\mathbb{R}) \quad \mbox{soit} \quad  \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = \frac{1}{\sqrt{5}}\begin{pmatrix} 1 & -2 \\ 2 & 1 \end{pmatrix} \begin{pmatrix} q_1 \\ q_2 \end{pmatrix}.
+> $$
+>
+> **Découplage des équations .**
+> $$
+> M \overbrace{P\ddot{Q}}^{\ddot{X}} + k A \overbrace{PQ}^{X}  = 0 \quad \overset{\times P^{-1}}{\Longrightarrow} \quad \underbrace{P^{-1} M P}_{M} \ddot{Q} + k \underbrace{P^{-1} A P}_{D} Q = 0 \quad \overset{\times M^{-1}}{\Longrightarrow} \quad \ddot{Q} + \overbrace{\omega_0^2}^{k/m} D Q = 0 .
+> $$
+> Soit comme $D$ est diagonale, et en notant $\omega_1 = \sqrt{2} \omega_0$ et $\omega_2 = \sqrt{7} \omega_0$ et $A_1 , A_2 , \varphi_1 , \varphi_2 \in \mathbb{R}$ :
+> $$
+> \left \{ 
+> \begin{array}{rcl}
+>   \ddot{q}_1 + 2 \omega_0^2  q_1 & = & 0 \\
+>   \ddot{q}_2 + 7 \omega_0^2  q_2 & = & 0
+> \end{array}
+> \right .
+> \quad \Longrightarrow \quad 
+> \left \{ 
+> \begin{array}{rcl}
+>    q_1 & = & A_1 \cos ( \omega_1 t + \varphi_1 ) \\
+>    q_2 & = & A_2 \cos ( \omega_2 t + \varphi_2 )
+> \end{array}
+> \right .
+> \quad \overset{X = P Q}{\Longrightarrow} \quad 
+> \left \{ 
+> \begin{array}{rcl}
+>    x_1 & = & \displaystyle \frac{1}{\sqrt{5}} \left (2  A_1 \cos ( \omega_1 t + \varphi_1)  + A_2 \cos ( \omega_2 t + \varphi_2 )  \right ) \\
+>    x_2 & = & \displaystyle \frac{1}{\sqrt{5}} \left (1  A_1 \cos ( \omega_1 t + \varphi_1  - 2 A_2 \cos ( \omega_2 t + \varphi_2 )  \right )
+> \end{array}
+> \right .
+> $$
 >
 > **Description des modes**
 >
@@ -220,7 +350,9 @@ On considère deux oscillateurs mécaniques dissymétriques. Les masses sont ide
 > **Solution générale et conditions initiales**
 >
 > Superposition des modes :
-> $$x_1(t)=A'\cos(\omega't+\varphi')+A''\cos(\omega''t+\varphi''),\qquad x_2(t)=\frac{A'}2\cos(\omega't+\varphi')-2A''\cos(\omega''t+\varphi'').$$
+> $$
+> x_1(t)=A'\cos(\omega't+\varphi')+A''\cos(\omega''t+\varphi''),\qquad x_2(t)=\frac{A'}2\cos(\omega't+\varphi')-2A''\cos(\omega''t+\varphi'').
+> $$
 > Les quatre constantes $A',A'',\varphi',\varphi''$ sont fixées par $x_1(0),x_2(0),\dot x_1(0),\dot x_2(0)$. Grâce à l'orthogonalité, on les trouve sans résoudre un système $4\times4$ : par exemple les composantes initiales sur les modes sont $c'=\dfrac{2x_1(0)+x_2(0)}5$ et $c''=\dfrac{x_1(0)-2x_2(0)}5$ (projection sur $u'$ et $u''$ de normes carrées $5$), et $A'=2c'$ (avec la vitesse nulle), $A''=c''$. Excitation sélective d'un mode : choisir les conditions initiales proportionnelles à $u'$ (ou $u''$).
 >
 > **Quels battements et à quelles conditions ?**
