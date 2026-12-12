@@ -126,6 +126,8 @@ Deux pendules simples identiques, de même longueur $\ell$, de même masse $m$, 
 > Avec $x_i=\ell\sin\alpha_i$, $u=d+x_2-x_1$, $v=\ell(\cos\alpha_1-\cos\alpha_2)$, $\ell_s=\sqrt{u^2+v^2}$ :
 > $$m\ell\ddot\alpha_1=-mg\sin\alpha_1+k\frac{\ell_s-d}{\ell_s}(u\cos\alpha_1+v\sin\alpha_1),\qquad m\ell\ddot\alpha_2=-mg\sin\alpha_2-k\frac{\ell_s-d}{\ell_s}(u\cos\alpha_2+v\sin\alpha_2).$$
 >
+> <p style="text-align:center"><a href="/figures/td4_ex1_q1_phv212.svg" target="_blank" rel="noopener"><img src="/figures/td4_ex1_q1_phv212.svg" alt="Schémat" loading="lazy" style="background:#fff;padding:10px;border-radius:10px;max-width:100%;height:auto"></a></p>
+>
 > **Équations linéarisées**
 >
 > $$\ddot x_1+\Big(\frac g\ell+\frac km\Big)x_1-\frac kmx_2=0,\qquad \ddot x_2+\Big(\frac g\ell+\frac km\Big)x_2-\frac kmx_1=0.$$
@@ -466,6 +468,8 @@ Quel est alors le mouvement des pendules ? Calculer la période des battements.
 > $$T_b\simeq\frac{2\pi\omega_1}{k/m}=T_0\,\frac{mg}{k\ell}\qquad\Big(T_0=\frac{2\pi}{\omega_1}\Big).$$
 > La période des battements est la période propre multipliée par le rapport de la raideur gravitationnelle $mg/\ell$ à la raideur du ressort : plus le ressort est faible, plus l'échange est lent.
 >
+> <p style="text-align:center"><a href="/figures/td4_ex1_q4_phv212.svg" target="_blank" rel="noopener"><img src="/figures/td4_ex1_q4_phv212.svg" alt="$x_1=a\sin(\Omega_mt)\sin(\Omega_0t)$ et $x_2=a\cos(\Omega_mt)\cos(\Omega_0t)$" loading="lazy" style="background:#fff;padding:10px;border-radius:10px;max-width:100%;height:auto"></a></p>
+>
 > **Application numérique illustrative et validité**
 >
 > (Données choisies pour illustrer, l'énoncé n'en fournit pas.) Pour $\ell=1{,}00$ m, $m=200$ g, $k=0{,}10\ \mathrm{N\cdot m^{-1}}$ : $\omega_1=3{,}13\ \mathrm{rad\cdot s^{-1}}$ ($T_0=2{,}0$ s), $\omega_c^2=0{,}50\ \mathrm{s^{-2}}$, $\omega_2=3{,}29\ \mathrm{rad\cdot s^{-1}}$, $\omega_2-\omega_1=0{,}156\ \mathrm{rad\cdot s^{-1}}$ et $T_b=40$ s, soit vingt périodes propres avant le retour de l'énergie. L'approximation $T_b\simeq2\pi\omega_1/\omega_c^2=39$ s est correcte à $2{,}4\ \%$.
@@ -505,8 +509,4 @@ Quel est alors le mouvement des pendules ? Calculer la période des battements.
 
 > [!question]- 🔭 Aller plus loin — Master : Généralisation à $N$ pendules
 > $N$ pendules identiques couplés en chaîne par des ressorts possèdent $N$ modes dont les pulsations sont $\omega_p^2=g/\ell+(4k/m)\sin^2\!\big(p\pi/2(N+1)\big)$ (extrémités libres de se déplacer : voir l'exercice 9 pour la version périodique).
-
-
-> [!note] 🔗 Voir aussi
-> [[physique/IPSA/ipsa-physique-ondes/TD/chap-4-oscillateurs-couples-petites-oscillations-modes-propres-et-battements/oscillateurs-couples/ex3-oscillations-libres-et-forcees-d-un-couplage-pendule-chariot|Exercice 3 — Oscillations libres et forcées d'un couplage pendule-chariot]] · [[physique/IPSA/ipsa-physique-ondes/TD/chap-4-oscillateurs-couples-petites-oscillations-modes-propres-et-battements/oscillateurs-couples/ex5-complement-niveau-1-cpge-pendules-couples-par-un-ressort-attache-a-mi-hauteur|Exercice 5 — Complément (niveau 1, CPGE) : pendules couplés par un ressort attaché à mi-hauteur]] · [[physique/IPSA/ipsa-physique-ondes/TD/chap-4-oscillateurs-couples-petites-oscillations-modes-propres-et-battements/oscillateurs-couples/ex8-complement-niveau-3-ens-modes-non-lineaires-de-deux-pendules-couples-stabilite-et-instabilite-parametrique|Exercice 8 — Complément (niveau 3, ENS) : modes non linéaires de deux pendules couplés, stabilité et instabilité paramétrique]] · [[physique/IPSA/ipsa-physique-ondes/TD/chap-4-oscillateurs-couples-petites-oscillations-modes-propres-et-battements/oscillateurs-couples/ex2-couplage-de-deux-oscillateurs-harmoniques-dissymetriques|Exercice 2 — Couplage de deux oscillateurs harmoniques dissymétriques]] · [[physique/IPSA/ipsa-physique-ondes/TD/chap-4-oscillateurs-couples-petites-oscillations-modes-propres-et-battements/oscillateurs-couples/ex6-complement-niveau-2-ambitieux-trois-masses-quatre-ressorts-diagonalisation-et-perturbation|Exercice 6 — Complément (niveau 2, ambitieux) : trois masses, quatre ressorts, diagonalisation et perturbation]] · [[physique/IPSA/ipsa-physique-ondes/TD/chap-4-oscillateurs-couples-petites-oscillations-modes-propres-et-battements/oscillateurs-couples/ex7-complement-niveau-2-ambitieux-oscillateurs-desaccordes-anticroisement-et-transfert-d-energie|Exercice 7 — Complément (niveau 2, ambitieux) : oscillateurs désaccordés, anticroisement et transfert d'énergie]] · [[physique/IPSA/ipsa-physique-ondes/TD/chap-4-oscillateurs-couples-petites-oscillations-modes-propres-et-battements/oscillateurs-couples/ex9-complement-niveau-3-ens-anneau-de-n-oscillateurs-modes-de-fourier-et-propagation-du-signal|Exercice 9 — Complément (niveau 3, ENS) : anneau de N oscillateurs, modes de Fourier et propagation du signal]] · [[physique/IPSA/ipsa-physique-ondes/TD/chap-4-oscillateurs-couples-petites-oscillations-modes-propres-et-battements/oscillateurs-couples/ex4-frequence-propre-d-une-molecule-diatomique|Exercice 4 — Fréquence propre d'une molécule diatomique]]
 
