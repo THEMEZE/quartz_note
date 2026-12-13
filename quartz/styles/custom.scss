@@ -1,3 +1,35 @@
 @use "./variables.scss" as *;
 
+
+/* Défilement horizontal des équations longues */
+.katex-display {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--darkgray) transparent;
+}
+
+/* Barre de défilement visible sur Chrome / Safari */
+.katex-display::-webkit-scrollbar {
+  height: 7px;
+}
+
+.katex-display::-webkit-scrollbar-thumb {
+  background: var(--darkgray);
+  border-radius: 10px;
+}
+
+.katex-display::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Éviter que les équations soient coupées dans les callouts */
+.callout-content {
+  min-width: 0;
+}
+
+
 // put your custom CSS here!
