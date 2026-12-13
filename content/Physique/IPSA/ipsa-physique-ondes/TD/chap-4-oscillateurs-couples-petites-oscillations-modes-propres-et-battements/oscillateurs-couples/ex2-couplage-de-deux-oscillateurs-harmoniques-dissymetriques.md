@@ -265,22 +265,22 @@ On considère deux oscillateurs mécaniques dissymétriques. Les masses sont ide
 > $$
 > Ou encore 
 > $$
-> M \ddot{X} + K X = 0 \quad \mbox{avec} \quad M = m \underbrace{\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}}_{I_2} \quad \mbox{et} \quad K = k \underbrace{\begin{pmatrix} 3 & -2 \\ -2 & 6 \end{pmatrix}}_{A} 
+> M \ddot{X} + K X = 0 \quad \mathrm{{avec} \quad M = m \underbrace{\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}}_{I_2} \quad \mathrm{{et} \quad K = k \underbrace{\begin{pmatrix} 3 & -2 \\ -2 & 6 \end{pmatrix}}_{A} 
 > $$
 >
 > **Diagonalisation de la matrce $A$ .**
 >
 >
 > - $A$ est symetrique donc d'après le **théorme spectrale** : (i) les valeurs propres de $A$ sont réelles; (ii) $A$ est diagonalisable; (iii) il existe une base orthonormée de vecteurs propres de $A$
->   % 
+>   # % 
 >
-> 1. %
+> 1. # %
 > 2. les valeurs propres de $A$ sont réelles
->   %
+>   # %
 > 3. $A$ est diagonalisable
->   %
+>   # %
 > 4. il existe une base orthonormée de vecteurs propres de $A$
->   %
+>   # %
 > - On définit son **polynôme caractéristique :** $\chi_A(X)=\det(X\operatorname{Id}_E-A)$ :
 >   $$
 >     \chi_A(X) = \det \begin{vmatrix} X - 3 & 2 \\ 2 & X - 6 \end{vmatrix} = (X -3)(X-6) -4 = X^2 -9X +18 -4 = (X -2)(X -7)
@@ -293,9 +293,9 @@ On considère deux oscillateurs mécaniques dissymétriques. Les masses sont ide
 > On note $X$ un vecteur propre non nul associè à $\lambda$ une valeur propre de $A$. Soit $A X = \lambda X$ ou encore $(A - \lambda I_2 ) X = 0$. On note $X = ( a , b )^T \in \mathcal {M}_{2,1}(\mathbb{R})$.
 > Si $\lambda = 2$ alors  $A - \lambda I_2 = \begin{pmatrix}  1 & -2 \\ -2 & 4 \end{pmatrix} $. Donc 
 > $$
-> (A - \lambda I_2 ) X = 0 \Rightarrow \left \{ \begin{array}{rcl} a -2b & = & 0 \\ -2a + 4b & = & 0 \end{array} \right . \Rightarrow  a = 2 b \Rightarrow E_2 \doteq \mbox{Ker} ( A -2 I_2 ) = \mbox{Vect} \left \{ \frac{1}{\sqrt{5}} \begin{pmatrix}  2 \\ 1\end{pmatrix} \right \} 
+> (A - \lambda I_2 ) X = 0 \Rightarrow \left \{ \begin{array}{rcl} a -2b & = & 0 \\ -2a + 4b & = & 0 \end{array} \right . \Rightarrow  a = 2 b \Rightarrow E_2 \doteq \mathrm{{Ker} ( A -2 I_2 ) = \mathrm{{Vect} \left \{ \frac{1}{\sqrt{5}} \begin{pmatrix}  2 \\ 1\end{pmatrix} \right \} 
 > $$
-> $A$ est symétrique donc $\displaystyle E_2 \perp E_7 \doteq \mbox{Ker} ( A -7 I_2 ) = \mbox{Vect} \left \{ \frac{1}{\sqrt{5}} \begin{pmatrix}  1 \\ -2\end{pmatrix} \right \} $.\\
+> $A$ est symétrique donc $\displaystyle E_2 \perp E_7 \doteq \mathrm{{Ker} ( A -7 I_2 ) = \mathrm{{Vect} \left \{ \frac{1}{\sqrt{5}} \begin{pmatrix}  1 \\ -2\end{pmatrix} \right \} $.\\
 >
 > **La matrice de passage  $P$ .**
 > % $$
@@ -303,12 +303,12 @@ On considère deux oscillateurs mécaniques dissymétriques. Les masses sont ide
 > % $$
 > Les vecteur propres son orthogonales entre eux donc $P^{-1} = P^T$. Et on a la matrice diagonale 
 > $$
-> P^{-1} A P = D \quad \mbox{avec} \quad P = \frac{1}{\sqrt{5}}\begin{pmatrix} 2 & 1 \\ 1 & -2 \end{pmatrix} \quad \mbox{et}\quad D = \begin{pmatrix} 2 & 0 \\ 0 & 7 \end{pmatrix}.
+> P^{-1} A P = D \quad \mathrm{{avec} \quad P = \frac{1}{\sqrt{5}}\begin{pmatrix} 2 & 1 \\ 1 & -2 \end{pmatrix} \quad \mathrm{{et}\quad D = \begin{pmatrix} 2 & 0 \\ 0 & 7 \end{pmatrix}.
 > $$
 >
 > **Changement de variable: les coordonnées normales .**
 > $$
-> X = P Q \quad \mbox{avec} \quad Q = \begin{pmatrix} q_1 \\ q_2 \end{pmatrix} \in \mathcal {M}_{2,1}(\mathbb{R}) \quad \mbox{soit} \quad  \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = \frac{1}{\sqrt{5}}\begin{pmatrix} 1 & -2 \\ 2 & 1 \end{pmatrix} \begin{pmatrix} q_1 \\ q_2 \end{pmatrix}.
+> X = P Q \quad \mathrm{{avec} \quad Q = \begin{pmatrix} q_1 \\ q_2 \end{pmatrix} \in \mathcal {M}_{2,1}(\mathbb{R}) \quad \mathrm{{soit} \quad  \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = \frac{1}{\sqrt{5}}\begin{pmatrix} 1 & -2 \\ 2 & 1 \end{pmatrix} \begin{pmatrix} q_1 \\ q_2 \end{pmatrix}.
 > $$
 >
 > **Découplage des équations .**

@@ -1,35 +1,26 @@
 @use "./variables.scss" as *;
 
 
-/* Défilement horizontal des équations longues */
-.katex-display {
-  display: block;
-  max-width: 100%;
-  overflow-x: auto;
-  overflow-y: hidden;
-  padding: 0.5rem 0;
-  scrollbar-width: thin;
-  scrollbar-color: var(--darkgray) transparent;
-}
 
-/* Barre de défilement visible sur Chrome / Safari */
-.katex-display::-webkit-scrollbar {
-  height: 7px;
-}
+// put your custom CSS here!
 
-.katex-display::-webkit-scrollbar-thumb {
-  background: var(--darkgray);
-  border-radius: 10px;
-}
-
-.katex-display::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-/* Éviter que les équations soient coupées dans les callouts */
-.callout-content {
+// Défilement horizontal des formules longues dans les callouts
+.callout-content > * {
   min-width: 0;
 }
 
+.callout .katex-display {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 0.3em 0 0.6em; // place pour la barre et les \underbrace
+}
 
-// put your custom CSS here!
+// Seulement si tu utilises MathJax au lieu de KaTeX
+.callout mjx-container[display="true"] {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}

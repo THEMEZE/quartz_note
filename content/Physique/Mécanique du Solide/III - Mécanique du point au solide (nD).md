@@ -258,14 +258,14 @@ Dans $\mathscr R^\ast$, $\vec P_{\mathscr S/\mathscr R^\ast}=\vec 0$, donc d'apr
 
 >[!tip]+ **Théorème de Koenig (moment cinétique).** $\ \boxed{\mathsf L_{\mathscr S/\mathscr R}(A)=\mathsf L_{\mathscr S/\mathscr R^\ast}^\ast+m\,\overrightarrow{AG}\wedge\vec v_{\mathscr R}(G)}$.
 >
->*Démonstration.* $\vec v_{\mathscr R}(M)=\vec v_{\mathscr R^\ast}(M)+\vec v_{\mathscr R}(G)$ donne $\mathsf L_{\mathscr S/\mathscr R^\ast}(A)=\int_{M \in \mathscr S}\overrightarrow{AM}\wedge\vec v_{\mathscr R^\ast}(M)\,dm(M) +\left(\int_{M \in \mathscr S}\overrightarrow{AM}\,dm\right)\wedge\vec v_{\mathscr R}(G)$. Or $\int_{M \in \mathscr S}\overrightarrow{AM}dm(M) =m\overrightarrow{AG}$ et $\int_{M \in \mathscr S}\overrightarrow{AM}\wedge\vec v_{\mathscr R^\ast}(M) dm(M) =\int_{M \in \mathscr S}\left(\overrightarrow{AG}+\overrightarrow{GM}\right)\wedge\vec v_{\mathscr R^\ast}(M) dm(M) =\overrightarrow{AG}\wedge\vec P_{\mathscr S/\mathscr R^\ast}+\mathsf L^\ast_{\mathscr S / \mathscr R}=\mathsf L^\ast_{\mathscr S / \mathscr R}$. $\square$
+>*Démonstration.* $\vec v_{\mathscr R}(M)=\vec v_{\mathscr R^\ast}(M)+\vec v_{\mathscr R}(G)$ donne $\mathsf L_{\mathscr S/\mathscr R}(A)=\int_{M \in \mathscr S}\overrightarrow{AM}\wedge\vec v_{\mathscr R^\ast}(M)\,dm(M) +\left(\int_{M \in \mathscr S}\overrightarrow{AM}\,dm\right)\wedge\vec v_{\mathscr R}(G)$. Or $\int_{M \in \mathscr S}\overrightarrow{AM}dm(M) =m\overrightarrow{AG}$ et $\int_{M \in \mathscr S}\overrightarrow{AM}\wedge\vec v_{\mathscr R^\ast}(M) dm(M) =\int_{M \in \mathscr S}\left(\overrightarrow{AG}+\overrightarrow{GM}\right)\wedge\vec v_{\mathscr R^\ast}(M) dm(M) =\overrightarrow{AG}\wedge\vec P_{\mathscr S/\mathscr R^\ast}+\mathsf L^\ast_{\mathscr S / \mathscr R}=\mathsf L^\ast_{\mathscr S / \mathscr R}$. $\square$
 >ou encore 
 >$$
 >\mathsf {L}_{\mathscr S / \mathscr R}(A) = \int_{M \in \mathscr S} dm(M)\,\overrightarrow{AM}\,  \wedge ( \overbrace{ \vec{v}_{\mathscr R^\ast }(M) + \vec{v}_{\mathscr R }(G) }^{\displaystyle \vec{v}_{\mathscr R }(M)}) = \underbrace{\int_{M \in \mathscr S} dm(M)\, \overrightarrow{AM}\,  \wedge \vec{v}_{\mathscr R^\ast }(M)}_{\displaystyle \mathsf{L}^\ast_{\mathscr S / \mathscr R^\ast }}  \, +   \underbrace{\int_{M \in \mathscr S} dm(M)\, \overrightarrow{AM}}_{\displaystyle m \, \overrightarrow{AG}}\,  \wedge \vec{v}_{\mathscr R }(G)
 >$$
 >donc 
 >$$
->\mathsf{L}_{\mathscr S / \mathscr R}(A) = \underbrace{\mathsf{L}^\ast_{\mathscr S / \mathscr R^\ast}}_{\text{{mouv propre ($\mathscr S/\mathscr R^\ast$)}}} + \underbrace{m \, \overrightarrow{AG} \wedge \vec{v}_{\mathscr R}(G)}_{\text{ mouv d'enssemble ($ G / \mathscr R$)}}.
+>\mathsf{L}_{\mathscr S / \mathscr R}(A) = \underbrace{\mathsf{L}^\ast_{\mathscr S / \mathscr R^\ast}}_{\text{{mouv propre ($\mathscr S/\mathscr R^\ast$)}}} + \underbrace{m \, \overrightarrow{AG} \wedge \vec{v}_{\mathscr R}(G)}_{\text{ mouv d'ensemble ($ G / \mathscr R$)}}.
 >$$
 >. $\square$
 
