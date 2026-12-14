@@ -1,0 +1,172 @@
+---
+title: "Corde de Melde : Pourquoi chercher des solution en $g(t)f(x)$ ?"
+---
+Pour des petite pertubations, l'amplitude des perturbation de la  corde de **Merde** suis l'**équation de D'allembert**
+$$
+(c^{-2}\partial_t^2 - \partial_x^2)y = 0 \quad \mathrm{ou \,\, encore} \quad  \square y = 0 \quad \mathrm{avec} \quad \square \doteq \partial_\mu \partial^\mu 
+$$
+Pourquoi en cours de physique on nous dit si $y(t,0) = y(t,L)=0$, alors on cherche des solutions de la forme $y(t,x)=g(t)f(x)$ ? En quoi cette approche n'est pas complète ? En quoi ça pose problème dans une comprhension complète ?
+
+Mou quand je voie $\square \doteq \partial_\mu \partial^\mu$ j'ai envie par commencer par dir que le commutateur $[\square , \partial_\mu]=0$ et même pour tous polynome P et Q , $[P[\partial],Q[\partial]]=0$, mais après çà .... On cherche le noyau $\mathrm{Ker}\, \square$ ... De la commutation on peut juste dédure que $\partial_\mu (\mathrm{Ker}\, \square) \subseteq \mathrm{Ker}\, \square$  soit que le noyau $\mathrm{Ker}\, \square$ est stable par $\partial_\mu$ . Et puis que chaque espace propre de $\partial_\mu$ est stable par $\square$. Mauvaise piste 
+
+**Tel quel, l'énoncé est faux** : $[\square,\partial_\mu]=0$ n'implique pas que les solutions sont séparées. Par exemple, $u=(x-ct)^3$ vérifie $\square u=0$ mais ne s'écrit pas $g(t)f(x)$.
+
+Ce qu'on peut démontrer, c'est que **toute solution est une somme de fonctions séparées**, sans rien supposer sur sa forme. Il faut pour cela plus que la commutation : une base de vecteurs propres.
+
+### 1. La preuve pour la corde fixée
+$$\partial_t^2u=c^2\partial_x^2u,\qquad u(t,0)=u(t,L)=0,\qquad u\in \mathcal{C}^2$$
+**La base.** L'opérateur $B=-\partial_x^2$, avec ces conditions aux limites, est symétrique et son inverse est compact.
+
+
+>[!info]- Où travailler ?
+>
+>On travaille dans l'espace de **Hilbert** : $$\mathcal{H}=\mathcal{L}^2(]0,L[),\quad \text{muni du produit scalaire }\quad  \langle f,g\rangle =\int_0^L\overline{f(x)}g(x)\,dx.$$
+>Pour une corde fixée: l'espace des solution est dans le domaine : $$D(-\partial_x^2)\doteq \mathcal{H}^2(]0,L[) \cap \mathcal{H}^1_0(]0,L[)$$ 
+> - avec $\mathcal{H}^k(]0,L[) \doteq \{ f \in \mathcal{L}^2(]0,L[) \, \vert \, f' , f'' , \cdots , f^{(k)}\in \mathcal{L}^2(]0,L[) \}$  : l'espace de **Sobolev** 
+> - et $\mathcal{H}^1_0(]0,L[) \equiv \overline{\mathcal C^\infty_c(]0,L[)}^{\mathcal{H}^1(]0,L[)} = \{ f \in \mathcal{H}^1(]0,L[)  \, \vert \,  f(0)=f(L)=0\}$, l'adérence des fonctions infiniement dérivable à support compacte dans $]0,L[$ , pour la norme de $\mathcal{H}^1(]0,L[)$ 
+>Donc  on retiendra que les fonctions solutions sont $f$ telle que :
+>i) $f$ possède deux dérivés faibles dans $\mathcal L^2$
+>ii) $f$ et $f'$ ont les régularités de *Sobolev* correspondantes
+>iii) $f(0) = f(L)=0$, au sens des traces.
+
+
+>[!tip]- Propriétés
+>
+>- Soit $f,g \in D(-\partial_x^2)$, alors $\displaystyle \langle f , - \partial_x^2 g \rangle = - \int_0^L \overline{f} g'' = - \underbrace{[\overline{f} g' ]_0^L}_{0} + \int_0^L \overline{f}' g' = \underbrace{[\overline{f}' g]_0^L}_0 +  \langle - \partial_x^2 f ,  g \rangle$ , plus proprement $$\langle f , - \partial_x^2 g \rangle =  \langle \partial_x f , \partial_x g \rangle = \langle -\partial_x^2 f ,  g \rangle,$$ donc $-\partial_x^2$ est bien **symétrique**.
+>- Soit $f \in D(-\partial_x^2)$ alors $$\langle f , - \partial_x^2 f \rangle = \langle \partial_x f ,  \partial_x f \rangle = \Vert \partial_x f \Vert^2 \geq 0,$$ donc  $\displaystyle \langle \bullet, -\partial_x^2 \bullet \rangle$ est **définie positive**.  Or $\displaystyle \langle f , - \partial_x^2 f \rangle = \Vert \partial_x f \Vert = 0 \Rightarrow f'=0 \Rightarrow f = cont$ or $f(0)=f(L)=0$ donc $f=0$. Ainsi $\displaystyle \langle \bullet , - \partial_x^2 \bullet \rangle$ est **définie strictement positive**. Ceci garenti nottament que l'inverse $(-\partial_x^2)^{-1}$ existe.
+>- Un opérateur linéaire $T:\mathcal H\rightarrow\mathcal H$ est dit compact si : $${ \text{Toute suite bornée }(f_n) \text{ possède une sous-suite }(f_{n_k}) \text{ telle que }Tf_{n_k} \text{ converge.} }$$
+>	- Attention : un opérateur compact n'est pas simplement un opérateur qui envoie les fonctions sur des fonctions régulières. Il possède une propriété de concentration : l'image de toute boule bornée est relativement compacte. En dimension finie, tous les opérateurs linéaires sont compacts. En dimension infinie, ce n'est plus vrai. 
+>	- $-\partial_x^2 f = g \Rightarrow \partial_x f = - \int_0^x g(s) ds + C \Rightarrow f = - \int_0^x (x-s)g(s) ds +Cx +D$ . $f(0)=0 \Rightarrow D =0$; $f(L)=0\Rightarrow C = \frac{1}L \int_0^L (L-s)g(s) ds$.
+>		- Finalement $$\left ((-\partial_x^2)^{-1}g \right )(x)= \int_0^L G(x,s) g(s) ds \quad \mathrm{avec} \quad G(x,s) = \left \{\begin{array}{rcl} \displaystyle \frac{x(L-s)}{L} & si& x \leq s \\ \displaystyle \frac{s(L-x)}{L} & si& x \geq s\end{array}\right. .$$  Cette fonction $G$ est appelé le noyau de **Green** de l'oppérateur 
+>		- $\displaystyle \left ((-\partial_x^2)^{-1}g \right )(x)= \int_0^L G(x,s) g(s) ds$, or, le noyau $G$ est continu sur le carré compact $[0,L]\times[0,L]$. Donc $G\in \mathcal L^2(]0,L[\times]0,L[)$. Un opérateur intégral dont le noyau appartient à $\mathcal L^2$ est un opérateur de **Hilbert-Schmidt**, donc un opérateur compact. Ainsi $${(-\partial_x^2)^{-1}\text{ est compact}.}$$ C'est une démonstration particulièrement élégante.
+>		- **Intuition physique :** résoudre $-f''=g$ avec des extrémités fixées revient à intégrer deux fois la fonction $g$. Cette opération régularise la fonction : les oscillations très rapides de $g$ sont fortement atténuées dans $f$. Il existe aussi une démonstration par le théorème de **Rellich-Kondrachov** : $$(-\partial_x^2)^{-1} \colon \mathcal L^2(]0,L[)\longrightarrow \mathcal H^2(]0,L[)$$ est continu, et l'injection : $$\mathcal H^2(]0,L[)\hookrightarrow \mathcal L^2(]0,L[)$$est compacte.
+
+
+Le théorème spectral donne alors une base hilbertienne de $L^2(0,L)$ :
+
+>[!info]- Pourquoi la compacité donne-t-elle une base de fonctions propres ?**
+>
+>C'est ici qu'intervient le théorème spectral. Puisque $B$ est auto-adjoint, positif et possède un inverse compact, on peut appliquer le théorème spectral aux opérateurs compacts auto-adjoints en considérant : $$T=B^{-1}$$ Cet opérateur est :
+>- compact ;   
+>- auto-adjoint ;   
+>- positif ; 
+>- injectif.
+>
+>Le théorème spectral garantit l'existence d'une base hilbertienne de vecteurs propres de $T$.
+>Autrement dit, il existe une famille orthonormée complète : $$ (e_n)_{n\geq1} $$ et des valeurs propres \(\mu_n>0\) telles que : $$B^{-1}e_n=\mu_ne_n. $$ En appliquant \(B\) : $$ Be_n=\frac1{\mu_n}e_n. $$ Posons :$$ \lambda_n=\frac1{\mu_n}.$$ On obtient :$$ \boxed{ Be_n=\lambda_ne_n. }$$ Ce sont précisément les fonctions propres de notre opérateur différentiel. Résolvons :$$ -e_n''=\lambda_ne_n.$$ Avec :$$ e_n(0)=e_n(L)=0.$$ On retrouve :$$ \lambda_n=\left(\frac{n\pi}{L}\right)^2$$ et :$$ \boxed{ e_n(x)=\sqrt{\frac2L} \sin\left(\frac{n\pi x}{L}\right). }$$
+
+>[!info]- Résumé : toute la chaîne logique
+>
+>Étape 1 — Définition de l'opérateur $$B=-\partial_x^2$$avec conditions de Dirichlet.
+>Étape 2 — Intégration par parties $$\langle f,Bg\rangle=\langle Bf,g\rangle$$ Donc $B$ est symétrique, et même auto-adjoint.
+>Étape 3 — Construction de l'inverse $$B^{-1}g=\int_0^LG(x,s)g(s)\,ds$$ Son noyau est continu et de carré intégrable.
+>Étape 4 — Compacité $$B^{-1}\text{ est Hilbert-Schmidt}$$ Donc \(B^{-1}\) est compact.
+>Étape 5 — Théorème spectral $$\boxed{L^2(0,L)=\overline{\operatorname{Vect}(e_1,e_2,\ldots)}}$$
+
+>[!info]- Le lien avec la mécanique quantique
+>
+>Il y a une analogie très importante avec la mécanique quantique.
+>
+>L'opérateur :$$ B=-\frac{d^2}{dx^2}$$ est, à un facteur constant près, l'opérateur énergie cinétique :$$\widehat H=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}.$$ Pour une particule dans une boîte quantique infinie de longueur $L$, les conditions aux limites sont exactement les mêmes :$$ \psi(0)=\psi(L)=0.$$
+>
+>Les états propres sont donc :$$ \psi_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right).$$Et les énergies :$$ E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}.$$ C'est le même problème spectral que celui des modes propres de la corde de Melde ! La différence physique : pour la corde, les valeurs propres déterminent les fréquences propres de vibration ; pour la particule quantique, elles déterminent les niveaux d'énergie.
+>
+>Une distinction à garder absolument en tête pour l'agrégation :
+>	- Propriété	Ce qu'elle garantit
+>	- Symétrie	Valeurs propres réelles (pour les vecteurs propres).
+>	- Auto-adjonction	Théorie spectrale complète pour les opérateurs auto-adjoints.
+>	- Compacité de l'inverse	Spectre discret, valeurs propres de multiplicité finie, seule accumulation possible à \(+\infty\) pour \(B\).
+>	- Positivité	Valeurs propres strictement positives ici.
+>
+>La combinaison de ces propriétés explique mathématiquement pourquoi une corde de longueur finie et fixée possède une suite discrète de modes propres qui constitue une base complète de ses déformations admissibles.
+
+Les fonctions propres forment une base hilbertienne.
+
+$$e_n(x)=\sqrt{2/L}\,\sin(k_nx),\qquad k_n=n\pi/L$$
+Donc, à chaque instant $t$, **n'importe quelle** solution s'écrit
+$$u(t,x)=\sum_{n\ge1}q_n(t)\,e_n(x),\qquad q_n(t)=\int_0^L u(t,x)\,e_n(x)\,dx$$
+Ce n'est pas une hypothèse : ce sont les coordonnées de $u$ dans une base.
+**L'équation de $q_n$.** On dérive sous l'intégrale, puis on intègre deux fois par parties :
+$$q_n''=c^2\int_0^L\partial_x^2u\;e_n=c^2\big[\partial_xu\,e_n-u\,e_n'\big]_0^L+c^2\int_0^Lu\,e_n''$$
+Le crochet est nul car $u$ et $e_n$ s'annulent aux bords. Comme $e_n''=-k_n^2e_n$ :
+$$q_n''+\omega_n^2q_n=0,\qquad \omega_n=ck_n\qquad\blacksquare$$
+**Où est la commutation ?** Soit $P_nu=\langle u,e_n\rangle e_n$. Le calcul ci-dessus montre que $P_n$ commute avec $A=\partial_t^2+c^2B$. Donc $Au=0 \iff A(P_nu)=0$ pour tout $n$.
+
+Ce sont les **conditions aux limites** qui fixent la base. D'ailleurs $\partial_x$ commute formellement avec $\square$, mais il transforme un sinus en cosinus, qui ne vérifie plus $u(0)=0$. Le bon opérateur est $\partial_x^2$.
+
+**Les conditions initiales** ne changent pas la base, elles fixent les coefficients :
+
+>[!info]- 
+>
+>Sa solution générale est :
+>$$
+>\boxed{ q_n(t)=A_n\cos(\omega_nt)+B_n\sin(\omega_nt). }
+>$$
+>ou encore $q_n \in \mathrm{Vect}\{ t \mapsto \cos(\omega_n t) ; t \mapsto \sin(\omega_n t) \}$. Il reste à déterminer $A_n$ et $B_n$.
+>**Première condition initiale :** À $t=0$ : $u(0,x)=\sum_nq_n(0)e_n(x)=u_0(x).$ En projetant sur $e_n$, grâce à l'orthonormalité :$q_n(0)=\langle u_0,e_n\rangle.$ Donc :$A_n=\langle u_0,e_n\rangle.$
+>**Deuxième condition initiale :** On dérive la série temporellement : $\partial_tu(t,x)=\sum_nq_n'(t)e_n(x).$ À \(t=0\) : $u_1(x)=\sum_nq_n'(0)e_n(x).$ En projetant sur $e_n$ : $q_n'(0)=\langle u_1,e_n\rangle.$ Or : $q_n'(t)=-A_n\omega_n\sin(\omega_nt) +B_n\omega_n\cos(\omega_nt).$ Donc : $q_n'(0)=B_n\omega_n.$ Finalement : $B_n=\frac{\langle u_1,e_n\rangle}{\omega_n}.$
+>On retrouve bien :
+>$$
+>\boxed{ q_n(t)= \underbrace{\langle u_0,e_n\rangle}_{\text{projection de la position initiale}} \cos(\omega_nt) + \underbrace{\frac{\langle u_1,e_n\rangle}{\omega_n}}_{\text{projection de la vitesse initiale}} \sin(\omega_nt). }
+>$$
+>**Exemple concret : on écarte la corde suivant une parabole et on la lâche**
+>Prenons : $u_0(x)=h\frac{4x(L-x)}{L^2}$ et : $u_1(x)=0.$ La corde est initialement déformée en parabole, puis lâchée sans vitesse. On calcule : $a_n=\sqrt{\frac{2}{L}} \int_0^L h\frac{4x(L-x)}{L^2} \sin\left(\frac{n\pi x}{L}\right)dx.$ Après calcul : $\boxed{ a_n= \begin{cases} \displaystyle\frac{8\sqrt{2L}h}{n^3\pi^3} \left(1-(-1)^n\right), & n\geq1. \end{cases} }$ Ainsi, les modes pairs ne sont pas excités, tandis que les modes impairs le sont. La solution est :$\boxed{ u(t,x)=\sum_{n=1}^{+\infty} a_n\cos\left(\frac{n\pi c}{L}t\right) \sqrt{\frac{2}{L}} \sin\left(\frac{n\pi x}{L}\right). }$
+
+$$q_n(t)=\langle u_0,e_n\rangle\cos\omega_nt+\frac{\langle u_1,e_n\rangle}{\omega_n}\sin\omega_nt$$
+
+### 2. La corde de Melde forcée
+
+
+
+Dans l'expérience, un vibreur agite une extrémité : $u(t,0)=a\cos\Omega_0 t$ et $u(t,L)=0$. On se ramène à des bords fixes en posant
+$$v=u-a\cos(\Omega_0 t)\,(1-x/L)$$
+
+>[!info]- Pourquoi poser** $v=u-a\cos(\Omega_0 t)(1-x/L)$ **?**
+>
+>C'est une astuce mathématique essentielle : **on veut transformer des conditions aux limites non homogènes en conditions aux limites homogènes.**
+>En effet, en notant $u_x \equiv \partial_x u$ et $u_t \equiv \partial_t u$ notre problème est : $$ \begin{cases} u_{tt}+2\gamma u_t-c^2u_{xx}=0,\\ u(t,0)=a\cos(\Omega t),\\ u(t,L)=0. \end{cases}$$ Or, pour utiliser la base des sinus : $$ e_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right),$$ il faut que la fonction développée s'annule aux deux extrémités. On construit donc une fonction auxiliaire :$$ w(t,x)=a\cos(\Omega t)\left(1-\frac{x}{L}\right).$$ Elle vérifie exactement les conditions aux limites imposées :$$ w(t,0)=a\cos(\Omega t), \qquad w(t,L)=0.$$ On définit alors :$$ \boxed{v(t,x)=u(t,x)-w(t,x).}$$ Vérifions :$$ v(t,0)=u(t,0)-w(t,0)=0,$$ $$v(t,L)=u(t,L)-w(t,L)=0.$$ On a donc maintenant : $$\boxed{v(t,0)=v(t,L)=0.}$$ C'est précisément ce qu'on voulait !
+>
+>Pourquoi choisir une fonction affine en \(x\) ?
+>Parce que c'est le choix le plus simple : une droite reliant les deux déplacements imposés aux extrémités.
+>On aurait pu choisir une autre fonction \(w\), à condition qu'elle respecte les mêmes conditions aux limites. Le choix n'est pas unique.
+
+
+En ajoutant un amortissement $\gamma>0$, puis en projetant comme ci-dessus :
+$$q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t)$$ $$F_n(t)=a\,\frac{\sqrt{2L}}{n\pi}\left(\Omega^2\cos\Omega t+2\gamma\Omega\sin\Omega t\right)$$
+Une EDP forcée devient une suite d'oscillateurs forcés indépendants. (Si le vibreur est parallèle à la corde, c'est la tension qui oscille : l'excitation est alors paramétrique, et ce calcul ne s'applique pas.)
+
+>[!info]- Ajout ammortissement
+>
+>Il faut distinguer deux choses dans cet exercice :
+>1. L'amortissement : il représente les pertes d'énergie de la corde (frottements avec l'air, dissipation interne, etc.).
+>2. Le forçage : il représente l'action extérieure du vibreur qui impose une oscillation à l'extrémité de la corde.
+>L'équation obtenue est celle d'un oscillateur harmonique amorti et forcé. Mais nous allons surtout comprendre comment on passe de l'EDP à cette équation, car c'est là que se trouve le calcul intéressant.
+>1. Pourquoi ajouter un amortissement ?
+>Pour une corde idéale, on écrit :$$\partial_t^2u-c^2\partial_x^2u=0.$$ Cette équation suppose que la corde ne perd aucune énergie. Dans une expérience réelle, il existe des phénomènes dissipatifs. On modélise souvent leur effet par un terme proportionnel à la vitesse :$$ \boxed{\partial_t^2u+2\gamma\partial_tu -c^2\partial_x^2u=0.
+}$$ Ici :
+>- $\gamma>0$ est le coefficient d'amortissement, en $\mathrm{s}^{-1}$ ;
+>- $2\gamma\partial_tu$ représente la dissipation ;
+>- le facteur 2 est une convention qui permet d'obtenir directement l'équation usuelle de l'oscillateur amorti.
+> Pourquoi ce terme ? Regardons l'équation mécanique d'un oscillateur :$$ m\ddot q+\alpha\dot q+kq=0.$$ En divisant par $m$ :$$\ddot q+\frac{\alpha}{m}\dot q+\frac{k}{m}q=0.$$ On pose :$$2\gamma=\frac{\alpha}{m},\qquad \omega_0^2=\frac{k}{m}.$$
+>On retrouve :$$\boxed{\ddot q+2\gamma\dot q+\omega_0^2q=0.}$$ C'est exactement le modèle que l'on applique à chaque mode de vibration de la corde.
+>
+>L'amortissement n'est pas indispensable mathématiquement : on peut parfaitement étudier une corde forcée sans lui. Il est introduit pour rendre le modèle plus réaliste et notamment décrire les résonances avec une amplitude stationnaire finie.
+
+>[!info]- D'où vient l'équation vérifiée par $v$ ?
+>
+>On part de :$u=v+w.$ L'équation initiale est :$$u_{tt}+2\gamma u_t-c^2u_{xx}=0.$ En remplaçant $u$ :$v_{tt}+w_{tt} +2\gamma(v_t+w_t) -c^2(v_{xx}+w_{xx})=0.$$ On regroupe les termes : $$\boxed{ v_{tt}+2\gamma v_t-c^2v_{xx} =-w_{tt}-2\gamma w_t+c^2w_{xx}.}$$ Calculons les dérivées de $w$. On avait : $$ w(t,x)=a\cos(\Omega_0 t)\left(1-\frac{x}{L}\right).$$ Dérivée temporelle première :$$ w_t=-a\Omega\sin(\Omega t)\left(1-\frac{x}{L}\right).$$ Dérivée temporelle seconde :$$ w_{tt}=-a\Omega^2\cos(\Omega t)\left(1-\frac{x}{L}\right).$$ Dérivée spatiale seconde :$$w_{xx}=0.$$ On injecte :$$-w_{tt}-2\gamma w_t+c^2w_{xx}$$ ce qui donne :$$a\Omega^2\cos(\Omega_0 t) \left(1-\frac{x}{L}\right) + 2a\gamma\Omega_0\sin(\Omega_0 t) \left(1-\frac{x}{L}\right).$$ Finalement :$$\boxed{v_{tt}+2\gamma v_t-c^2v_{xx}=a\left(\Omega^2\cos(\Omega t)+2\gamma\Omega\sin(\Omega t)\right)\left(1-\frac{x}{L}\right).}$$C'est notre nouvelle EDP.Remarque importante : le terme en sinus temporel provient précisément de l'amortissement. Si $\gamma=0$, il disparaît.
+>
+>Comment obtenir l'équation de chaque mode ? C'est maintenant qu'on utilise le théorème spectral. Puisque $v$ s'annule aux deux extrémités, on peut écrire :$$\boxed{ v(t,x)=\sum_{n=1}^{+\infty}q_n(t)e_n(x)}$$avec :$$e_n(x)=\sqrt{\frac2L}\sin(k_nx),\qquad k_n=\frac{n\pi}{L}, \quad \mathrm{et} \quad \omega_n=ck_n.$$On dérive :$$v_{tt}=\sum_nq_n''(t)e_n(x),\quad v_t=\sum_nq_n'(t)e_n(x),\quad v_{xx}=-\sum_nk_n^2q_n(t)e_n(x).$$ On injecte dans l'EDP :$$ \sum_n \left(q_n''+2\gamma q_n'+c^2k_n^2q_n\right)e_n(x)= a\left(\Omega^2\cos\Omega t +2\gamma\Omega\sin\Omega t\right) \left(1-\frac{x}{L}\right).$$ Or $c^2k_n^2=\omega_n^2$. Pour isoler chaque mode, on projette les deux membres sur $e_n$, c'est-à-dire qu'on multiplie par $e_n(x)$ et qu'on intègre entre 0 et $L$. Grâce à l'orthonormalité :$$\int_0^L e_n(x)e_m(x)\,dx=\delta_{nm},$$le membre de gauche devient simplement :$$q_n''+2\gamma q_n'+\omega_n^2q_n.$$ Le membre de droite devient :$$ a\left(\Omega^2\cos\Omega t+ 2\gamma\Omega\sin\Omega t\right) \int_0^L\left(1-\frac{x}{L}\right)e_n(x)\,dx.$$ Il ne reste qu'une intégrale spatiale à calculer.
+>
+>Calcul détaillé de $F_n(t)$
+>On pose :$$I_n=\int_0^L\left(1-\frac{x}{L}\right)\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right)dx.$$ On sort la constante :$$ I_n=\sqrt{\frac2L} \int_0^L \left(1-\frac{x}{L}\right) \sin\left(\frac{n\pi x}{L}\right)dx.$$ Posons :$$k_n=\frac{n\pi}{L}.$$ On sépare l'intégrale :$$I_n=\sqrt{\frac2L} \left[ \int_0^L\sin(k_nx)\,dx -\frac1L\int_0^Lx\sin(k_nx)\,dx \right].$$ Première intégrale :$$\int_0^L\sin(k_nx)\,dx =\frac{1-\cos(k_nL)}{k_n}.$$ Deuxième intégrale, par intégration par parties :$$ \begin{aligned}\int_0^Lx\sin(k_nx)\,dx &=\left[-\frac{x\cos(k_nx)}{k_n}\right]_0^L\\ &\quad+\frac1{k_n}\int_0^L\cos(k_nx)\,dx\\ &=-\frac{L\cos(k_nL)}{k_n} +\frac{\sin(k_nL)}{k_n^2}. \end{aligned}$$ Or :$k_nL=n\pi,$ donc : $$\cos(k_nL)=(-1)^n,\qquad \sin(k_nL)=0.$$ Ainsi : $$\begin{aligned} I_n &=\sqrt{\frac2L} \left \frac{1-(-1)^n}{k_n} +\frac{(-1)^n}{k_n} \right]\\ &=\sqrt{\frac2L}\frac1{k_n}. \end{aligned}$$ Finalement :$$\boxed{I_n=\frac{\sqrt{2L}}{n\pi}.}$$ C'est exactement le coefficient annoncé dans ton texte ! On obtient donc :$$\boxed{ F_n(t)= a\frac{\sqrt{2L}}{n\pi} \left( \Omega^2\cos(\Omega t) +2\gamma\Omega\sin(\Omega t) \right). }$$ Et chaque mode vérifie :$$ \boxed{ q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t). }$$
+>
+>Interprétation physique : pourquoi des oscillateurs indépendants ? On a finalement transformé une EDP en une infinité d'équations :$$ \forall n\geq1,\qquad \boxed{ q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t).}$$Chaque $q_n(t)$ représente l'amplitude du mode propre $n$. Le vibreur impose une excitation de pulsation $\Omega$, tandis que chaque mode possède sa pulsation propre :$\omega_n=\frac{n\pi c}{L}.$ Il y a donc une possibilité de résonance lorsque :$\boxed{\Omega\simeq\omega_n.}$L'amortissement limite l'amplitude de cette résonance.
+
+
+
+
+
+
+
+
