@@ -21,6 +21,7 @@ $$\partial_t^2u=c^2\partial_x^2u,\qquad u(t,0)=u(t,L)=0,\qquad u\in \mathcal{C}^
 >[!info]- Où travailler ?
 >
 >On travaille dans l'espace de **Hilbert** : $$\mathcal{H}=\mathcal{L}^2(]0,L[),\quad \text{muni du produit scalaire }\quad  \langle f,g\rangle =\int_0^L\overline{f(x)}g(x)\,dx.$$
+>
 >Pour une corde fixée: l'espace des solution est dans le domaine : $$D(-\partial_x^2)\doteq \mathcal{H}^2(]0,L[) \cap \mathcal{H}^1_0(]0,L[)$$ 
 > - avec $$\mathcal{H}^k(]0,L[) \doteq \{ f \in \mathcal{L}^2(]0,L[) \, \vert \, f' , f'' , \cdots , f^{(k)}\in \mathcal{L}^2(]0,L[) \},$$  l'espace de **Sobolev** ,
 > - et $$\mathcal{H}^1_0(]0,L[) \equiv \overline{\mathcal C^\infty_c(]0,L[)}^{\mathcal{H}^1(]0,L[)} = \{ f \in \mathcal{H}^1(]0,L[)  \, \vert \,  f(0)=f(L)=0\},$$ l'adérence des fonctions infiniement dérivable à support compacte dans $]0,L[$ , pour la norme de $\mathcal{H}^1(]0,L[)$ 
@@ -49,12 +50,27 @@ Le **théorème spectral** donne alors une **base hilbertienne** de $\mathcal L^
 >
 >C'est ici qu'intervient le **théorème spectral**. Puisque $\partial_x^2$ est **auto-adjoint**, **positif** et **possède un inverse compact**, on peut appliquer le théorème spectral aux opérateurs compacts auto-adjoints en considérant : $(\partial_x^2)^{-1}$ un opérateur  : **compact** , **auto-adjoint**, **positif** et **injectif**.
 >
->Le théorème spectral garantit l'existence d'une **base hilbertienne** de vecteurs propres de $(\partial_x^2)^{-1}$. Autrement dit, il existe une famille orthonormée complète : $(e_n)_{n\geq1}$ et des valeurs propres $\mu_n>0$ telles que : $$(\partial_x^2)^{-1}e_n=\mu_ne_n. $$ En appliquant $\partial_x^2$ : $$ \partial_x^2 e_n=k_n e_n \quad \mathrm{avec} \quad k_n=\frac1{\mu_n}.$$ Ce sont précisément les fonctions propres de notre opérateur différentiel. Résolvons :$$ -e_n''=k_ne_n \quad \mathrm{avec} \quad  e_n(0)=e_n(L)=0.$$ On retrouve :$$ k_n=\left(\frac{n\pi}{L}\right)^2 \quad \mathrm{et\, si}\quad  \Vert e_n \Vert =1 \quad \mathrm{alors} \quad  e_n(x)=\sqrt{\frac2L} \sin\left(\frac{n\pi x}{L}\right). $$
+>Le théorème spectral garantit l'existence d'une **base hilbertienne** de vecteurs propres de $(\partial_x^2)^{-1}$. Autrement dit, il existe une famille orthonormée complète : $(e_n)_{n\geq1}$ et des valeurs propres $\mu_n>0$ telles que : $$(\partial_x^2)^{-1}e_n=\mu_ne_n. $$ 
+>
+>En appliquant $\partial_x^2$ : $$ \partial_x^2 e_n=k_n e_n \quad \mathrm{avec} \quad k_n=\frac1{\mu_n}.$$ Ce sont précisément les fonctions propres de notre opérateur différentiel. 
+>
+>Résolvons :
+>$$ -e_n''=k_ne_n \quad \mathrm{avec} \quad  e_n(0)=e_n(L)=0.$$ 
+>
+>On retrouve :$$ k_n=\left(\frac{n\pi}{L}\right)^2 \quad \mathrm{et\, si}\quad  \Vert e_n \Vert =1 \quad \mathrm{alors} \quad  e_n(x)=\sqrt{\frac2L} \sin\left(\frac{n\pi x}{L}\right). $$
 
 >[!info]- Résumé : toute la chaîne logique
 >
->Étape 1 — Définition de l'opérateur $$\partial_x^2$$avec conditions de **Dirichlet**.
->Étape 2 — Intégration par parties $$\langle f,\partial_x^2 g\rangle=\langle \partial_x^2 f,g\rangle$$ Donc $B$ est **symétrique**, et même **auto-adjoint**.
+>Étape 1 — Définition de l'opérateur 
+>$$
+>\partial_x^2
+>$$
+>avec conditions de **Dirichlet**.
+>Étape 2 — Intégration par parties 
+>$$
+>\langle f,\partial_x^2 g\rangle=\langle \partial_x^2 f,g\rangle
+>$$ 
+>Donc $B$ est **symétrique**, et même **auto-adjoint**.
 >Étape 3 — Construction de l'**inverse** $$((\partial_x^2)^{-1}g)(x)=\int_0^LG(x,s)g(s)\,ds.$$ Son noyau est continu et de carré intégrable.
 >Étape 4 — Compacité $$(\partial_x^2)^{-1}\text{ est Hilbert-Schmidt}$$ Donc $(\partial_x^2)^{-1}$ est **compact**.
 >Étape 5 — **Théorème spectral** $$\mathcal L^2(]0,L[)=\overline{\operatorname{Vect}(e_1,e_2,\ldots)}$$
@@ -199,7 +215,7 @@ L'extrémité $u(t,0)=a\cos\Omega_0 t$ suit une sinusoïde. "Pour trouver $q_n$ 
 >Maintent on peut voir les transformée usuelles 
 >>[!info]+ (Transformées usuelles)
 >>$$ \mathcal F \delta = \alpha \mathrm{1}, \quad \mathcal{F} \mathrm{1} = \beta^{-1} \delta , \quad \mathcal F [x \mapsto e^{i \sigma a x}](x)= \beta^{-1}\delta(x - a), \quad \mathcal{F}\left [x \mapsto e^{-a \vert x \vert } \right ](x)=\frac{2\alpha a}{a^2 + \sigma^2 x^2} , \quad \mathcal F [\operatorname{sgn}](x) = - \frac{2i \alpha }{\sigma} \operatorname{PV} \frac{1}x $$
->> En particulier $\in e^{-iyx}dx = 2 \pi \delta(y)$ et $\delta(ax) = \delta(x)/\vert a \vert$.
+>> En particulier $\int e^{-iyx}dx = 2 \pi \delta(y)$ et $\delta(ax) = \delta(x)/\vert a \vert$.
 
 
 C'est-à-dire l'équation différentielle:
