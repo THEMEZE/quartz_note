@@ -52,7 +52,8 @@ Le **théorème spectral** donne alors une **base hilbertienne** de $\mathcal L^
 >
 >Le théorème spectral garantit l'existence d'une **base hilbertienne** de vecteurs propres de $(\partial_x^2)^{-1}$. Autrement dit, il existe une famille orthonormée complète : $(e_n)_{n\geq1}$ et des valeurs propres $\mu_n>0$ telles que : $$(\partial_x^2)^{-1}e_n=\mu_ne_n. $$ 
 >
->En appliquant $\partial_x^2$ : $$ \partial_x^2 e_n=k_n e_n \quad \mathrm{avec} \quad k_n=\frac1{\mu_n}.$$ Ce sont précisément les fonctions propres de notre opérateur différentiel. 
+>En appliquant $\partial_x^2$ : $$ \partial_x^2 e_n=k_n e_n \quad \mathrm{avec} \quad k_n=\frac1{\mu_n}.$$ 
+>Ce sont précisément les fonctions propres de notre opérateur différentiel. 
 >
 >Résolvons :
 >$$ -e_n''=k_ne_n \quad \mathrm{avec} \quad  e_n(0)=e_n(L)=0.$$ 
@@ -62,26 +63,34 @@ Le **théorème spectral** donne alors une **base hilbertienne** de $\mathcal L^
 >[!info]- Résumé : toute la chaîne logique
 >
 >Étape 1 — Définition de l'opérateur 
->$$
->\partial_x^2
->$$
+>$$\partial_x^2$$
 >avec conditions de **Dirichlet**.
 >Étape 2 — Intégration par parties 
->$$
->\langle f,\partial_x^2 g\rangle=\langle \partial_x^2 f,g\rangle
->$$ 
+>$$\langle f,\partial_x^2 g\rangle=\langle \partial_x^2 f,g\rangle$$ 
 >Donc $B$ est **symétrique**, et même **auto-adjoint**.
->Étape 3 — Construction de l'**inverse** $$((\partial_x^2)^{-1}g)(x)=\int_0^LG(x,s)g(s)\,ds.$$ Son noyau est continu et de carré intégrable.
->Étape 4 — Compacité $$(\partial_x^2)^{-1}\text{ est Hilbert-Schmidt}$$ Donc $(\partial_x^2)^{-1}$ est **compact**.
->Étape 5 — **Théorème spectral** $$\mathcal L^2(]0,L[)=\overline{\operatorname{Vect}(e_1,e_2,\ldots)}$$
+>Étape 3 — Construction de l'**inverse** 
+>$$((\partial_x^2)^{-1}g)(x)=\int_0^LG(x,s)g(s)\,ds.$$ 
+>Son noyau est continu et de carré intégrable.
+>Étape 4 — Compacité 
+>$$(\partial_x^2)^{-1}\text{ est Hilbert-Schmidt}$$ Donc $(\partial_x^2)^{-1}$ 
+>est **compact**.
+>Étape 5 — **Théorème spectral** 
+>$$\mathcal L^2(]0,L[)=\overline{\operatorname{Vect}(e_1,e_2,\ldots)}$$
 
 >[!info]- Le lien avec la mécanique quantique
 >
 >Il y a une analogie très importante avec la mécanique quantique.
 >
->L'opérateur :$$ \frac{d^2}{dx^2}$$ est, à un facteur constant près, l'opérateur **énergie cinétique** :$$\widehat H=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}.$$ Pour une particule dans une boîte quantique infinie de longueur $L$, les conditions aux limites sont exactement les mêmes :$$ \psi(0)=\psi(L)=0.$$
+>L'opérateur :
+>$$ \frac{d^2}{dx^2}$$ 
+>est, à un facteur constant près, l'opérateur **énergie cinétique** :
+>$$\widehat H=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}.$$ 
+>Pour une particule dans une boîte quantique infinie de longueur $L$, les conditions aux limites sont exactement les mêmes :
+>$$ \psi(0)=\psi(L)=0.$$
 >
->Les états propres sont donc :$$ \psi_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right).$$Et les énergies :$$ E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}.$$ C'est le même problème spectral que celui des modes propres de la corde de Melde ! La différence physique : pour la corde, les valeurs propres déterminent les fréquences propres de vibration ; pour la particule quantique, elles déterminent les niveaux d'énergie.
+>Les états propres sont donc :$$ \psi_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right).$$
+>Et les énergies :$$ E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}.$$ 
+>C'est le même problème spectral que celui des modes propres de la corde de Melde ! La différence physique : pour la corde, les valeurs propres déterminent les fréquences propres de vibration ; pour la particule quantique, elles déterminent les niveaux d'énergie.
 >
 >Une distinction à garder absolument en tête pour l'agrégation :
 >	- Propriété	Ce qu'elle garantit
@@ -92,7 +101,7 @@ Le **théorème spectral** donne alors une **base hilbertienne** de $\mathcal L^
 >
 >La combinaison de ces propriétés explique mathématiquement pourquoi une corde de longueur finie et fixée possède une suite discrète de modes propres qui constitue une base complète de ses déformations admissibles.
 
-Les fonctions propres forment une base hilbertienne.
+Les fonctions propres forment une **base hilbertienne**.
 
 $$e_n(x)=\sqrt{2/L}\,\sin(k_nx),\qquad k_n=n\pi/L$$
 Donc, à chaque instant $t$, **n'importe quelle** solution s'écrit
@@ -116,6 +125,7 @@ Ce sont les **conditions aux limites** qui fixent la base. D'ailleurs $\partial_
 >$$
 >est :
 >$$\forall n \in \mathbb N \colon q_n \in \mathrm{Vect}\{ t \mapsto \cos(\omega_n t) ; t \mapsto \sin(\omega_n t) \} \quad \mathrm{soit} \quad  q_n(t)=A_n\cos(\omega_nt)+B_n\sin(\omega_nt) \quad \mathrm{avec} \quad A_n , B_n \in \mathbb C.$$
+>
 >Il reste à déterminer $A_n$ et $B_n$.
 >
 >**Première condition initiale :** À $t=0$ : $u(0,x)=\sum_nq_n(0)e_n(x)=u_0(x).$ En projetant sur $e_n$, grâce à l'orthonormalité : $q_n(0)=\langle u_0,e_n\rangle.$ Donc : $A_n=\langle u_0,e_n\rangle.$
@@ -128,7 +138,9 @@ Ce sont les **conditions aux limites** qui fixent la base. D'ailleurs $\partial_
 >$$
 >
 >**Exemple concret : on écarte la corde suivant une parabole et on la lâche**
->Prenons : $u_0(x)=h\frac{4x(L-x)}{L^2}$ et : $u_1(x)=0.$ La corde est initialement déformée en parabole, puis lâchée sans vitesse. On calcule : $a_n=\sqrt{\frac{2}{L}} \int_0^L h\frac{4x(L-x)}{L^2} \sin\left(\frac{n\pi x}{L}\right)dx.$ Après calcul : $$ a_n= \begin{cases} \displaystyle\frac{8\sqrt{2L}h}{n^3\pi^3} \left(1-(-1)^n\right), & n\geq1. \end{cases} $$ Ainsi, les modes pairs ne sont pas excités, tandis que les modes impairs le sont. La solution est :$$ u(t,x)=\sum_{n=1}^{+\infty} a_n\cos\left(\frac{n\pi c}{L}t\right) \sqrt{\frac{2}{L}} \sin\left(\frac{n\pi x}{L}\right). $$
+>Prenons : $u_0(x)=h\frac{4x(L-x)}{L^2}$ et : $u_1(x)=0.$ La corde est initialement déformée en parabole, puis lâchée sans vitesse. On calcule : $a_n=\sqrt{\frac{2}{L}} \int_0^L h\frac{4x(L-x)}{L^2} \sin\left(\frac{n\pi x}{L}\right)dx.$ Après calcul : $$ a_n= \begin{cases} \displaystyle\frac{8\sqrt{2L}h}{n^3\pi^3} \left(1-(-1)^n\right), & n\geq1. \end{cases}. $$ 
+>Ainsi, les modes pairs ne sont pas excités, tandis que les modes impairs le sont. La solution est :
+>$$ u(t,x)=\sum_{n=1}^{+\infty} a_n\cos\left(\frac{n\pi c}{L}t\right) \sqrt{\frac{2}{L}} \sin\left(\frac{n\pi x}{L}\right). $$
 
 $$q_n(t)=\langle u_0,e_n\rangle\cos\omega_nt+\frac{\langle u_1,e_n\rangle}{\omega_n}\sin\omega_nt$$
 
@@ -142,7 +154,12 @@ $$v=u-a\cos(\Omega_0 t)\,(1-x/L)$$
 >[!info]- Pourquoi poser** $v=u-a\cos(\Omega_0 t)(1-x/L)$ ?**
 >
 >C'est une astuce mathématique essentielle : **on veut transformer des conditions aux limites non homogènes en conditions aux limites homogènes.**
->En effet, en notant $u_x \equiv \partial_x u$ et $u_t \equiv \partial_t u$, notre problème est : $$u_{tt}+2\gamma u_t-c^2u_{xx}=0,\quad \mathrm{avec} \quad  u(t,0)=a\cos(\Omega_0 t) \quad \mathrm{et} \quad  u(t,L)=0.$$ Or, pour utiliser la base des sinus : $$ e_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right),$$ il faut que la fonction développée s'annule aux deux extrémités. On construit donc une fonction auxiliaire :$$ w(t,x)=a\cos(\Omega t)\left(1-\frac{x}{L}\right).$$ Elle vérifie exactement les conditions aux limites imposées :$$ w(t,0)=a\cos(\Omega_0 t) \, (= u(t,0)), \qquad w(t,L)=0 \, (= u(t,L)).$$ On définit alors :$$ v(t,x)=u(t,x)-w(t,x), \quad \mathrm{vérifiant} \quad v(t,0)=u(t,0)-w(t,0)=0, \quad \mathrm{et} \quad v(t,L)=u(t,L)-w(t,L)=0.$$ C'est précisément ce qu'on voulait !
+>En effet, en notant $u_x \equiv \partial_x u$ et $u_t \equiv \partial_t u$, notre problème est : 
+>$$u_{tt}+2\gamma u_t-c^2u_{xx}=0,\quad \mathrm{avec} \quad  u(t,0)=a\cos(\Omega_0 t) \quad \mathrm{et} \quad  u(t,L)=0.$$ 
+>Or, pour utiliser la base des sinus : $$ e_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right),$$ 
+>il faut que la fonction développée s'annule aux deux extrémités. On construit donc une fonction auxiliaire :$$ w(t,x)=a\cos(\Omega t)\left(1-\frac{x}{L}\right).$$ Elle vérifie exactement les conditions aux limites imposées :$$ w(t,0)=a\cos(\Omega_0 t) \, (= u(t,0)), \qquad w(t,L)=0 \, (= u(t,L)).$$ 
+>On définit alors :$$ v(t,x)=u(t,x)-w(t,x), \quad \mathrm{vérifiant} \quad v(t,0)=u(t,0)-w(t,0)=0, \quad \mathrm{et} \quad v(t,L)=u(t,L)-w(t,L)=0.$$ 
+>C'est précisément ce qu'on voulait !
 >
 >**Pourquoi choisir une fonction affine en $x$ ?**
 >Parce que c'est le choix le plus simple : une droite reliant les deux déplacements imposés aux extrémités.
@@ -165,20 +182,40 @@ Une EDP forcée devient une suite d'oscillateurs forcés indépendants. (Si le v
 >- $2\gamma\partial_tu$ représente la dissipation ;
 >- le facteur 2 est une convention qui permet d'obtenir directement l'équation usuelle de l'oscillateur amorti.
 >
-> **Pourquoi ce terme ?** Regardons l'équation mécanique d'un oscillateur :$$ m\ddot q+\alpha\dot q+kq=0.$$ En divisant par $m$  et en posant  $2\gamma=\frac{\alpha}{m},\,\omega_0^2=\frac{k}{m}.$ On retrouve :$$\ddot q+2\gamma\dot q+\omega_0^2q=0.$$ C'est exactement le modèle que l'on applique à chaque mode de vibration de la corde.
+> **Pourquoi ce terme ?** Regardons l'équation mécanique d'un oscillateur :$$ m\ddot q+\alpha\dot q+kq=0.$$ 
+> En divisant par $m$  et en posant  $2\gamma=\frac{\alpha}{m},\,\omega_0^2=\frac{k}{m}.$ On retrouve :$$\ddot q+2\gamma\dot q+\omega_0^2q=0.$$ 
+> C'est exactement le modèle que l'on applique à chaque mode de vibration de la corde.
 >
 >L'amortissement n'est pas indispensable mathématiquement : on peut parfaitement étudier une corde forcée sans lui. Il est introduit pour rendre le modèle plus réaliste et notamment décrire les résonances avec une amplitude stationnaire finie.
 
 >[!info]- D'où vient l'équation vérifiée par $v$ ?
 >
->On part de : $u=v+w.$ L'équation initiale est : $u_{tt}+2\gamma u_t-c^2u_{xx}=0.$ En remplaçant $u$ :$v_{tt}+w_{tt} +2\gamma(v_t+w_t) -c^2(v_{xx}+w_{xx})=0.$ On regroupe les termes : $$v_{tt}+2\gamma v_t-c^2v_{xx} =-w_{tt}-2\gamma w_t+c^2w_{xx}.$$ Calculons les dérivées de $w$. On avait : $w(t,x)=a\cos(\Omega_0 t)\left(1-\frac{x}{L}\right)$: $$ w_t=-a\Omega\sin(\Omega t)\left(1-\frac{x}{L}\right), \quad w_{tt}=-a\Omega^2\cos(\Omega t)\left(1-\frac{x}{L}\right), \quad w_{xx}=0.$$ On injecte :$$-w_{tt}-2\gamma w_t+c^2w_{xx} = a\Omega^2\cos(\Omega_0 t) \left(1-\frac{x}{L}\right) + 2a\gamma\Omega_0\sin(\Omega_0 t) \left(1-\frac{x}{L}\right).$$ Finalement :$$v_{tt}+2\gamma v_t-c^2v_{xx}=a\left(\Omega^2\cos(\Omega t)+2\gamma\Omega\sin(\Omega t)\right)\left(1-\frac{x}{L}\right).$$C'est notre nouvelle EDP.Remarque importante : le terme en sinus temporel provient précisément de l'amortissement. Si $\gamma=0$, il disparaît.
+>On part de : $u=v+w.$ L'équation initiale est : $u_{tt}+2\gamma u_t-c^2u_{xx}=0.$ En remplaçant $u$ :$v_{tt}+w_{tt} +2\gamma(v_t+w_t) -c^2(v_{xx}+w_{xx})=0.$ On regroupe les termes : $$v_{tt}+2\gamma v_t-c^2v_{xx} =-w_{tt}-2\gamma w_t+c^2w_{xx}.$$ 
+>Calculons les dérivées de $w$. On avait : $w(t,x)=a\cos(\Omega_0 t)\left(1-\frac{x}{L}\right)$: $$ w_t=-a\Omega\sin(\Omega t)\left(1-\frac{x}{L}\right), \quad w_{tt}=-a\Omega^2\cos(\Omega t)\left(1-\frac{x}{L}\right), \quad w_{xx}=0.$$ 
+>On injecte :$$-w_{tt}-2\gamma w_t+c^2w_{xx} = a\Omega^2\cos(\Omega_0 t) \left(1-\frac{x}{L}\right) + 2a\gamma\Omega_0\sin(\Omega_0 t) \left(1-\frac{x}{L}\right).$$ 
+>Finalement :$$v_{tt}+2\gamma v_t-c^2v_{xx}=a\left(\Omega^2\cos(\Omega t)+2\gamma\Omega\sin(\Omega t)\right)\left(1-\frac{x}{L}\right).$$
+>C'est notre nouvelle EDP.Remarque importante : le terme en sinus temporel provient précisément de l'amortissement. Si $\gamma=0$, il disparaît.
 >
->**Comment obtenir l'équation de chaque mode ?** C'est maintenant qu'on utilise le **théorème spectral**. Puisque $v$ s'annule aux deux extrémités, on peut écrire :$$ v(t,x)=\sum_{n=1}^{+\infty}q_n(t)e_n(x), \quad \mathrm{avec} \quad e_n(x)=\sqrt{\frac2L}\sin(k_nx),\qquad k_n=\frac{n\pi}{L}, \quad \mathrm{et} \quad \omega_n=ck_n.$$On dérive :$$v_{tt}=\sum_nq_n''(t)e_n(x),\quad v_t=\sum_nq_n'(t)e_n(x),\quad v_{xx}=-\sum_nk_n^2q_n(t)e_n(x).$$ On injecte dans l'EDP :$$ \sum_n \left(q_n''+2\gamma q_n'+c^2k_n^2q_n\right)e_n(x)= a\left(\Omega^2\cos\Omega t +2\gamma\Omega\sin\Omega t\right) \left(1-\frac{x}{L}\right).$$ Or $c^2k_n^2=\omega_n^2$. Pour isoler chaque mode, on projette les deux membres sur $e_n$, c'est-à-dire qu'on multiplie par $e_n(x)$ et qu'on intègre entre 0 et $L$. Grâce à l'orthonormalité :$$\int_0^L e_n(x)e_m(x)\,dx=\delta_{nm},$$le membre de gauche devient simplement :$$q_n''+2\gamma q_n'+\omega_n^2q_n.$$ Le membre de droite devient :$$ a\left(\Omega^2\cos\Omega t+ 2\gamma\Omega\sin\Omega t\right) \int_0^L\left(1-\frac{x}{L}\right)e_n(x)\,dx.$$ Il ne reste qu'une intégrale spatiale à calculer.
+>**Comment obtenir l'équation de chaque mode ?** C'est maintenant qu'on utilise le **théorème spectral**. Puisque $v$ s'annule aux deux extrémités, on peut écrire :$$ v(t,x)=\sum_{n=1}^{+\infty}q_n(t)e_n(x), \quad \mathrm{avec} \quad e_n(x)=\sqrt{\frac2L}\sin(k_nx),\qquad k_n=\frac{n\pi}{L}, \quad \mathrm{et} \quad \omega_n=ck_n.$$
+>On dérive :$$v_{tt}=\sum_nq_n''(t)e_n(x),\quad v_t=\sum_nq_n'(t)e_n(x),\quad v_{xx}=-\sum_nk_n^2q_n(t)e_n(x).$$ 
+>On injecte dans l'EDP :$$ \sum_n \left(q_n''+2\gamma q_n'+c^2k_n^2q_n\right)e_n(x)= a\left(\Omega^2\cos\Omega t +2\gamma\Omega\sin\Omega t\right) \left(1-\frac{x}{L}\right).$$ 
+>Or $c^2k_n^2=\omega_n^2$. Pour isoler chaque mode, on projette les deux membres sur $e_n$, c'est-à-dire qu'on multiplie par $e_n(x)$ et qu'on intègre entre 0 et $L$. Grâce à l'orthonormalité :$$\int_0^L e_n(x)e_m(x)\,dx=\delta_{nm},$$
+>le membre de gauche devient simplement :$$q_n''+2\gamma q_n'+\omega_n^2q_n.$$ 
+>Le membre de droite devient :$$ a\left(\Omega^2\cos\Omega t+ 2\gamma\Omega\sin\Omega t\right) \int_0^L\left(1-\frac{x}{L}\right)e_n(x)\,dx.$$ 
+>Il ne reste qu'une intégrale spatiale à calculer.
 >
 >**Calcul détaillé de $F_n(t)$**
->On pose :$$I_n\equiv\int_0^L\left(1-\frac{x}{L}\right)\sqrt{\frac2L}\sin\left(k_n x\right)dx.\quad\mathrm{avec}\quad k_n\equiv\frac{n\pi}{L}$$ On sort la constante et  on sépare l'intégrale :$$I_n=\sqrt{\frac2L} \left[ \int_0^L\sin(k_nx)\,dx -\frac1L\int_0^Lx\sin(k_nx)\,dx \right].$$ Première intégrale :$$\int_0^L\sin(k_nx)\,dx =\frac{1-\cos(k_nL)}{k_n}.$$ Deuxième intégrale, par intégration par parties :$$\int_0^Lx\sin(k_nx)\,dx =\left[-\frac{x\cos(k_nx)}{k_n}\right]_0^L +\frac1{k_n}\underbrace{\int_0^L\cos(k_nx)\,dx}_{\left [ \frac{\sin(k_nx)}{k_n} \right ]_0^L }=-\frac{L\cos(k_nL)}{k_n} +\frac{\sin(k_nL)}{k_n^2}$$ Or  $k_nL=n\pi,$ donc : $$\cos(k_nL)=(-1)^n,\qquad \sin(k_nL)=0.$$ Ainsi : $$I_n =\sqrt{\frac2L} \left [\frac{1-(-1)^n}{k_n} +\frac{(-1)^n}{k_n} \right]=\sqrt{\frac2L}\frac1{k_n}.$$ Or  encore ici $k_nL=n\pi,$ et finalement :$$I_n=\frac{\sqrt{2L}}{n\pi}.$$  Donc  chaque mode ($n\geq 1$) vérifie : $$\forall n\geq1 \colon \qquad q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \mathrm{avec} \quad F_n(t)= a\frac{\sqrt{2L}}{n\pi} \left( \Omega^2\cos(\Omega t) +2\gamma\Omega\sin(\Omega t) \right).$$
+>On pose :$$I_n\equiv\int_0^L\left(1-\frac{x}{L}\right)\sqrt{\frac2L}\sin\left(k_n x\right)dx.\quad\mathrm{avec}\quad k_n\equiv\frac{n\pi}{L}$$ 
+>On sort la constante et  on sépare l'intégrale :$$I_n=\sqrt{\frac2L} \left[ \int_0^L\sin(k_nx)\,dx -\frac1L\int_0^Lx\sin(k_nx)\,dx \right].$$ 
+>Première intégrale :$$\int_0^L\sin(k_nx)\,dx =\frac{1-\cos(k_nL)}{k_n}.$$ 
+>Deuxième intégrale, par intégration par parties :$$\int_0^Lx\sin(k_nx)\,dx =\left[-\frac{x\cos(k_nx)}{k_n}\right]_0^L +\frac1{k_n}\underbrace{\int_0^L\cos(k_nx)\,dx}_{\left [ \frac{\sin(k_nx)}{k_n} \right ]_0^L }=-\frac{L\cos(k_nL)}{k_n} +\frac{\sin(k_nL)}{k_n^2}$$ 
+>Or  $k_nL=n\pi,$ donc : $$\cos(k_nL)=(-1)^n,\qquad \sin(k_nL)=0.$$ 
+>Ainsi : $$I_n =\sqrt{\frac2L} \left [\frac{1-(-1)^n}{k_n} +\frac{(-1)^n}{k_n} \right]=\sqrt{\frac2L}\frac1{k_n}.$$ 
+>Or  encore ici $k_nL=n\pi,$ et finalement :$$I_n=\frac{\sqrt{2L}}{n\pi}.$$  
+>Donc  chaque mode ($n\geq 1$) vérifie : $$\forall n\geq1 \colon \qquad q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \mathrm{avec} \quad F_n(t)= a\frac{\sqrt{2L}}{n\pi} \left( \Omega^2\cos(\Omega t) +2\gamma\Omega\sin(\Omega t) \right).$$
 >
->**Interprétation physique : pourquoi des oscillateurs indépendants ?** On a finalement transformé une EDP en une infinité d'équations :$$ \forall n\geq1,\qquad  q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t).$$Chaque $q_n(t)$ représente l'amplitude du mode propre $n$. Le vibreur impose une excitation de pulsation $\Omega$, tandis que chaque mode possède sa pulsation propre : $\omega_n=\frac{n\pi c}{L}.$ Il y a donc une possibilité de résonance lorsque :$\Omega\simeq\omega_n.$L'amortissement limite l'amplitude de cette résonance.
+>**Interprétation physique : pourquoi des oscillateurs indépendants ?** On a finalement transformé une EDP en une infinité d'équations :$$ \forall n\geq1,\qquad  q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t).$$
+>Chaque $q_n(t)$ représente l'amplitude du mode propre $n$. Le vibreur impose une excitation de pulsation $\Omega$, tandis que chaque mode possède sa pulsation propre : $\omega_n=\frac{n\pi c}{L}.$ Il y a donc une possibilité de résonance lorsque :$\Omega\simeq\omega_n.$L'amortissement limite l'amplitude de cette résonance.
 
 
 **On passe par la forme complexe**
@@ -198,7 +235,7 @@ L'extrémité $u(t,0)=a\cos\Omega_0 t$ suit une sinusoïde. "Pour trouver $q_n$ 
 > Avant de regarder l'aplication de $\mathcal F_{\alpha , \sigma }$ à des fonctions usuelles, puisque que dans le monde réelle les fonctions usuelle mais transformée ( tanslation , symetrie etc ), on regarde ce que fait la transformée de fourier aplisque a une transformation.
 >
 >>[!info]+ Quelque $\mathcal F_{\alpha , \sigma } T$ usuelles 
->> Soit $a \in \mathbb R$ et $\lambda \in \mathbb{C}^\ast$ alors :
+>> Soit $a \in \mathbb R$ et $\lambda \in \mathbb{R}^\ast$ alors :
 >> $$ \begin{array}{rclcrclcrcl} \mathcal F [ x \mapsto f(x -a)](x) & = & e^{-i\sigma a x } \tilde{f} (x) & & \mathcal F [ x \mapsto e^{i \sigma a x}f(x)](x) & = &  \tilde{f} (x-a) \\ \mathcal F [ x \mapsto f(x/\lambda)](x) & = & \vert \lambda \vert  \tilde{f} (x) & & \mathcal F [ \overline{f}](x) & = &  \frac{\alpha}{\overline{\alpha}} \overline{\tilde{f}}(x)  & & \mathcal F [x \mapsto f(-x)](x) & = &  \tilde{f}(-x)  \end{array}$$
 >> On definie les application $(\tau_a f)(x) = f ( x - a )$ ; $(m_a f)(x) = e^{i \sigma a x } f(x)$ ; $(\delta_\lambda f )(x) = f(x/\lambda)$ et $(\Pi f)(x) = f(-x)$ :
 >> $$ \mathcal F \tau_a = m_{-a} \mathcal F, \quad \mathcal F m_a = \tau_{a} \mathcal F, \quad   \mathcal F \delta_\lambda = \vert \lambda \vert \delta_{1/\lambda}\mathcal F,  \quad  \mathcal F \left [ \overline{f} \right ]  =  \frac{\alpha}{\overline{\alpha}} \overline{\mathcal F [f]}, \quad  \mathcal F \Pi = \Pi  \mathcal F. $$
@@ -216,7 +253,11 @@ L'extrémité $u(t,0)=a\cos\Omega_0 t$ suit une sinusoïde. "Pour trouver $q_n$ 
 >>[!info]+ (Transformées usuelles)
 >>$$ \mathcal F \delta = \alpha \mathrm{1}, \quad \mathcal{F} \mathrm{1} = \beta^{-1} \delta , \quad \mathcal F [x \mapsto e^{i \sigma a x}](x)= \beta^{-1}\delta(x - a), \quad \mathcal{F}\left [x \mapsto e^{-a \vert x \vert } \right ](x)=\frac{2\alpha a}{a^2 + \sigma^2 x^2} , \quad \mathcal F [\operatorname{sgn}](x) = - \frac{2i \alpha }{\sigma} \operatorname{PV} \frac{1}x $$
 >> En particulier $\int e^{-iyx}dx = 2 \pi \delta(y)$ et $\delta(ax) = \delta(x)/\vert a \vert$.
-
+>> Pour 
+>> Pour les cosinus et sinus :
+>>$$
+>>\cos = \frac{\exp + \Pi \}
+>>$$
 
 C'est-à-dire l'équation différentielle:
 $$
