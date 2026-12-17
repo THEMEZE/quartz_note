@@ -126,7 +126,7 @@ $$v=u-a\cos(\Omega_0 t)\,(1-x/L)$$
 >[!info]- Pourquoi poser** $v=u-a\cos(\Omega_0 t)(1-x/L)$ ?**
 >
 >C'est une astuce mathématique essentielle : **on veut transformer des conditions aux limites non homogènes en conditions aux limites homogènes.**
->En effet, en notant $u_x \equiv \partial_x u$ et $u_t \equiv \partial_t u$, notre problème est : $$u_{tt}+2\gamma u_t-c^2u_{xx}=0,\quad \mathrm{avec} \quad  u(t,0)=a\cos(\Omega t) \quad \mathrm{et} \quad  u(t,L)=0.$$ Or, pour utiliser la base des sinus : $$ e_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right),$$ il faut que la fonction développée s'annule aux deux extrémités. On construit donc une fonction auxiliaire :$$ w(t,x)=a\cos(\Omega t)\left(1-\frac{x}{L}\right).$$ Elle vérifie exactement les conditions aux limites imposées :$$ w(t,0)=a\cos(\Omega t) \, (= u(t,0)), \qquad w(t,L)=0 \, (= u(t,L)).$$ On définit alors :$$ v(t,x)=u(t,x)-w(t,x), \quad \mathrm{vérifiant} \quad v(t,0)=u(t,0)-w(t,0)=0, \quad \mathrm{et} \quad v(t,L)=u(t,L)-w(t,L)=0.$$ C'est précisément ce qu'on voulait !
+>En effet, en notant $u_x \equiv \partial_x u$ et $u_t \equiv \partial_t u$, notre problème est : $$u_{tt}+2\gamma u_t-c^2u_{xx}=0,\quad \mathrm{avec} \quad  u(t,0)=a\cos(\Omega_0 t) \quad \mathrm{et} \quad  u(t,L)=0.$$ Or, pour utiliser la base des sinus : $$ e_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right),$$ il faut que la fonction développée s'annule aux deux extrémités. On construit donc une fonction auxiliaire :$$ w(t,x)=a\cos(\Omega t)\left(1-\frac{x}{L}\right).$$ Elle vérifie exactement les conditions aux limites imposées :$$ w(t,0)=a\cos(\Omega_0 t) \, (= u(t,0)), \qquad w(t,L)=0 \, (= u(t,L)).$$ On définit alors :$$ v(t,x)=u(t,x)-w(t,x), \quad \mathrm{vérifiant} \quad v(t,0)=u(t,0)-w(t,0)=0, \quad \mathrm{et} \quad v(t,L)=u(t,L)-w(t,L)=0.$$ C'est précisément ce qu'on voulait !
 >
 >**Pourquoi choisir une fonction affine en $x$ ?**
 >Parce que c'est le choix le plus simple : une droite reliant les deux déplacements imposés aux extrémités.
@@ -134,7 +134,7 @@ $$v=u-a\cos(\Omega_0 t)\,(1-x/L)$$
 
 
 En ajoutant un amortissement $\gamma>0$, puis en projetant comme ci-dessus :
-$$q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t)$$ $$F_n(t)=a\,\frac{\sqrt{2L}}{n\pi}\left(\Omega^2\cos\Omega t+2\gamma\Omega\sin\Omega t\right)$$
+$$q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t)$$ $$F_n(t)=a\,\frac{\sqrt{2L}}{n\pi}\left(\Omega_0^2\cos\Omega_0 t+2\gamma\Omega_0\sin\Omega_0 t\right)$$
 Une EDP forcée devient une suite d'oscillateurs forcés indépendants. (Si le vibreur est parallèle à la corde, c'est la tension qui oscille : l'excitation est alors paramétrique, et ce calcul ne s'applique pas.)
 
 >[!info]- Ajout ammortissement
@@ -165,9 +165,85 @@ Une EDP forcée devient une suite d'oscillateurs forcés indépendants. (Si le v
 >**Interprétation physique : pourquoi des oscillateurs indépendants ?** On a finalement transformé une EDP en une infinité d'équations :$$ \forall n\geq1,\qquad  q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t).$$Chaque $q_n(t)$ représente l'amplitude du mode propre $n$. Le vibreur impose une excitation de pulsation $\Omega$, tandis que chaque mode possède sa pulsation propre : $\omega_n=\frac{n\pi c}{L}.$ Il y a donc une possibilité de résonance lorsque :$\Omega\simeq\omega_n.$L'amortissement limite l'amplitude de cette résonance.
 
 
+**On passe par la forme complexe**
+
+L'extrémité $u(t,0)=a\cos\Omega_0 t$ suit une sinusoïde. "Pour trouver $q_n$ , le plus **simple** est de passer par le monde **complexe**". 
+
+>[!info]- Mais pourquoi c'est plus simple de passer par monde complexe ?
+>
+> Pour répondre à cette question on on vas faire la **transformée de Fourier** de l'équation diférentielle. Mais avant cela on définie la **transformée de Fourier** :
+>
+>>[!info]+ Définition (Transformation de Fourier $\mathcal F_{\alpha , \sigma }$)
+>>
+>>Soit $\sigma > 0$ et $\alpha \in \mathbb{C}^\ast$ et $\beta$ tel que $\sigma = 2 \pi \alpha \beta$. Alors 
+>>$$ \forall f \in \mathcal L^1(\mathbb R) \colon \quad \mathcal F[f](x) = \tilde{f}(x) = \alpha \int_{\mathbb R} f(s) e^{-i \sigma x s} ds \quad \text{et} \quad \mathcal F^{-1}[f](x)  = \beta \int_{\mathbb R} f(s) e^{+i \sigma x s} ds$$
+>>
+>
+> Avant de regarder l'aplication de $\mathcal F_{\alpha , \sigma }$ à des fonctions usuelles, puisque que dans le monde réelle les fonctions usuelle mais transformée ( tanslation , symetrie etc ), on regarde ce que fait la transformée de fourier aplisque a une transformation.
+>
+>>[!info]+ Quelque $\mathcal F_{\alpha , \sigma } T$ usuelles 
+>> Soit $a \in \mathbb R$ et $\lambda \in \mathbb{C}^\ast$ alors :
+>> $$ \begin{array}{rclcrclcrcl} \mathcal F [ x \mapsto f(x -a)](x) & = & e^{-i\sigma a x } \tilde{f} (x) & & \mathcal F [ x \mapsto e^{i \sigma a x}f(x)](x) & = &  \tilde{f} (x-a) \\ \mathcal F [ x \mapsto f(x/\lambda)](x) & = & \vert \lambda \vert  \tilde{f} (x) & & \mathcal F [ \overline{f}](x) & = &  \frac{\alpha}{\overline{\alpha}} \overline{\tilde{f}}(x)  & & \mathcal F [x \mapsto f(-x)](x) & = &  \tilde{f}(-x)  \end{array}$$
+>> On definie les application $(\tau_a f)(x) = f ( x - a )$ ; $(m_a f)(x) = e^{i \sigma a x } f(x)$ ; $(\delta_\lambda f )(x) = f(x/\lambda)$ et $(\Pi f)(x) = f(-x)$ :
+>> $$ \mathcal F \tau_a = m_{-a} \mathcal F, \quad \mathcal F m_a = \tau_{a} \mathcal F, \quad   \mathcal F \delta_\lambda = \vert \lambda \vert \delta_{1/\lambda}\mathcal F,  \quad  \mathcal F \left [ \overline{f} \right ]  =  \frac{\alpha}{\overline{\alpha}} \overline{\mathcal F [f]}, \quad  \mathcal F \Pi = \Pi  \mathcal F. $$
+>>
+>
+> En particulier le car de l'opérateur dérivation et multiplication :
+>
+>>[!info]+ Théorème Dualité (dérivation-mutiplication)
+>>
+>> Soit $q\in \mathbb N$ :
+>>i) Si $f \in \mathcal{C}^{q-1}(\mathbb R)$ , $f^{q-1}$ est absoluement continue et $f, f^{(1)}, \cdots , f^{(q)} \in \mathcal L^{1}$ alors $$\mathcal F \left [ f^{(q)}\right ] (x) = ( i \sigma x )^q \tilde{f}(x)$$.
+>>ii) Si $x \in x^{j} f(x) \in \mathcal L^1$ pour $0\leq j \leq q$ alors $$\tilde f \in \mathcal C^q \quad \text{et} \quad\partial^a \tilde f = \mathcal F [ x \mapsto (-i \sigma x )^q f(x)]$$
+>
+>Maintent on peut voir les transformée usuelles 
+>>[!info]+ (Transformées usuelles)
+>>$$ \mathcal F \delta = \alpha \mathrm{1}, \quad \mathcal{F} \mathrm{1} = \beta^{-1} \delta , \quad \mathcal F [x \mapsto e^{i \sigma a x}](x)= \beta^{-1}\delta(x - a), \quad \mathcal{F}\left [x \mapsto e^{-a \vert x \vert } \right ](x)=\frac{2\alpha a}{a^2 + \sigma^2 x^2} , \quad \mathcal F [\operatorname{sgn}](x) = - \frac{2i \alpha }{\sigma} \operatorname{PV} \frac{1}x $$
+>> En particulier $\in e^{-iyx}dx = 2 \pi \delta(y)$ et $\delta(ax) = \delta(x)/\vert a \vert$.
+
+
+C'est-à-dire l'équation différentielle:
+$$
+q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \text{devient} \quad \ddot{\underline{q}}_n+2\gamma \dot{\underline{q}}_n+\omega_n^2\underline{q}_n=\underline{F}_n(t)\, , 
+$$
+avec :
+$$
+\underline{q}_n(t) = \underline{q}_{n,\Omega_0} e^{i \Omega_0 t }\, , \quad \underline{F}_n(t) = \underbrace{\overbrace{a \frac{\sqrt{2L}}{n\pi}}^{\underline{F}_n^{0}}(\Omega_0^2 - 2 i \gamma \Omega_0 )}_{\underline{F}_{n,\Omega_0}} \, e^{i \Omega_0 t }\, , \quad \text{en retenat que } \quad q_n = \Re(\underline{q}_n)\, , \quad F_n = \Re(\underline{F}_n)
+$$
+or $\underline{q}_{n,\Omega_0}$ est indépendante du temps, donc $\dot{\underline{q}}_n = i \Omega_0 \underline{q}_n$ et $\ddot{\underline{q}}_n = - \Omega_0^2 \underline{q}_n$ et en passant par les complexe l'équation différentielle dévient une équation algèbrique :
+$$
+(-\Omega_0^2 + 2i \gamma\Omega_0 +\omega_n^2)\, \underline{q}_n = \underline{F}_n(t)\, , \quad \text{ou encore} \quad \underline{q}_n(t) = \underline{H}_{n,\Omega_0} \underline{F}_n(t) \quad \text{ou encore} \quad \underline{q}_{n,\Omega_0} = \underline{H}_{n,\Omega_0} \underline{F}_{n,\Omega_0} \quad \text{avec} \quad \underline{H}_{n,\Omega_0} = \frac{1}{\omega_n^2 + 2 i \gamma \Omega_0 - \Omega_0^2} = \frac{1/\omega_n^2}{1 +  i \frac{2 \gamma}{\omega_n} \frac{\Omega_0}{\omega_n} -  \left ( \frac{\Omega_0}{\omega_n} \right )^2 },
+$$
+On voit directement que $\underline{H}_n(\Omega_0)$ est un filtre passe-bas, c'est-à-dire qu'il garde les mondes ($\omega_n$) proche de la fréquence d'oscillation de l'extrèmité de la corde ($\Omega_0$). Pour avoir $q_n$ on repasse dans le monde réelle ($q_n(t) = \Re(\underline{q}_n(t))$) :
+$$
+q_n(t)  = \Re\left(\underline{H}_n(\Omega_0) \underline{F}_n(t)\right).
+$$
+
+>[!info]- $\arg(z)$ 
+>Pour $z=a+ib\neq 0$, on peut définir un argument principal $\varphi\in]-\pi,\pi]$ par :
+>
+>$$
+>\arg(z)= \begin{cases} \arctan\left(\dfrac ba\right) & \text{si }a>0,\\[8pt] \arctan\left(\dfrac ba\right)+\pi & \text{si }a<0,\ b\geq 0,\\[8pt]\arctan\left(\dfrac ba\right)-\pi & \text{si }a<0,\ b<0,\\[8pt] \dfrac{\pi}{2} & \text{si }a=0,\ b>0,\\[6pt] -\dfrac{\pi}{2} & \text{si }a=0,\ b<0. \end{cases} =  \begin{cases} \arctan\left(\dfrac ba\right) & a>0,\\[8pt] \arctan\left(\dfrac ba\right)+\pi\,\operatorname{sgn}(b) & a<0,\ b\neq 0,\\[8pt] \pi & a<0,\ b=0,\\[6pt] \dfrac{\pi}{2}\operatorname{sgn}(b) & a=0,\ b\neq 0. \end{cases}
+>$$
 
 
 
+0n peut écrire 
+$$
+\underline{H}_{n,\Omega_0} = \frac{1}{\sqrt{ \left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2 }} e^{ \left ( i \arg\underline{H}_{n,\Omega_0} \right ) } \quad \text{avec} \quad \arg\underline{H}_{n,\Omega_0}= -\begin{cases} \arctan\left(\frac{2\gamma \Omega_0}{\omega_n^2 - \Omega_0^2}\right) & \text{si }\omega_n^2 - \Omega_0^2>0,\\[8pt] \arctan\left(\frac{2\gamma \Omega_0}{\omega_n^2 - \Omega_0^2}\right)+ \pi \operatorname{sgn}(2\gamma \Omega_0) & \text{si }\omega_n^2 - \Omega_0^2<0,\ 2\gamma \Omega_0\neq 0,\\[8pt] \pi  & \text{si }\omega_n^2 - \Omega_0^2<0,\ 2\gamma \Omega_0=0,\\[8pt] \dfrac{\pi}{2}\operatorname{sgn}(2\gamma \Omega_0) & \text{si }\omega_n^2 - \Omega_0^2=0,\ 2\gamma \Omega_0\neq 0.\end{cases}, 
+$$
+sans oublier que ($\Omega_0, \gamma \geq 0$). Et on peut écrire que :
 
+$$
+\underline{F}_{n,\Omega_0} = \sqrt{\Omega_0^2 + 4 \gamma^2  } e^{ \left ( i \arg\underline{F}_{n,\Omega_0}  \right ) } \quad \text{avec} \quad \arg\underline{F}_{n,\Omega_0}= - \operatorname{sgn}(n) \begin{cases} \arctan\left(\frac{2\gamma}{\Omega_0}\right) & \text{si }\Omega_0>0,\\[8pt] \arctan\left(\frac{2\gamma}{\Omega_0}\right)+ \pi \operatorname{sgn}(\gamma) & \text{si }\Omega_0<0,\ \gamma\neq 0,\\[8pt] \pi  & \text{si } \Omega_0<0,\ \gamma =0,\\[8pt] \dfrac{\pi}{2}\operatorname{sgn}(\gamma) & \text{si }\Omega_0=0,\ \gamma\neq 0.\end{cases}, 
+$$
+sans oublier que ($n>0$). On a :
+$$
+\underline{H}_n(\Omega_0) \underline{F}_n(t) =  \underline{q}_{n, \Omega_0} e^{i \Omega_0t }, \quad \text{avec} \quad \underline{q}_{n, \Omega_0} = \sqrt{\frac{\Omega_0^2+4\gamma^2}{\left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2}} e^{i \left (  \arg\underline{H}_{n,\Omega_0} + \arg\underline{F}_{n,\Omega_0}  \right )}.
+$$
+Et on a finalement dans le monde réel :
+$$
+q_n(t) = \sqrt{\frac{\Omega_0^2+4\gamma^2}{\left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2}} \cos \left ( \Omega_0 t + \arg\underline{H}_{n,\Omega_0} + \arg\underline{F}_{n,\Omega_0}    \right )
+$$
 
 
