@@ -222,42 +222,9 @@ Une EDP forcée devient une suite d'oscillateurs forcés indépendants. (Si le v
 
 L'extrémité $u(t,0)=a\cos\Omega_0 t$ suit une sinusoïde. "Pour trouver $q_n$ , le plus **simple** est de passer par le monde **complexe**". 
 
->[!info]- Mais pourquoi c'est plus simple de passer par monde complexe ?
->
-> Pour répondre à cette question on on vas faire la **transformée de Fourier** de l'équation diférentielle. Mais avant cela on définie la **transformée de Fourier** :
->
->>[!info]+ Définition (Transformation de Fourier $\mathcal F_{\alpha , \sigma }$)
->>
->>Soit $\sigma > 0$ et $\alpha \in \mathbb{C}^\ast$ et $\beta$ tel que $\sigma = 2 \pi \alpha \beta$. Alors 
->>$$ \forall f \in \mathcal L^1(\mathbb R) \colon \quad \mathcal F[f](x) = \tilde{f}(x) = \alpha \int_{\mathbb R} f(s) e^{-i \sigma x s} ds \quad \text{et} \quad \mathcal F^{-1}[f](x)  = \beta \int_{\mathbb R} f(s) e^{+i \sigma x s} ds$$
->>
->
-> Avant de regarder l'aplication de $\mathcal F_{\alpha , \sigma }$ à des fonctions usuelles, puisque que dans le monde réelle les fonctions usuelle mais transformée ( tanslation , symetrie etc ), on regarde ce que fait la transformée de fourier aplisque a une transformation.
->
->>[!info]+ Quelque $\mathcal F_{\alpha , \sigma } T$ usuelles 
->> Soit $a \in \mathbb R$ et $\lambda \in \mathbb{R}^\ast$ alors :
->> $$ \begin{array}{rclcrclcrcl} \mathcal F [ x \mapsto f(x -a)](x) & = & e^{-i\sigma a x } \tilde{f} (x) & & \mathcal F [ x \mapsto e^{i \sigma a x}f(x)](x) & = &  \tilde{f} (x-a) \\ \mathcal F [ x \mapsto f(x/\lambda)](x) & = & \vert \lambda \vert  \tilde{f} (x) & & \mathcal F [ \overline{f}](x) & = &  \frac{\alpha}{\overline{\alpha}} \overline{\tilde{f}}(x)  & & \mathcal F [x \mapsto f(-x)](x) & = &  \tilde{f}(-x)  \end{array}$$
->> On definie les application $(\tau_a f)(x) = f ( x - a )$ ; $(m_a f)(x) = e^{i \sigma a x } f(x)$ ; $(\delta_\lambda f )(x) = f(x/\lambda)$ et $(\Pi f)(x) = f(-x)$ :
->> $$ \mathcal F \tau_a = m_{-a} \mathcal F, \quad \mathcal F m_a = \tau_{a} \mathcal F, \quad   \mathcal F \delta_\lambda = \vert \lambda \vert \delta_{1/\lambda}\mathcal F,  \quad  \mathcal F \left [ \overline{f} \right ]  =  \frac{\alpha}{\overline{\alpha}} \overline{\mathcal F [f]}, \quad  \mathcal F \Pi = \Pi  \mathcal F. $$
->>
->
-> En particulier le car de l'opérateur dérivation et multiplication :
->
->>[!info]+ Théorème Dualité (dérivation-mutiplication)
->>
->> Soit $q\in \mathbb N$ :
->>i) Si $f \in \mathcal{C}^{q-1}(\mathbb R)$ , $f^{q-1}$ est absoluement continue et $f, f^{(1)}, \cdots , f^{(q)} \in \mathcal L^{1}$ alors $$\mathcal F \left [ f^{(q)}\right ] (x) = ( i \sigma x )^q \tilde{f}(x)$$.
->>ii) Si $x \in x^{j} f(x) \in \mathcal L^1$ pour $0\leq j \leq q$ alors $$\tilde f \in \mathcal C^q \quad \text{et} \quad\partial^a \tilde f = \mathcal F [ x \mapsto (-i \sigma x )^q f(x)]$$
->
->Maintent on peut voir les transformée usuelles 
->>[!info]+ (Transformées usuelles)
->>$$ \mathcal F \delta = \alpha \mathrm{1}, \quad \mathcal{F} \mathrm{1} = \beta^{-1} \delta , \quad \mathcal F [x \mapsto e^{i \sigma a x}](x)= \beta^{-1}\delta(x - a), \quad \mathcal{F}\left [x \mapsto e^{-a \vert x \vert } \right ](x)=\frac{2\alpha a}{a^2 + \sigma^2 x^2} , \quad \mathcal F [\operatorname{sgn}](x) = - \frac{2i \alpha }{\sigma} \operatorname{PV} \frac{1}x $$
->> En particulier $\int e^{-iyx}dx = 2 \pi \delta(y)$ et $\delta(ax) = \delta(x)/\vert a \vert$.
->> Pour 
->> Pour les cosinus et sinus :
->>$$
->>\cos = \frac{\exp + \Pi \}
->>$$
+La complexification permet de diagonaliser certaines opérations linéaires qui, dans le monde réel, apparaissent sous forme de couplages.
+
+**C'est précisément la raison pour laquelle on utilise les exponentielles complexes pour résoudre les équations différentielles linéaires à coefficients constants.** On ne change pas le problème physique : on choisit simplement un espace mathématique dans lequel les opérateurs sont plus faciles à manipuler.
 
 C'est-à-dire l'équation différentielle:
 $$
@@ -265,12 +232,106 @@ q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \text{devient} \quad \ddot{\underl
 $$
 avec :
 $$
-\underline{q}_n(t) = \underline{q}_{n,\Omega_0} e^{i \Omega_0 t }\, , \quad \underline{F}_n(t) = \underbrace{\overbrace{a \frac{\sqrt{2L}}{n\pi}}^{\underline{F}_n^{0}}(\Omega_0^2 - 2 i \gamma \Omega_0 )}_{\underline{F}_{n,\Omega_0}} \, e^{i \Omega_0 t }\, , \quad \text{en retenat que } \quad q_n = \Re(\underline{q}_n)\, , \quad F_n = \Re(\underline{F}_n)
+\underline{q}_n(t) = \underline{q}_{n,\Omega_0} e^{i \Omega_0 t }\, , \quad \underline{F}_n(t) = \underbrace{\overbrace{a \frac{\sqrt{2L}}{n\pi}}^{F_n^{0}}(\Omega_0^2 - 2 i \gamma \Omega_0 )}_{\underline{F}_{n,\Omega_0}} \, e^{i \Omega_0 t }\, , \quad \text{en retenat que } \quad q_n = \Re(\underline{q}_n)\, , \quad F_n = \Re(\underline{F}_n)
 $$
 or $\underline{q}_{n,\Omega_0}$ est indépendante du temps, donc $\dot{\underline{q}}_n = i \Omega_0 \underline{q}_n$ et $\ddot{\underline{q}}_n = - \Omega_0^2 \underline{q}_n$ et en passant par les complexe l'équation différentielle dévient une équation algèbrique :
 $$
 (-\Omega_0^2 + 2i \gamma\Omega_0 +\omega_n^2)\, \underline{q}_n = \underline{F}_n(t)\, , \quad \text{ou encore} \quad \underline{q}_n(t) = \underline{H}_{n,\Omega_0} \underline{F}_n(t) \quad \text{ou encore} \quad \underline{q}_{n,\Omega_0} = \underline{H}_{n,\Omega_0} \underline{F}_{n,\Omega_0} \quad \text{avec} \quad \underline{H}_{n,\Omega_0} = \frac{1}{\omega_n^2 + 2 i \gamma \Omega_0 - \Omega_0^2} = \frac{1/\omega_n^2}{1 +  i \frac{2 \gamma}{\omega_n} \frac{\Omega_0}{\omega_n} -  \left ( \frac{\Omega_0}{\omega_n} \right )^2 },
 $$
+
+>[!info]+ Mais pourquoi c'est plus simple de passer par monde complexe ?
+>
+> Pour répondre à cette question on on vas faire la **transformée de Fourier** de l'équation diférentielle. Mais avant cela on définie la **transformée de Fourier** :
+> 
+> Le passage au monde complexe n'est pas un changement de problème physique, mais un changement de représentation mathématique. Il permet notamment de transformer les opérations de dérivation, de translation et de dilatation en opérations algébriques particulièrement simples. La transformée de Fourier exploite précisément cette propriété.
+>
+>>[!info]- Définition (Transformation de Fourier $\mathcal F_{\alpha , \sigma }$)
+>>
+>>Soit $\sigma > 0$ et $\alpha \in \mathbb{C}^\ast$ et $\beta$ tel que $\sigma = 2 \pi \alpha \beta$. Alors 
+>>$$ \forall f \in \mathcal L^1(\mathbb R) \colon \quad \mathcal F[f](x) = \tilde{f}(x) = \alpha \int_{\mathbb R} f(s) e^{-i \sigma x s} ds \quad \text{et} \quad \mathcal F^{-1}[f](x)  = \beta \int_{\mathbb R} f(s) e^{+i \sigma x s} ds$$
+>>
+>
+> Avant de regarder l'aplication de $\mathcal F_{\alpha , \sigma }$ à des fonctions usuelles, puisque que dans le monde réelle les fonctions usuelle mais transformée ( tanslation , symetrie etc ), on regarde ce que fait la transformée de fourier aplisque a une transformation.
+>
+>>[!info]- Quelque $\mathcal F_{\alpha , \sigma } T$ usuelles 
+>> Soit $a \in \mathbb R$ et $\lambda \in \mathbb{R}^\ast$ alors :
+>> $$ \begin{array}{rclcrclcrcl} \mathcal F [ x \mapsto f(x -a)](x) & = & e^{-i\sigma a x } \tilde{f} (x) & & \mathcal F [ x \mapsto e^{i \sigma a x}f(x)](x) & = &  \tilde{f} (x-a) \\ \mathcal F [ x \mapsto f(x/\lambda)](x) & = & \vert \lambda \vert  \tilde{f} (x) & & \mathcal F [ \overline{f}](x) & = &  \frac{\alpha}{\overline{\alpha}} \overline{\tilde{f}}(-x)  & & \mathcal F [x \mapsto f(-x)](x) & = &  \tilde{f}(-x)  \end{array}$$
+>> On definie les application $(\tau_a f)(x) = f ( x - a )$ ; $(m_a f)(x) = e^{i \sigma a x } f(x)$ ; $(\operatorname{D}_\lambda f )(x) = f(x/\lambda)$ et $(\Pi f)(x) = f(-x)$ :
+>> $$ \mathcal F \tau_a = m_{-a} \mathcal F, \quad \mathcal F m_a = \tau_{a} \mathcal F, \quad   \mathcal F \operatorname{D}_\lambda = \vert \lambda \vert \operatorname{D}_{1/\lambda}\mathcal F,  \quad  \overline{\alpha} \mathcal F \left [ \overline{f} \right ]  =  \alpha \Pi \overline{\mathcal F [f]}, \quad  \mathcal F \Pi = \Pi  \mathcal F, \quad \alpha \mathcal F^{-1} = \beta \Pi \mathcal F , \quad 2 \overline{\alpha} \mathcal F \Re = \overline{\alpha}  \mathcal F + \alpha \Pi  \overline{\mathcal F} , \quad 2i \overline{\alpha} \mathcal F \Im = \overline{\alpha}  \mathcal F - \alpha \Pi \overline{\mathcal F}  . $$
+>>
+>>
+>
+> En particulier le car de l'opérateur dérivation et multiplication :
+>
+>>[!info]- Théorème Dualité (dérivation-mutiplication)
+>>
+>> Soit $q\in \mathbb N$ :
+>>i) Si $f \in \mathcal{C}^{q-1}(\mathbb R)$ , $f^{q-1}$ est absoluement continue et $f, f^{(1)}, \cdots , f^{(q)} \in \mathcal L^{1}$ alors $$\mathcal F \left [ f^{(q)}\right ] (x) = ( i \sigma x )^q \tilde{f}(x)$$.
+>>ii) Si $x \in x^{j} f(x) \in \mathcal L^1$ pour $0\leq j \leq q$ alors $$\tilde f \in \mathcal C^q \quad \text{et} \quad\partial^q \tilde f = \mathcal F [ x \mapsto (-i \sigma x )^q f(x)]$$
+>
+>Maintenant on peut voir les transformée usuelles 
+>>[!info]- (Transformées usuelles)
+>>$$ \mathcal F \delta = \alpha \mathbf{1}, \quad \mathcal{F} \mathbf{1} = \beta^{-1} \delta , \quad \mathcal F [x \mapsto e^{i \sigma a x}](x)= \beta^{-1}\delta(x - a), \quad \mathcal{F}\left [x \mapsto e^{-a \vert x \vert } \right ](x)=\frac{2\alpha a}{a^2 + \sigma^2 x^2} , \quad \mathcal F [\operatorname{sgn}](x) = - \frac{2i \alpha }{\sigma} \operatorname{PV} \frac{1}x $$
+>> En particulier $\int e^{-iyx}dx = 2 \pi \delta(y)$ et $\delta(ax) = \delta(x)/\vert a \vert$.
+>> Bon on aimerais la transformée de fourier de $\exp(ix)$, on va l'écrire comme :
+>> $$ x \mapsto \exp(ix) = \operatorname{D}_{\sigma a} m_a \mathbf{1}(x) \quad \text{et} \quad \mathcal F [\operatorname{D}_{\sigma a} m_a \mathbf{1}] = \vert \sigma a \vert \operatorname{D}_{1/(\sigma a)} \mathcal F[m_a\mathbf 1] = \vert \sigma a \vert \operatorname{D}_{1/(\sigma a)} \tau_a\mathcal F[\mathbf 1] = \frac{\vert \sigma a \vert }{\beta} \operatorname{D}_{1/(\sigma a)} \tau_a \delta = \frac{\vert \sigma a \vert }{\beta} \operatorname{D}_{1/(\sigma a)}\delta_0(\cdot-a)  $$
+>> En utilisant la propriété de **Dirac** :
+>>$$ \operatorname{D}_{\lambda}\delta_a =\vert \lambda \vert \delta_{a \lambda }, \quad \operatorname{D}_{1/(\sigma a)}\delta_a = \frac{1}{\vert \sigma a \vert} \delta_{1/\sigma} \quad \text{Il vient :} \quad \mathcal F[ x \mapsto \exp(ix)] =\beta^{-1}\delta_{1/\sigma}.$$
+>>Malgrés la litérature personnelement je préfaire garder mes opérateurs 
+>>$$ \operatorname{D}_{1/(\sigma a)}\tau_a \delta = \frac{1}{\vert \sigma a \vert} \tau_{1/\sigma} \delta. \quad \text{Il vient :} \quad \mathcal F[ x \mapsto \exp(ix)] =\beta^{-1} \tau_{1/\sigma} \delta.$$
+>>Pour il voir plus claire on peut aussi écrire 
+>>$$\operatorname{D}_{\sigma a} m_a \mathbf{1} = \operatorname{D}_{-i}\exp,$$
+>>pour écrire que 
+>>$$ \Pi \operatorname{D}_{-i}\exp \, \colon \, x \mapsto \exp(-ix),  \quad \text{et} \quad \mathcal F[ x \mapsto \exp(-ix)] =\beta^{-1} \tau_{-1/\sigma}\delta, \quad \text{avec} \quad \tau_{-1/\sigma} = \Pi \tau_{1/\sigma}$$
+>>Pour les cosinus et sinus on utilise la formule d'**Euler**:
+>>$$\cos \, + i \sin \, \colon \,  x \mapsto \exp(ix) \quad \text{et} \quad \cos \, - i \sin \, \colon \,  x \mapsto \exp(-ix),$$
+>> En somment ou en souttraillant :
+>>$$2 \beta \mathcal F[\cos]= (\tau_{1/\sigma}+\tau_{-1/\sigma})\delta \quad \text{et} \quad 2 i \beta \mathcal F[\sin]= (\tau_{1/\sigma}-\tau_{-1/\sigma})\delta.$$
+>> 
+>>On peut aller plus loin avec 
+>>$$2 \overline{\alpha} \beta \mathcal F [\Re ( x \mapsto \exp(ix))] = \overline{\alpha} \beta \mathcal F [ x \mapsto \exp(ix)] + \alpha \beta  \Pi \underline{\mathcal F}[ x \mapsto \exp(ix)] = \overline{\alpha} \beta \beta^{-1} \tau_{1/\sigma} \delta + \alpha \beta \Pi \overline{ \beta^{1} \tau_{1/\sigma} \delta} = \overline{\alpha}\left (\tau_{1/\sigma} + \overline{\alpha}\frac{ \alpha \beta }{\overline{\alpha}\overline{\beta}}\tau_{-1/\sigma} \right ) \delta$$
+>>Or $\overline{\alpha}\overline{\beta} = \overline{\alpha\beta} = \alpha\beta$ car $2 \pi \alpha \beta = \gamma \in \mathbb R$ donc 
+>>$$2  \beta \mathcal F [\Re ( x \mapsto \exp(ix))] = (\tau_{\Omega_0/\sigma}+\tau_{-\Omega_0/\sigma})\delta, \quad \text{et de même} \quad 2 i \beta  \mathcal F[\Im ( x \mapsto \exp(ix))]= (\tau_{\Omega_0/\sigma}-\tau_{-\Omega_0/\sigma})\delta.$$
+>>En utilisant que pout $\lambda \in \mathbb{R}^\ast$, $\mathcal F \operatorname{D}_\lambda = \vert \lambda \vert \operatorname{D}_{1/\lambda}\mathcal F$, soit pour $\Omega_0 > 0$ :
+>> $$\operatorname D_{\Omega_0}\tau_a\delta = \Omega_0\tau_{\Omega_0a}\delta \qquad(\Omega_0>0).$$
+>>$$2 \beta   \mathcal F[\operatorname{D}_{1/\Omega_0}\cos]= \Omega_0^{-1} \operatorname{D}_{\Omega_0} (\tau_{1/\sigma}+\tau_{-1/\sigma})\delta = (\tau_{\Omega_0/\sigma}+\tau_{-\Omega_0/\sigma})\delta \quad \text{et} \quad 2 i \beta  \mathcal F[\operatorname{D}_{1/\Omega_0}\sin]= \Omega_0^{-1} \operatorname{D}_{\Omega_0} (\tau_{1/\sigma}-\tau_{-1/\sigma})\delta = (\tau_{\Omega_0/\sigma}-\tau_{-\Omega_0/\sigma})\delta.$$
+>
+>Donc 
+>$$\beta \mathcal F [ \underline{F}_n] = \underline{F}_{n, \Omega_0} \tau_{\Omega_0/\sigma} \delta \quad \text{et} \quad 2 \beta \mathcal F [ \Re  \underline{F}_n] = \left ( \underline{F}_{n, \Omega_0} \tau_{\Omega_0/\sigma} + \overline{\underline{F}}_{n, \Omega_0} \tau_{-\Omega_0/\sigma} \right ) \delta.$$
+>Soit 
+>$$2 \beta \mathcal F [ F_n](x) = F_n^0 \Omega_0 \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \} $$
+>
+>
+>
+>>[!info]- **Pourquoi est-il plus simple de passer par le monde complexe ?**
+>>Prenons simplement l'opérateur dérivation.
+>>Dans le monde réel :
+>>$$\begin{cases} \displaystyle\frac{\mathrm d}{\mathrm dx}\cos x=-\sin x,\\[2mm] \displaystyle\frac{\mathrm d}{\mathrm dx}\sin x=\cos x. \end{cases}$$
+>>La dérivation couple donc les deux fonctions. On peut représenter cette opération matriciellement :
+>>$$\frac{\mathrm d}{\mathrm dx} \begin{pmatrix} \cos x\\ \sin x \end{pmatrix} = \begin{pmatrix} 0&-1\\ 1&0 \end{pmatrix} \begin{pmatrix} \cos x\\ \sin x \end{pmatrix}.$$
+>>Dans le monde complexe, avec **Euler** :
+>>$$e^{ix}=\cos x+i\sin x.$$
+>>La dérivation devient :
+>>$$\frac{\mathrm d}{\mathrm dx}e^{ix} =ie^{ix}.$$
+>>La fonction exponentielle complexe est donc une fonction propre de l'opérateur dérivation, associée à la valeur propre $i$.
+>>C'est exactement le même phénomène pour la transformée de Fourier :
+>>$$\mathcal F[f^{(q)}](\xi) = (i\sigma\xi)^q\widetilde f(\xi).$$
+>>L'opérateur dérivation, qui est un opérateur différentiel, devient une simple multiplication par une puissance de $i\sigma\xi$.
+>>
+>>|**L'idée fondamentale**|**Monde complexe**|
+>>----
+>>|**Monde réel**|**Monde complexe**|
+>>|$\cos,\sin$|$e^{ix}$|
+>>|Les opérations couplent les fonctions.|Les opérations deviennent algébriques.|
+>
+>Et donc 
+>$$
+>q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \text{devient} \quad 2 \beta ( - \sigma^2 x^2 + 2 i \gamma \sigma x + \omega_n^2 ) \tilde q_n (x) = \tilde F_n(x) = F_n^0 \, \Omega_0 \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \}.
+>$$
+
+
+
+
 On voit directement que $\underline{H}_n(\Omega_0)$ est un filtre passe-bas, c'est-à-dire qu'il garde les mondes ($\omega_n$) proche de la fréquence d'oscillation de l'extrèmité de la corde ($\Omega_0$). Pour avoir $q_n$ on repasse dans le monde réelle ($q_n(t) = \Re(\underline{q}_n(t))$) :
 $$
 q_n(t)  = \Re\left(\underline{H}_n(\Omega_0) \underline{F}_n(t)\right).
@@ -302,5 +363,4 @@ Et on a finalement dans le monde réel :
 $$
 q_n(t) = \sqrt{\frac{\Omega_0^2+4\gamma^2}{\left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2}} \cos \left ( \Omega_0 t + \arg\underline{H}_{n,\Omega_0} + \arg\underline{F}_{n,\Omega_0}    \right )
 $$
-
 
