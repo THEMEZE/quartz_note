@@ -53,6 +53,7 @@ Le **théorème spectral** donne alors une **base hilbertienne** de $\mathcal L^
 >Le théorème spectral garantit l'existence d'une **base hilbertienne** de vecteurs propres de $(\partial_x^2)^{-1}$. Autrement dit, il existe une famille orthonormée complète : $(e_n)_{n\geq1}$ et des valeurs propres $\mu_n>0$ telles que : $$(\partial_x^2)^{-1}e_n=\mu_ne_n. $$ 
 >
 >En appliquant $\partial_x^2$ : $$ \partial_x^2 e_n=k_n e_n \quad \mathrm{avec} \quad k_n=\frac1{\mu_n}.$$ 
+>
 >Ce sont précisément les fonctions propres de notre opérateur différentiel. 
 >
 >Résolvons :
@@ -70,11 +71,17 @@ Le **théorème spectral** donne alors une **base hilbertienne** de $\mathcal L^
 >Donc $B$ est **symétrique**, et même **auto-adjoint**.
 >Étape 3 — Construction de l'**inverse** 
 >$$((\partial_x^2)^{-1}g)(x)=\int_0^LG(x,s)g(s)\,ds.$$ 
+>
 >Son noyau est continu et de carré intégrable.
+>
 >Étape 4 — Compacité 
->$$(\partial_x^2)^{-1}\text{ est Hilbert-Schmidt}$$ Donc $(\partial_x^2)^{-1}$ 
->est **compact**.
+>
+>$$(\partial_x^2)^{-1}\text{ est Hilbert-Schmidt}$$ 
+>
+>Donc $(\partial_x^2)^{-1}$ est **compact**.
+>
 >Étape 5 — **Théorème spectral** 
+>
 >$$\mathcal L^2(]0,L[)=\overline{\operatorname{Vect}(e_1,e_2,\ldots)}$$
 
 >[!info]- Le lien avec la mécanique quantique
@@ -83,13 +90,20 @@ Le **théorème spectral** donne alors une **base hilbertienne** de $\mathcal L^
 >
 >L'opérateur :
 >$$ \frac{d^2}{dx^2}$$ 
+>
 >est, à un facteur constant près, l'opérateur **énergie cinétique** :
 >$$\widehat H=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}.$$ 
+>
 >Pour une particule dans une boîte quantique infinie de longueur $L$, les conditions aux limites sont exactement les mêmes :
 >$$ \psi(0)=\psi(L)=0.$$
 >
->Les états propres sont donc :$$ \psi_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right).$$
->Et les énergies :$$ E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}.$$ 
+>Les états propres sont donc :
+>
+>$$ \psi_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right).$$
+>Et les énergies :
+>
+>$$ E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}.$$ 
+>
 >C'est le même problème spectral que celui des modes propres de la corde de Melde ! La différence physique : pour la corde, les valeurs propres déterminent les fréquences propres de vibration ; pour la particule quantique, elles déterminent les niveaux d'énergie.
 >
 >Une distinction à garder absolument en tête pour l'agrégation :
@@ -124,7 +138,9 @@ Ce sont les **conditions aux limites** qui fixent la base. D'ailleurs $\partial_
 >q_n''+\omega_n^2q_n=0,\qquad \omega_n=ck_n \geq 0 
 >$$
 >est :
->$$\forall n \in \mathbb N \colon q_n \in \mathrm{Vect}\{ t \mapsto \cos(\omega_n t) ; t \mapsto \sin(\omega_n t) \} \quad \mathrm{soit} \quad  q_n(t)=A_n\cos(\omega_nt)+B_n\sin(\omega_nt) \quad \mathrm{avec} \quad A_n , B_n \in \mathbb C.$$
+>$$
+>\forall n \in \mathbb N \colon q_n \in \mathrm{Vect}\{ t \mapsto \cos(\omega_n t) ; t \mapsto \sin(\omega_n t) \} \quad \mathrm{soit} \quad  q_n(t)=A_n\cos(\omega_nt)+B_n\sin(\omega_nt) \quad \mathrm{avec} \quad A_n , B_n \in \mathbb C.
+>$$
 >
 >Il reste à déterminer $A_n$ et $B_n$.
 >
@@ -138,8 +154,11 @@ Ce sont les **conditions aux limites** qui fixent la base. D'ailleurs $\partial_
 >$$
 >
 >**Exemple concret : on écarte la corde suivant une parabole et on la lâche**
->Prenons : $u_0(x)=h\frac{4x(L-x)}{L^2}$ et : $u_1(x)=0.$ La corde est initialement déformée en parabole, puis lâchée sans vitesse. On calcule : $a_n=\sqrt{\frac{2}{L}} \int_0^L h\frac{4x(L-x)}{L^2} \sin\left(\frac{n\pi x}{L}\right)dx.$ Après calcul : $$ a_n= \begin{cases} \displaystyle\frac{8\sqrt{2L}h}{n^3\pi^3} \left(1-(-1)^n\right), & n\geq1. \end{cases}. $$ 
+>Prenons : $u_0(x)=h\frac{4x(L-x)}{L^2}$ et : $u_1(x)=0.$ La corde est initialement déformée en parabole, puis lâchée sans vitesse. On calcule : $a_n=\sqrt{\frac{2}{L}} \int_0^L h\frac{4x(L-x)}{L^2} \sin\left(\frac{n\pi x}{L}\right)dx.$ Après calcul : 
+>
+>$$ a_n= \begin{cases} \displaystyle\frac{8\sqrt{2L}h}{n^3\pi^3} \left(1-(-1)^n\right), & n\geq1. \end{cases}. $$ 
 >Ainsi, les modes pairs ne sont pas excités, tandis que les modes impairs le sont. La solution est :
+>
 >$$ u(t,x)=\sum_{n=1}^{+\infty} a_n\cos\left(\frac{n\pi c}{L}t\right) \sqrt{\frac{2}{L}} \sin\left(\frac{n\pi x}{L}\right). $$
 
 $$q_n(t)=\langle u_0,e_n\rangle\cos\omega_nt+\frac{\langle u_1,e_n\rangle}{\omega_n}\sin\omega_nt$$
@@ -328,6 +347,7 @@ $$
 >$$
 >q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \text{devient} \quad 2 \beta ( - \sigma^2 x^2 + 2 i \gamma \sigma x + \omega_n^2 ) \tilde q_n (x) = \tilde F_n(x) = F_n^0 \, \Omega_0 \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \}.
 >$$
+>
 
 
 
@@ -363,4 +383,5 @@ Et on a finalement dans le monde réel :
 $$
 q_n(t) = \sqrt{\frac{\Omega_0^2+4\gamma^2}{\left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2}} \cos \left ( \Omega_0 t + \arg\underline{H}_{n,\Omega_0} + \arg\underline{F}_{n,\Omega_0}    \right )
 $$
+
 
