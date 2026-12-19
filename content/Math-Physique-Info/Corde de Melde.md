@@ -392,7 +392,10 @@ $$
 >>[!info]- Théorème Dualité (dérivation-mutiplication)
 >>
 >> Soit $q\in \mathbb N$ :
->>i) Si $f \in \mathcal{C}^{q-1}(\mathbb R)$ , $f^{q-1}$ est absoluement continue et $f, f^{(1)}, \cdots , f^{(q)} \in \mathcal L^{1}$ alors $$\mathcal F \left [ f^{(q)}\right ] (x) = ( i \sigma x )^q \tilde{f}(x)$$.
+>>i) Si $f \in \mathcal{C}^{q-1}(\mathbb R)$ , $f^{q-1}$ est absolument continue et $f, f^{(1)}, \cdots , f^{(q)} \in \mathcal L^{1}$ alors 
+>>$$
+>>\mathcal F \left [ f^{(q)}\right ] (x) = ( i \sigma x )^q \tilde{f}(x).
+>>$$
 >>ii) Si $x \in x^{j} f(x) \in \mathcal L^1$ pour $0\leq j \leq q$ alors 
 >>$$
 >>\tilde f \in \mathcal C^q \quad \text{et} \quad\partial^q \tilde f = \mathcal F [ x \mapsto (-i \sigma x )^q f(x)]
@@ -485,17 +488,32 @@ $$
 >>$$
 >>L'opérateur dérivation, qui est un opérateur différentiel, devient une simple multiplication par une puissance de $i\sigma\xi$.
 >>
->>|**L'idée fondamentale**|**Monde complexe**|
->>----
+>>**L'idée fondamentale**
+>>
 >>|**Monde réel**|**Monde complexe**|
+>>|:---:|:---:|
 >>|$\cos,\sin$|$e^{ix}$|
 >>|Les opérations couplent les fonctions.|Les opérations deviennent algébriques.|
 >
 >Et donc 
->$$
->q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \text{devient} \quad 2 \beta ( - \sigma^2 x^2 + 2 i \gamma \sigma x + \omega_n^2 ) \tilde q_n (x) = \tilde F_n(x) = F_n^0 \, \Omega_0 \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \}.
->$$
+>$$q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \text{devient} \quad 2 \beta ( - \sigma^2 x^2 + 2 i \gamma \sigma x + \omega_n^2 ) \tilde q_n (x) = 2 \beta \tilde F_n(x) = F_n^0 \, \Omega_0 \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \}.$$
+>Donc 
+>$$ \tilde q_n (x) = H_{n,\Omega_0} \tilde F_n(x)  \quad \text{avec} \quad H_{n,\Omega_0} = H(\sigma \Omega_0/ \omega_n ) \quad \text{et} \quad \tilde F_n(x) = F_n^0 \, \Omega_0 \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \} \quad \text{avec} \quad  H(x) = \frac{1/\omega_n^1}{1 + 2 i \frac{\gamma}{\omega_n} x - x^2}.$$
 >
+>>[!info]- Propriété (Échnage produit/convolution)
+>>Pour $f,g\in \mathcal L^1$ :
+>>$$\alpha \mathcal F [ f \star g ] = \mathcal F [ f ] \cdot \mathcal F [ g ]$$
+>>Pour $f,g\in \mathcal S$ ( ou $f,g\in \mathcal L^2$ avec $\mathcal F [ f ], \mathcal F [ g ]\in \mathcal L^1$ ) :
+>>$$\mathcal F [f \cdot g ] = \beta  \mathcal F [ f ] \star \mathcal F [ g ]$$
+>>Symétriquement 
+>>$$
+>>\beta \mathcal F^{-1} [f \star g ] = \mathcal F^{-1}[f]\cdot \mathcal F^{-1}[g],\quad \text{et} \quad \mathcal F^{-1} [ f \cdot g ] = \alpha \mathcal F^{-1} [ f ] \star F^{-1} [ g ]
+>>$$
+>
+>Donc 
+>$$q_n = \mathcal F^{-1}[\tilde q_n] = \mathcal F^{-1}[\tilde q_n]$$
+
+
 
 
 
