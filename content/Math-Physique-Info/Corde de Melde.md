@@ -64,45 +64,61 @@ Le **théorème spectral** donne alors une **base hilbertienne** de $\mathcal L^
 >[!info]- Résumé : toute la chaîne logique
 >
 >Étape 1 — Définition de l'opérateur 
->$$\partial_x^2$$
+>$$
+>\partial_x^2
+>$$
 >avec conditions de **Dirichlet**.
->Étape 2 — Intégration par parties 
->$$\langle f,\partial_x^2 g\rangle=\langle \partial_x^2 f,g\rangle$$ 
->Donc $B$ est **symétrique**, et même **auto-adjoint**.
->Étape 3 — Construction de l'**inverse** 
->$$((\partial_x^2)^{-1}g)(x)=\int_0^LG(x,s)g(s)\,ds.$$ 
 >
+>Étape 2 — Intégration par parties 
+>$$
+>\langle f,\partial_x^2 g\rangle=\langle \partial_x^2 f,g\rangle
+>$$ 
+>Donc $B$ est **symétrique**, et même **auto-adjoint**.
+>
+>Étape 3 — Construction de l'**inverse** 
+>$$
+>((\partial_x^2)^{-1}g)(x)=\int_0^LG(x,s)g(s)\,ds.
+>$$ 
 >Son noyau est continu et de carré intégrable.
 >
 >Étape 4 — Compacité 
->
->$$(\partial_x^2)^{-1}\text{ est Hilbert-Schmidt}$$ 
->
+>$$
+>(\partial_x^2)^{-1}\text{ est Hilbert-Schmidt}
+>$$ 
 >Donc $(\partial_x^2)^{-1}$ est **compact**.
 >
 >Étape 5 — **Théorème spectral** 
+>$$
+>\mathcal L^2(]0,L[)=\overline{\operatorname{Vect}(e_1,e_2,\ldots)}.
+>$$
 >
->$$\mathcal L^2(]0,L[)=\overline{\operatorname{Vect}(e_1,e_2,\ldots)}$$
 
 >[!info]- Le lien avec la mécanique quantique
 >
 >Il y a une analogie très importante avec la mécanique quantique.
 >
 >L'opérateur :
->$$ \frac{d^2}{dx^2}$$ 
->
+>$$ 
+>\frac{d^2}{dx^2}
+>$$ 
 >est, à un facteur constant près, l'opérateur **énergie cinétique** :
->$$\widehat H=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}.$$ 
+>$$
+>\widehat H=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}.
+>$$ 
 >
 >Pour une particule dans une boîte quantique infinie de longueur $L$, les conditions aux limites sont exactement les mêmes :
->$$ \psi(0)=\psi(L)=0.$$
+>$$ 
+>\psi(0)=\psi(L)=0.
+>$$
 >
 >Les états propres sont donc :
->
->$$ \psi_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right).$$
+>$$ 
+>\psi_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right).
+>$$
 >Et les énergies :
->
->$$ E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}.$$ 
+>$$ 
+>E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}.
+>$$ 
 >
 >C'est le même problème spectral que celui des modes propres de la corde de Melde ! La différence physique : pour la corde, les valeurs propres déterminent les fréquences propres de vibration ; pour la particule quantique, elles déterminent les niveaux d'énergie.
 >
@@ -156,10 +172,14 @@ Ce sont les **conditions aux limites** qui fixent la base. D'ailleurs $\partial_
 >**Exemple concret : on écarte la corde suivant une parabole et on la lâche**
 >Prenons : $u_0(x)=h\frac{4x(L-x)}{L^2}$ et : $u_1(x)=0.$ La corde est initialement déformée en parabole, puis lâchée sans vitesse. On calcule : $a_n=\sqrt{\frac{2}{L}} \int_0^L h\frac{4x(L-x)}{L^2} \sin\left(\frac{n\pi x}{L}\right)dx.$ Après calcul : 
 >
->$$ a_n= \begin{cases} \displaystyle\frac{8\sqrt{2L}h}{n^3\pi^3} \left(1-(-1)^n\right), & n\geq1. \end{cases}. $$ 
+>$$ 
+>a_n= \begin{cases} \displaystyle\frac{8\sqrt{2L}h}{n^3\pi^3} \left(1-(-1)^n\right), & n\geq1. \end{cases}. 
+>$$ 
 >Ainsi, les modes pairs ne sont pas excités, tandis que les modes impairs le sont. La solution est :
 >
->$$ u(t,x)=\sum_{n=1}^{+\infty} a_n\cos\left(\frac{n\pi c}{L}t\right) \sqrt{\frac{2}{L}} \sin\left(\frac{n\pi x}{L}\right). $$
+>$$ 
+>u(t,x)=\sum_{n=1}^{+\infty} a_n\cos\left(\frac{n\pi c}{L}t\right) \sqrt{\frac{2}{L}} \sin\left(\frac{n\pi x}{L}\right). 
+>$$
 
 $$q_n(t)=\langle u_0,e_n\rangle\cos\omega_nt+\frac{\langle u_1,e_n\rangle}{\omega_n}\sin\omega_nt$$
 
@@ -174,10 +194,25 @@ $$v=u-a\cos(\Omega_0 t)\,(1-x/L)$$
 >
 >C'est une astuce mathématique essentielle : **on veut transformer des conditions aux limites non homogènes en conditions aux limites homogènes.**
 >En effet, en notant $u_x \equiv \partial_x u$ et $u_t \equiv \partial_t u$, notre problème est : 
->$$u_{tt}+2\gamma u_t-c^2u_{xx}=0,\quad \mathrm{avec} \quad  u(t,0)=a\cos(\Omega_0 t) \quad \mathrm{et} \quad  u(t,L)=0.$$ 
->Or, pour utiliser la base des sinus : $$ e_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right),$$ 
->il faut que la fonction développée s'annule aux deux extrémités. On construit donc une fonction auxiliaire :$$ w(t,x)=a\cos(\Omega t)\left(1-\frac{x}{L}\right).$$ Elle vérifie exactement les conditions aux limites imposées :$$ w(t,0)=a\cos(\Omega_0 t) \, (= u(t,0)), \qquad w(t,L)=0 \, (= u(t,L)).$$ 
->On définit alors :$$ v(t,x)=u(t,x)-w(t,x), \quad \mathrm{vérifiant} \quad v(t,0)=u(t,0)-w(t,0)=0, \quad \mathrm{et} \quad v(t,L)=u(t,L)-w(t,L)=0.$$ 
+>$$
+>u_{tt}+2\gamma u_t-c^2u_{xx}=0,\quad \mathrm{avec} \quad  u(t,0)=a\cos(\Omega_0 t) \quad \mathrm{et} \quad  u(t,L)=0.
+>$$ 
+>Or, pour utiliser la base des sinus : 
+>$$ 
+>e_n(x)=\sqrt{\frac2L}\sin\left(\frac{n\pi x}{L}\right),
+>$$ 
+>il faut que la fonction développée s'annule aux deux extrémités. On construit donc une fonction auxiliaire :
+>$$ 
+>w(t,x)=a\cos(\Omega t)\left(1-\frac{x}{L}\right).
+>$$ 
+>Elle vérifie exactement les conditions aux limites imposées :
+>$$ 
+>w(t,0)=a\cos(\Omega_0 t) \, (= u(t,0)), \qquad w(t,L)=0 \, (= u(t,L)).
+>$$ 
+>On définit alors :
+>$$ 
+>v(t,x)=u(t,x)-w(t,x), \quad \mathrm{vérifiant} \quad v(t,0)=u(t,0)-w(t,0)=0, \quad \mathrm{et} \quad v(t,L)=u(t,L)-w(t,L)=0.
+>$$ 
 >C'est précisément ce qu'on voulait !
 >
 >**Pourquoi choisir une fonction affine en $x$ ?**
@@ -196,44 +231,111 @@ Une EDP forcée devient une suite d'oscillateurs forcés indépendants. (Si le v
 >2. Le forçage : il représente l'action extérieure du vibreur qui impose une oscillation à l'extrémité de la corde.
 >L'équation obtenue est celle d'un oscillateur harmonique amorti et forcé. Mais nous allons surtout comprendre comment on passe de l'EDP à cette équation, car c'est là que se trouve le calcul intéressant.
 >1. Pourquoi ajouter un amortissement ?
->Pour une corde idéale, on écrit :$$\partial_t^2u-c^2\partial_x^2u=0.$$ Cette équation suppose que la corde ne perd aucune énergie. Dans une expérience réelle, il existe des phénomènes dissipatifs. On modélise souvent leur effet par un terme proportionnel à la vitesse :$$\partial_t^2u+2\gamma\partial_tu -c^2\partial_x^2u=0.$$ Ici :
+>Pour une corde idéale, on écrit :$$\partial_t^2u-c^2\partial_x^2u=0.$$ Cette équation suppose que la corde ne perd aucune énergie. Dans une expérience réelle, il existe des phénomènes dissipatifs. On modélise souvent leur effet par un terme proportionnel à la vitesse :
+>$$
+>\partial_t^2u+2\gamma\partial_tu -c^2\partial_x^2u=0.
+>$$ 
+>Ici :
 >- $\gamma>0$ est le coefficient d'amortissement, en $\mathrm{s}^{-1}$ ;
 >- $2\gamma\partial_tu$ représente la dissipation ;
 >- le facteur 2 est une convention qui permet d'obtenir directement l'équation usuelle de l'oscillateur amorti.
 >
-> **Pourquoi ce terme ?** Regardons l'équation mécanique d'un oscillateur :$$ m\ddot q+\alpha\dot q+kq=0.$$ 
-> En divisant par $m$  et en posant  $2\gamma=\frac{\alpha}{m},\,\omega_0^2=\frac{k}{m}.$ On retrouve :$$\ddot q+2\gamma\dot q+\omega_0^2q=0.$$ 
+> **Pourquoi ce terme ?** Regardons l'équation mécanique d'un oscillateur :
+> $$ 
+> m\ddot q+\alpha\dot q+kq=0.
+> $$ 
+> En divisant par $m$  et en posant  $2\gamma=\frac{\alpha}{m},\,\omega_0^2=\frac{k}{m}.$ On retrouve :
+> $$
+> \ddot q+2\gamma\dot q+\omega_0^2q=0.
+> $$ 
 > C'est exactement le modèle que l'on applique à chaque mode de vibration de la corde.
 >
 >L'amortissement n'est pas indispensable mathématiquement : on peut parfaitement étudier une corde forcée sans lui. Il est introduit pour rendre le modèle plus réaliste et notamment décrire les résonances avec une amplitude stationnaire finie.
 
 >[!info]- D'où vient l'équation vérifiée par $v$ ?
 >
->On part de : $u=v+w.$ L'équation initiale est : $u_{tt}+2\gamma u_t-c^2u_{xx}=0.$ En remplaçant $u$ :$v_{tt}+w_{tt} +2\gamma(v_t+w_t) -c^2(v_{xx}+w_{xx})=0.$ On regroupe les termes : $$v_{tt}+2\gamma v_t-c^2v_{xx} =-w_{tt}-2\gamma w_t+c^2w_{xx}.$$ 
->Calculons les dérivées de $w$. On avait : $w(t,x)=a\cos(\Omega_0 t)\left(1-\frac{x}{L}\right)$: $$ w_t=-a\Omega\sin(\Omega t)\left(1-\frac{x}{L}\right), \quad w_{tt}=-a\Omega^2\cos(\Omega t)\left(1-\frac{x}{L}\right), \quad w_{xx}=0.$$ 
->On injecte :$$-w_{tt}-2\gamma w_t+c^2w_{xx} = a\Omega^2\cos(\Omega_0 t) \left(1-\frac{x}{L}\right) + 2a\gamma\Omega_0\sin(\Omega_0 t) \left(1-\frac{x}{L}\right).$$ 
->Finalement :$$v_{tt}+2\gamma v_t-c^2v_{xx}=a\left(\Omega^2\cos(\Omega t)+2\gamma\Omega\sin(\Omega t)\right)\left(1-\frac{x}{L}\right).$$
+>On part de : $u=v+w.$ L'équation initiale est : $u_{tt}+2\gamma u_t-c^2u_{xx}=0.$ En remplaçant $u$ :$v_{tt}+w_{tt} +2\gamma(v_t+w_t) -c^2(v_{xx}+w_{xx})=0.$ On regroupe les termes : 
+>$$
+>v_{tt}+2\gamma v_t-c^2v_{xx} =-w_{tt}-2\gamma w_t+c^2w_{xx}.
+>$$ 
+>Calculons les dérivées de $w$. On avait : $w(t,x)=a\cos(\Omega_0 t)\left(1-\frac{x}{L}\right)$: 
+>$$ 
+>w_t=-a\Omega\sin(\Omega t)\left(1-\frac{x}{L}\right), \quad w_{tt}=-a\Omega^2\cos(\Omega t)\left(1-\frac{x}{L}\right), \quad w_{xx}=0.
+>$$ 
+>On injecte :
+>$$
+>-w_{tt}-2\gamma w_t+c^2w_{xx} = a\Omega^2\cos(\Omega_0 t) \left(1-\frac{x}{L}\right) + 2a\gamma\Omega_0\sin(\Omega_0 t) \left(1-\frac{x}{L}\right).
+>$$ 
+>Finalement :
+>$$
+>v_{tt}+2\gamma v_t-c^2v_{xx}=a\left(\Omega^2\cos(\Omega t)+2\gamma\Omega\sin(\Omega t)\right)\left(1-\frac{x}{L}\right).
+>$$
 >C'est notre nouvelle EDP.Remarque importante : le terme en sinus temporel provient précisément de l'amortissement. Si $\gamma=0$, il disparaît.
 >
->**Comment obtenir l'équation de chaque mode ?** C'est maintenant qu'on utilise le **théorème spectral**. Puisque $v$ s'annule aux deux extrémités, on peut écrire :$$ v(t,x)=\sum_{n=1}^{+\infty}q_n(t)e_n(x), \quad \mathrm{avec} \quad e_n(x)=\sqrt{\frac2L}\sin(k_nx),\qquad k_n=\frac{n\pi}{L}, \quad \mathrm{et} \quad \omega_n=ck_n.$$
->On dérive :$$v_{tt}=\sum_nq_n''(t)e_n(x),\quad v_t=\sum_nq_n'(t)e_n(x),\quad v_{xx}=-\sum_nk_n^2q_n(t)e_n(x).$$ 
->On injecte dans l'EDP :$$ \sum_n \left(q_n''+2\gamma q_n'+c^2k_n^2q_n\right)e_n(x)= a\left(\Omega^2\cos\Omega t +2\gamma\Omega\sin\Omega t\right) \left(1-\frac{x}{L}\right).$$ 
->Or $c^2k_n^2=\omega_n^2$. Pour isoler chaque mode, on projette les deux membres sur $e_n$, c'est-à-dire qu'on multiplie par $e_n(x)$ et qu'on intègre entre 0 et $L$. Grâce à l'orthonormalité :$$\int_0^L e_n(x)e_m(x)\,dx=\delta_{nm},$$
->le membre de gauche devient simplement :$$q_n''+2\gamma q_n'+\omega_n^2q_n.$$ 
->Le membre de droite devient :$$ a\left(\Omega^2\cos\Omega t+ 2\gamma\Omega\sin\Omega t\right) \int_0^L\left(1-\frac{x}{L}\right)e_n(x)\,dx.$$ 
+>**Comment obtenir l'équation de chaque mode ?** C'est maintenant qu'on utilise le **théorème spectral**. Puisque $v$ s'annule aux deux extrémités, on peut écrire :
+>$$ 
+>v(t,x)=\sum_{n=1}^{+\infty}q_n(t)e_n(x), \quad \mathrm{avec} \quad e_n(x)=\sqrt{\frac2L}\sin(k_nx),\qquad k_n=\frac{n\pi}{L}, \quad \mathrm{et} \quad \omega_n=ck_n.
+>$$
+>On dérive :
+>$$
+>v_{tt}=\sum_nq_n''(t)e_n(x),\quad v_t=\sum_nq_n'(t)e_n(x),\quad v_{xx}=-\sum_nk_n^2q_n(t)e_n(x).
+>$$ 
+>On injecte dans l'EDP :
+>$$ 
+>\sum_n \left(q_n''+2\gamma q_n'+c^2k_n^2q_n\right)e_n(x)= a\left(\Omega^2\cos\Omega t +2\gamma\Omega\sin\Omega t\right) \left(1-\frac{x}{L}\right).
+>$$ 
+>Or $c^2k_n^2=\omega_n^2$. Pour isoler chaque mode, on projette les deux membres sur $e_n$, c'est-à-dire qu'on multiplie par $e_n(x)$ et qu'on intègre entre 0 et $L$. Grâce à l'orthonormalité :
+>$$
+>\int_0^L e_n(x)e_m(x)\,dx=\delta_{nm},
+>$$
+>le membre de gauche devient simplement :
+>$$
+>q_n''+2\gamma q_n'+\omega_n^2q_n.
+>$$ 
+>Le membre de droite devient :
+>$$ 
+>a\left(\Omega^2\cos\Omega t+ 2\gamma\Omega\sin\Omega t\right) \int_0^L\left(1-\frac{x}{L}\right)e_n(x)\,dx.
+>$$ 
 >Il ne reste qu'une intégrale spatiale à calculer.
 >
 >**Calcul détaillé de $F_n(t)$**
->On pose :$$I_n\equiv\int_0^L\left(1-\frac{x}{L}\right)\sqrt{\frac2L}\sin\left(k_n x\right)dx.\quad\mathrm{avec}\quad k_n\equiv\frac{n\pi}{L}$$ 
->On sort la constante et  on sépare l'intégrale :$$I_n=\sqrt{\frac2L} \left[ \int_0^L\sin(k_nx)\,dx -\frac1L\int_0^Lx\sin(k_nx)\,dx \right].$$ 
->Première intégrale :$$\int_0^L\sin(k_nx)\,dx =\frac{1-\cos(k_nL)}{k_n}.$$ 
->Deuxième intégrale, par intégration par parties :$$\int_0^Lx\sin(k_nx)\,dx =\left[-\frac{x\cos(k_nx)}{k_n}\right]_0^L +\frac1{k_n}\underbrace{\int_0^L\cos(k_nx)\,dx}_{\left [ \frac{\sin(k_nx)}{k_n} \right ]_0^L }=-\frac{L\cos(k_nL)}{k_n} +\frac{\sin(k_nL)}{k_n^2}$$ 
->Or  $k_nL=n\pi,$ donc : $$\cos(k_nL)=(-1)^n,\qquad \sin(k_nL)=0.$$ 
->Ainsi : $$I_n =\sqrt{\frac2L} \left [\frac{1-(-1)^n}{k_n} +\frac{(-1)^n}{k_n} \right]=\sqrt{\frac2L}\frac1{k_n}.$$ 
->Or  encore ici $k_nL=n\pi,$ et finalement :$$I_n=\frac{\sqrt{2L}}{n\pi}.$$  
->Donc  chaque mode ($n\geq 1$) vérifie : $$\forall n\geq1 \colon \qquad q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \mathrm{avec} \quad F_n(t)= a\frac{\sqrt{2L}}{n\pi} \left( \Omega^2\cos(\Omega t) +2\gamma\Omega\sin(\Omega t) \right).$$
+>On pose :
+>$$
+>I_n\equiv\int_0^L\left(1-\frac{x}{L}\right)\sqrt{\frac2L}\sin\left(k_n x\right)dx.\quad\mathrm{avec}\quad k_n\equiv\frac{n\pi}{L}.
+>$$ 
+>On sort la constante et  on sépare l'intégrale :
+>$$
+>I_n=\sqrt{\frac2L} \left[ \int_0^L\sin(k_nx)\,dx -\frac1L\int_0^Lx\sin(k_nx)\,dx \right].
+>$$ 
+>Première intégrale :
+>$$
+>\int_0^L\sin(k_nx)\,dx =\frac{1-\cos(k_nL)}{k_n}.
+>$$ 
+>Deuxième intégrale, par intégration par parties :
+>$$
+>\int_0^Lx\sin(k_nx)\,dx =\left[-\frac{x\cos(k_nx)}{k_n}\right]_0^L +\frac1{k_n}\underbrace{\int_0^L\cos(k_nx)\,dx}_{\left [ \frac{\sin(k_nx)}{k_n} \right ]_0^L }=-\frac{L\cos(k_nL)}{k_n} +\frac{\sin(k_nL)}{k_n^2}
+>$$ 
+>Or  $k_nL=n\pi,$ donc : 
+>$$
+>\cos(k_nL)=(-1)^n,\qquad \sin(k_nL)=0.
+>$$ 
+>Ainsi : 
+>$$
+>I_n =\sqrt{\frac2L} \left [\frac{1-(-1)^n}{k_n} +\frac{(-1)^n}{k_n} \right]=\sqrt{\frac2L}\frac1{k_n}.
+>$$ 
+>Or  encore ici $k_nL=n\pi,$ et finalement :
+>$$
+>I_n=\frac{\sqrt{2L}}{n\pi}.
+>$$  
+>Donc  chaque mode ($n\geq 1$) vérifie : 
+>$$
+>\forall n\geq1 \colon \qquad q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \mathrm{avec} \quad F_n(t)= a\frac{\sqrt{2L}}{n\pi} \left( \Omega^2\cos(\Omega t) +2\gamma\Omega\sin(\Omega t) \right).
+>$$
 >
->**Interprétation physique : pourquoi des oscillateurs indépendants ?** On a finalement transformé une EDP en une infinité d'équations :$$ \forall n\geq1,\qquad  q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t).$$
+>**Interprétation physique : pourquoi des oscillateurs indépendants ?** On a finalement transformé une EDP en une infinité d'équations :
+>$$ 
+>\forall n\geq1,\qquad  q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t).
+>$$
 >Chaque $q_n(t)$ représente l'amplitude du mode propre $n$. Le vibreur impose une excitation de pulsation $\Omega$, tandis que chaque mode possède sa pulsation propre : $\omega_n=\frac{n\pi c}{L}.$ Il y a donc une possibilité de résonance lorsque :$\Omega\simeq\omega_n.$L'amortissement limite l'amplitude de cette résonance.
 
 
@@ -274,9 +376,14 @@ $$
 >
 >>[!info]- Quelque $\mathcal F_{\alpha , \sigma } T$ usuelles 
 >> Soit $a \in \mathbb R$ et $\lambda \in \mathbb{R}^\ast$ alors :
->> $$ \begin{array}{rclcrclcrcl} \mathcal F [ x \mapsto f(x -a)](x) & = & e^{-i\sigma a x } \tilde{f} (x) & & \mathcal F [ x \mapsto e^{i \sigma a x}f(x)](x) & = &  \tilde{f} (x-a) \\ \mathcal F [ x \mapsto f(x/\lambda)](x) & = & \vert \lambda \vert  \tilde{f} (x) & & \mathcal F [ \overline{f}](x) & = &  \frac{\alpha}{\overline{\alpha}} \overline{\tilde{f}}(-x)  & & \mathcal F [x \mapsto f(-x)](x) & = &  \tilde{f}(-x)  \end{array}$$
->> On definie les application $(\tau_a f)(x) = f ( x - a )$ ; $(m_a f)(x) = e^{i \sigma a x } f(x)$ ; $(\operatorname{D}_\lambda f )(x) = f(x/\lambda)$ et $(\Pi f)(x) = f(-x)$ :
->> $$ \mathcal F \tau_a = m_{-a} \mathcal F, \quad \mathcal F m_a = \tau_{a} \mathcal F, \quad   \mathcal F \operatorname{D}_\lambda = \vert \lambda \vert \operatorname{D}_{1/\lambda}\mathcal F,  \quad  \overline{\alpha} \mathcal F \left [ \overline{f} \right ]  =  \alpha \Pi \overline{\mathcal F [f]}, \quad  \mathcal F \Pi = \Pi  \mathcal F, \quad \alpha \mathcal F^{-1} = \beta \Pi \mathcal F , \quad 2 \overline{\alpha} \mathcal F \Re = \overline{\alpha}  \mathcal F + \alpha \Pi  \overline{\mathcal F} , \quad 2i \overline{\alpha} \mathcal F \Im = \overline{\alpha}  \mathcal F - \alpha \Pi \overline{\mathcal F}  . $$
+>> $$ 
+>> \begin{array}{rclcrclcrcl} \mathcal F [ x \mapsto f(x -a)](x) & = & e^{-i\sigma a x } \tilde{f} (x) & & \mathcal F [ x \mapsto e^{i \sigma a x}f(x)](x) & = &  \tilde{f} (x-a) \\ \mathcal F [ x \mapsto f(x/\lambda)](x) & = & \vert \lambda \vert  \tilde{f} (x) & & \mathcal F [ \overline{f}](x) & = &  \frac{\alpha}{\overline{\alpha}} \overline{\tilde{f}}(-x)  & & \mathcal F [x \mapsto f(-x)](x) & = &  \tilde{f}(-x)  \end{array}.
+>> $$
+>> 
+>> On définie les application $(\tau_a f)(x) = f ( x - a )$ , $(m_a f)(x) = e^{i \sigma a x } f(x)$ , $(\operatorname{D}_\lambda f )(x) = f(x/\lambda)$ et $(\Pi f)(x) = f(-x)$ :
+>> $$ 
+>> \mathcal F \tau_a = m_{-a} \mathcal F, \quad \mathcal F m_a = \tau_{a} \mathcal F, \quad   \mathcal F \operatorname{D}_\lambda = \vert \lambda \vert \operatorname{D}_{1/\lambda}\mathcal F,  \quad  \overline{\alpha} \mathcal F \left [ \overline{f} \right ]  =  \alpha \Pi \overline{\mathcal F [f]}, \quad  \mathcal F \Pi = \Pi  \mathcal F, \quad \alpha \mathcal F^{-1} = \beta \Pi \mathcal F , \quad 2 \overline{\alpha} \mathcal F \Re = \overline{\alpha}  \mathcal F + \alpha \Pi  \overline{\mathcal F} , \quad 2i \overline{\alpha} \mathcal F \Im = \overline{\alpha}  \mathcal F - \alpha \Pi \overline{\mathcal F}  . 
+>> $$
 >>
 >>
 >
@@ -286,55 +393,96 @@ $$
 >>
 >> Soit $q\in \mathbb N$ :
 >>i) Si $f \in \mathcal{C}^{q-1}(\mathbb R)$ , $f^{q-1}$ est absoluement continue et $f, f^{(1)}, \cdots , f^{(q)} \in \mathcal L^{1}$ alors $$\mathcal F \left [ f^{(q)}\right ] (x) = ( i \sigma x )^q \tilde{f}(x)$$.
->>ii) Si $x \in x^{j} f(x) \in \mathcal L^1$ pour $0\leq j \leq q$ alors $$\tilde f \in \mathcal C^q \quad \text{et} \quad\partial^q \tilde f = \mathcal F [ x \mapsto (-i \sigma x )^q f(x)]$$
+>>ii) Si $x \in x^{j} f(x) \in \mathcal L^1$ pour $0\leq j \leq q$ alors 
+>>$$
+>>\tilde f \in \mathcal C^q \quad \text{et} \quad\partial^q \tilde f = \mathcal F [ x \mapsto (-i \sigma x )^q f(x)]
+>>$$
 >
 >Maintenant on peut voir les transformée usuelles 
 >>[!info]- (Transformées usuelles)
->>$$ \mathcal F \delta = \alpha \mathbf{1}, \quad \mathcal{F} \mathbf{1} = \beta^{-1} \delta , \quad \mathcal F [x \mapsto e^{i \sigma a x}](x)= \beta^{-1}\delta(x - a), \quad \mathcal{F}\left [x \mapsto e^{-a \vert x \vert } \right ](x)=\frac{2\alpha a}{a^2 + \sigma^2 x^2} , \quad \mathcal F [\operatorname{sgn}](x) = - \frac{2i \alpha }{\sigma} \operatorname{PV} \frac{1}x $$
+>>$$ 
+>>\mathcal F \delta = \alpha \mathbf{1}, \quad \mathcal{F} \mathbf{1} = \beta^{-1} \delta , \quad \mathcal F [x \mapsto e^{i \sigma a x}](x)= \beta^{-1}\delta(x - a), \quad \mathcal{F}\left [x \mapsto e^{-a \vert x \vert } \right ](x)=\frac{2\alpha a}{a^2 + \sigma^2 x^2} , \quad \mathcal F [\operatorname{sgn}](x) = - \frac{2i \alpha }{\sigma} \operatorname{PV} \frac{1}x 
+>>$$
 >> En particulier $\int e^{-iyx}dx = 2 \pi \delta(y)$ et $\delta(ax) = \delta(x)/\vert a \vert$.
 >> Bon on aimerais la transformée de fourier de $\exp(ix)$, on va l'écrire comme :
->> $$ x \mapsto \exp(ix) = \operatorname{D}_{\sigma a} m_a \mathbf{1}(x) \quad \text{et} \quad \mathcal F [\operatorname{D}_{\sigma a} m_a \mathbf{1}] = \vert \sigma a \vert \operatorname{D}_{1/(\sigma a)} \mathcal F[m_a\mathbf 1] = \vert \sigma a \vert \operatorname{D}_{1/(\sigma a)} \tau_a\mathcal F[\mathbf 1] = \frac{\vert \sigma a \vert }{\beta} \operatorname{D}_{1/(\sigma a)} \tau_a \delta = \frac{\vert \sigma a \vert }{\beta} \operatorname{D}_{1/(\sigma a)}\delta_0(\cdot-a)  $$
+>> $$ 
+>> x \mapsto \exp(ix) = \operatorname{D}_{\sigma a} m_a \mathbf{1}(x) \quad \text{et} \quad \mathcal F [\operatorname{D}_{\sigma a} m_a \mathbf{1}] = \vert \sigma a \vert \operatorname{D}_{1/(\sigma a)} \mathcal F[m_a\mathbf 1] = \vert \sigma a \vert \operatorname{D}_{1/(\sigma a)} \tau_a\mathcal F[\mathbf 1] = \frac{\vert \sigma a \vert }{\beta} \operatorname{D}_{1/(\sigma a)} \tau_a \delta = \frac{\vert \sigma a \vert }{\beta} \operatorname{D}_{1/(\sigma a)}\delta_0(\cdot-a)  
+>> $$
 >> En utilisant la propriété de **Dirac** :
->>$$ \operatorname{D}_{\lambda}\delta_a =\vert \lambda \vert \delta_{a \lambda }, \quad \operatorname{D}_{1/(\sigma a)}\delta_a = \frac{1}{\vert \sigma a \vert} \delta_{1/\sigma} \quad \text{Il vient :} \quad \mathcal F[ x \mapsto \exp(ix)] =\beta^{-1}\delta_{1/\sigma}.$$
+>>$$ 
+>>\operatorname{D}_{\lambda}\delta_a =\vert \lambda \vert \delta_{a \lambda }, \quad \operatorname{D}_{1/(\sigma a)}\delta_a = \frac{1}{\vert \sigma a \vert} \delta_{1/\sigma} \quad \text{Il vient :} \quad \mathcal F[ x \mapsto \exp(ix)] =\beta^{-1}\delta_{1/\sigma}.
+>>$$
 >>Malgrés la litérature personnelement je préfaire garder mes opérateurs 
->>$$ \operatorname{D}_{1/(\sigma a)}\tau_a \delta = \frac{1}{\vert \sigma a \vert} \tau_{1/\sigma} \delta. \quad \text{Il vient :} \quad \mathcal F[ x \mapsto \exp(ix)] =\beta^{-1} \tau_{1/\sigma} \delta.$$
+>>$$ 
+>>\operatorname{D}_{1/(\sigma a)}\tau_a \delta = \frac{1}{\vert \sigma a \vert} \tau_{1/\sigma} \delta. \quad \text{Il vient :} \quad \mathcal F[ x \mapsto \exp(ix)] =\beta^{-1} \tau_{1/\sigma} \delta.
+>>$$
 >>Pour il voir plus claire on peut aussi écrire 
->>$$\operatorname{D}_{\sigma a} m_a \mathbf{1} = \operatorname{D}_{-i}\exp,$$
+>>$$
+>>\operatorname{D}_{\sigma a} m_a \mathbf{1} = \operatorname{D}_{-i}\exp,
+>>$$
 >>pour écrire que 
->>$$ \Pi \operatorname{D}_{-i}\exp \, \colon \, x \mapsto \exp(-ix),  \quad \text{et} \quad \mathcal F[ x \mapsto \exp(-ix)] =\beta^{-1} \tau_{-1/\sigma}\delta, \quad \text{avec} \quad \tau_{-1/\sigma} = \Pi \tau_{1/\sigma}$$
+>>$$ 
+>>\Pi \operatorname{D}_{-i}\exp \, \colon \, x \mapsto \exp(-ix),  \quad \text{et} \quad \mathcal F[ x \mapsto \exp(-ix)] =\beta^{-1} \tau_{-1/\sigma}\delta, \quad \text{avec} \quad \tau_{-1/\sigma} = \Pi \tau_{1/\sigma}
+>>$$
 >>Pour les cosinus et sinus on utilise la formule d'**Euler**:
->>$$\cos \, + i \sin \, \colon \,  x \mapsto \exp(ix) \quad \text{et} \quad \cos \, - i \sin \, \colon \,  x \mapsto \exp(-ix),$$
+>>$$
+>>\cos \, + i \sin \, \colon \,  x \mapsto \exp(ix) \quad \text{et} \quad \cos \, - i \sin \, \colon \,  x \mapsto \exp(-ix),
+>>$$
 >> En somment ou en souttraillant :
->>$$2 \beta \mathcal F[\cos]= (\tau_{1/\sigma}+\tau_{-1/\sigma})\delta \quad \text{et} \quad 2 i \beta \mathcal F[\sin]= (\tau_{1/\sigma}-\tau_{-1/\sigma})\delta.$$
+>>$$
+>>2 \beta \mathcal F[\cos]= (\tau_{1/\sigma}+\tau_{-1/\sigma})\delta \quad \text{et} \quad 2 i \beta \mathcal F[\sin]= (\tau_{1/\sigma}-\tau_{-1/\sigma})\delta.
+>>$$
 >> 
 >>On peut aller plus loin avec 
->>$$2 \overline{\alpha} \beta \mathcal F [\Re ( x \mapsto \exp(ix))] = \overline{\alpha} \beta \mathcal F [ x \mapsto \exp(ix)] + \alpha \beta  \Pi \underline{\mathcal F}[ x \mapsto \exp(ix)] = \overline{\alpha} \beta \beta^{-1} \tau_{1/\sigma} \delta + \alpha \beta \Pi \overline{ \beta^{1} \tau_{1/\sigma} \delta} = \overline{\alpha}\left (\tau_{1/\sigma} + \overline{\alpha}\frac{ \alpha \beta }{\overline{\alpha}\overline{\beta}}\tau_{-1/\sigma} \right ) \delta$$
+>>$$
+>>2 \overline{\alpha} \beta \mathcal F [\Re ( x \mapsto \exp(ix))] = \overline{\alpha} \beta \mathcal F [ x \mapsto \exp(ix)] + \alpha \beta  \Pi \underline{\mathcal F}[ x \mapsto \exp(ix)] = \overline{\alpha} \beta \beta^{-1} \tau_{1/\sigma} \delta + \alpha \beta \Pi \overline{ \beta^{1} \tau_{1/\sigma} \delta} = \overline{\alpha}\left (\tau_{1/\sigma} + \overline{\alpha}\frac{ \alpha \beta }{\overline{\alpha}\overline{\beta}}\tau_{-1/\sigma} \right ) \delta
+>>$$
 >>Or $\overline{\alpha}\overline{\beta} = \overline{\alpha\beta} = \alpha\beta$ car $2 \pi \alpha \beta = \gamma \in \mathbb R$ donc 
->>$$2  \beta \mathcal F [\Re ( x \mapsto \exp(ix))] = (\tau_{\Omega_0/\sigma}+\tau_{-\Omega_0/\sigma})\delta, \quad \text{et de même} \quad 2 i \beta  \mathcal F[\Im ( x \mapsto \exp(ix))]= (\tau_{\Omega_0/\sigma}-\tau_{-\Omega_0/\sigma})\delta.$$
+>>$$
+>>2  \beta \mathcal F [\Re ( x \mapsto \exp(ix))] = (\tau_{\Omega_0/\sigma}+\tau_{-\Omega_0/\sigma})\delta, \quad \text{et de même} \quad 2 i \beta  \mathcal F[\Im ( x \mapsto \exp(ix))]= (\tau_{\Omega_0/\sigma}-\tau_{-\Omega_0/\sigma})\delta.
+>>$$
 >>En utilisant que pout $\lambda \in \mathbb{R}^\ast$, $\mathcal F \operatorname{D}_\lambda = \vert \lambda \vert \operatorname{D}_{1/\lambda}\mathcal F$, soit pour $\Omega_0 > 0$ :
->> $$\operatorname D_{\Omega_0}\tau_a\delta = \Omega_0\tau_{\Omega_0a}\delta \qquad(\Omega_0>0).$$
->>$$2 \beta   \mathcal F[\operatorname{D}_{1/\Omega_0}\cos]= \Omega_0^{-1} \operatorname{D}_{\Omega_0} (\tau_{1/\sigma}+\tau_{-1/\sigma})\delta = (\tau_{\Omega_0/\sigma}+\tau_{-\Omega_0/\sigma})\delta \quad \text{et} \quad 2 i \beta  \mathcal F[\operatorname{D}_{1/\Omega_0}\sin]= \Omega_0^{-1} \operatorname{D}_{\Omega_0} (\tau_{1/\sigma}-\tau_{-1/\sigma})\delta = (\tau_{\Omega_0/\sigma}-\tau_{-\Omega_0/\sigma})\delta.$$
+>> $$
+>> \operatorname D_{\Omega_0}\tau_a\delta = \Omega_0\tau_{\Omega_0a}\delta \qquad(\Omega_0>0).
+>> $$
+>>$$
+>>2 \beta   \mathcal F[\operatorname{D}_{1/\Omega_0}\cos]= \Omega_0^{-1} \operatorname{D}_{\Omega_0} (\tau_{1/\sigma}+\tau_{-1/\sigma})\delta = (\tau_{\Omega_0/\sigma}+\tau_{-\Omega_0/\sigma})\delta \quad \text{et} \quad 2 i \beta  \mathcal F[\operatorname{D}_{1/\Omega_0}\sin]= \Omega_0^{-1} \operatorname{D}_{\Omega_0} (\tau_{1/\sigma}-\tau_{-1/\sigma})\delta = (\tau_{\Omega_0/\sigma}-\tau_{-\Omega_0/\sigma})\delta.
+>>$$
 >
 >Donc 
->$$\beta \mathcal F [ \underline{F}_n] = \underline{F}_{n, \Omega_0} \tau_{\Omega_0/\sigma} \delta \quad \text{et} \quad 2 \beta \mathcal F [ \Re  \underline{F}_n] = \left ( \underline{F}_{n, \Omega_0} \tau_{\Omega_0/\sigma} + \overline{\underline{F}}_{n, \Omega_0} \tau_{-\Omega_0/\sigma} \right ) \delta.$$
+>$$
+>\beta \mathcal F [ \underline{F}_n] = \underline{F}_{n, \Omega_0} \tau_{\Omega_0/\sigma} \delta \quad \text{et} \quad 2 \beta \mathcal F [ \Re  \underline{F}_n] = \left ( \underline{F}_{n, \Omega_0} \tau_{\Omega_0/\sigma} + \overline{\underline{F}}_{n, \Omega_0} \tau_{-\Omega_0/\sigma} \right ) \delta.
+>$$
 >Soit 
->$$2 \beta \mathcal F [ F_n](x) = F_n^0 \Omega_0 \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \} $$
+>$$
+>2 \beta \mathcal F [ F_n](x) = F_n^0 \Omega_0 \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \}.
+>$$
 >
 >
 >
 >>[!info]- **Pourquoi est-il plus simple de passer par le monde complexe ?**
 >>Prenons simplement l'opérateur dérivation.
 >>Dans le monde réel :
->>$$\begin{cases} \displaystyle\frac{\mathrm d}{\mathrm dx}\cos x=-\sin x,\\[2mm] \displaystyle\frac{\mathrm d}{\mathrm dx}\sin x=\cos x. \end{cases}$$
+>>$$
+>>\begin{cases} \displaystyle\frac{\mathrm d}{\mathrm dx}\cos x=-\sin x,\\[2mm] \displaystyle\frac{\mathrm d}{\mathrm dx}\sin x=\cos x. \end{cases}
+>>$$
 >>La dérivation couple donc les deux fonctions. On peut représenter cette opération matriciellement :
->>$$\frac{\mathrm d}{\mathrm dx} \begin{pmatrix} \cos x\\ \sin x \end{pmatrix} = \begin{pmatrix} 0&-1\\ 1&0 \end{pmatrix} \begin{pmatrix} \cos x\\ \sin x \end{pmatrix}.$$
+>>$$
+>>\frac{\mathrm d}{\mathrm dx} \begin{pmatrix} \cos x\\ \sin x \end{pmatrix} = \begin{pmatrix} 0&-1\\ 1&0 \end{pmatrix} \begin{pmatrix} \cos x\\ \sin x \end{pmatrix}.
+>>$$
 >>Dans le monde complexe, avec **Euler** :
->>$$e^{ix}=\cos x+i\sin x.$$
+>>$$
+>>e^{ix}=\cos x+i\sin x.
+>>$$
 >>La dérivation devient :
->>$$\frac{\mathrm d}{\mathrm dx}e^{ix} =ie^{ix}.$$
+>>$$
+>>\frac{\mathrm d}{\mathrm dx}e^{ix} =ie^{ix}.
+>>$$
 >>La fonction exponentielle complexe est donc une fonction propre de l'opérateur dérivation, associée à la valeur propre $i$.
 >>C'est exactement le même phénomène pour la transformée de Fourier :
->>$$\mathcal F[f^{(q)}](\xi) = (i\sigma\xi)^q\widetilde f(\xi).$$
+>>$$
+>>\mathcal F[f^{(q)}](\xi) = (i\sigma\xi)^q\widetilde f(\xi).
+>>$$
 >>L'opérateur dérivation, qui est un opérateur différentiel, devient une simple multiplication par une puissance de $i\sigma\xi$.
 >>
 >>|**L'idée fondamentale**|**Monde complexe**|
