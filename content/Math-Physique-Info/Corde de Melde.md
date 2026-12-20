@@ -369,6 +369,7 @@ $$
 >>[!info]- Définition (Transformation de Fourier $\mathcal F_{\alpha , \sigma }$)
 >>
 >>Soit $\sigma > 0$ et $\alpha \in \mathbb{C}^\ast$ et $\beta$ tel que $\sigma = 2 \pi \alpha \beta$. Alors 
+>>
 >>$$ \forall f \in \mathcal L^1(\mathbb R) \colon \quad \mathcal F[f](x) = \tilde{f}(x) = \alpha \int_{\mathbb R} f(s) e^{-i \sigma x s} ds \quad \text{et} \quad \mathcal F^{-1}[f](x)  = \beta \int_{\mathbb R} f(s) e^{+i \sigma x s} ds$$
 >>
 >
@@ -376,8 +377,26 @@ $$
 >
 >>[!info]- Quelque $\mathcal F_{\alpha , \sigma } T$ usuelles 
 >> Soit $a \in \mathbb R$ et $\lambda \in \mathbb{R}^\ast$ alors :
+>> $$
+>>\alpha \int f(s - a)e^{-i \sigma x s}\, ds = \alpha \int f(u) e^{-i \sigma x u}  e^{-i \sigma x a } \, du, \quad \text{donc} \quad  \mathcal F [ x \mapsto f(x -a)](x)  =  e^{-i\sigma a x } \tilde{f} (x).
+>>$$
+>>$$
+>>\alpha \int f(s)e^{i \sigma s a}e^{-i \sigma x s}\, ds = \alpha \int f(s) e^{-i \sigma (x-a) s}  \, ds, \quad \text{donc} \quad  \mathcal F [ x \mapsto e^{i \sigma x a}f(x)](x)  =   \tilde{f} (x-a).
+>>$$
+>>$$
+>>\alpha \int f(s/\lambda )e^{-i \sigma x s}\, ds = \alpha \operatorname{sgn}(\lambda) \lambda \int f(u) e^{-i \sigma \lambda x u}  \, du, \quad \text{donc} \quad  \mathcal F [ x \mapsto f(x/\lambda)](x)  =   \vert \lambda \vert\tilde{f} (\lambda x).
+>>$$
+>>Attention au changement de borne si $\lambda <0$, en particulier pour $\lambda = 1$
+>>$$
+>>\mathcal F [ x \mapsto f(-x)](x)  =   \tilde{f} (- x).
+>>$$
+>>On définie le complexe conjugais $\overline{f}$, alors 
+>>$$
+>>\overline{\alpha} \alpha \int \overline{f}(s)e^{-i \sigma x s}\, ds = \alpha \overline{ \alpha \int f(s) e^{-i \sigma \lambda (-x) s}  \, ds}, \quad \text{donc} \quad \overline{\alpha} \mathcal  F [ \overline{f}](x)  =  \alpha \overline{\tilde{f}} (x).
+>>$$
+>>
 >> $$ 
->> \begin{array}{rclcrclcrcl} \mathcal F [ x \mapsto f(x -a)](x) & = & e^{-i\sigma a x } \tilde{f} (x) & & \mathcal F [ x \mapsto e^{i \sigma a x}f(x)](x) & = &  \tilde{f} (x-a) \\ \mathcal F [ x \mapsto f(x/\lambda)](x) & = & \vert \lambda \vert  \tilde{f} (x) & & \mathcal F [ \overline{f}](x) & = &  \frac{\alpha}{\overline{\alpha}} \overline{\tilde{f}}(-x)  & & \mathcal F [x \mapsto f(-x)](x) & = &  \tilde{f}(-x)  \end{array}.
+>> \begin{array}{rclcrclcrcl} \mathcal F [ x \mapsto f(x -a)](x) & = & e^{-i\sigma a x } \tilde{f} (x) & & \mathcal F [ x \mapsto e^{i \sigma a x}f(x)](x) & = &  \tilde{f} (x-a) \\ \mathcal F [ x \mapsto f(x/\lambda)](x) & = & \vert \lambda \vert  \tilde{f} (\lambda x) & & \mathcal F [ \overline{f}](x) & = &  \frac{\alpha}{\overline{\alpha}} \overline{\tilde{f}}(-x)  & & \mathcal F [x \mapsto f(-x)](x) & = &  \tilde{f}(-x)  \end{array}.
 >> $$
 >> 
 >> On définie les application $(\tau_a f)(x) = f ( x - a )$ , $(m_a f)(x) = e^{i \sigma a x } f(x)$ , $(\operatorname{D}_\lambda f )(x) = f(x/\lambda)$ et $(\Pi f)(x) = f(-x)$ :
@@ -498,9 +517,10 @@ $$
 >Et donc 
 >$$q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t) \quad \text{devient} \quad 2 \beta ( - \sigma^2 x^2 + 2 i \gamma \sigma x + \omega_n^2 ) \tilde q_n (x) = 2 \beta \tilde F_n(x) = F_n^0 \, \Omega_0 \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \}.$$
 >Donc 
->$$ \tilde q_n (x) = H_{n,\Omega_0} \tilde F_n(x)  \quad \text{avec} \quad H_{n,\Omega_0} = H(\sigma \Omega_0/ \omega_n ) \quad \text{et} \quad \tilde F_n(x) = F_n^0 \, \Omega_0 \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \} \quad \text{avec} \quad  H(x) = \frac{1/\omega_n^1}{1 + 2 i \frac{\gamma}{\omega_n} x - x^2}.$$
+>$$ \tilde q_n (x) = H_{n}(x) \tilde F_n(x)  \quad \text{avec} \quad H_{n}(x) = H(\sigma x/ \omega_n ) \quad \text{et} \quad \tilde F_n(x) = F_n^0 \, \frac{\Omega_0}{2 \beta} \left \{  ( \Omega_0 - 2 i \gamma ) \delta \left ( x - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( x + \frac{\Omega_0}\sigma  \right )\right \} \quad \text{avec} \quad  H(x) = \frac{1/\omega_n^2}{1 + 2 i \frac{\gamma}{\omega_n} x - x^2}.$$
 >
->>[!info]- Propriété (Échnage produit/convolution)
+>
+>>[!info]- Propriété (Échange produit/convolution)
 >>Pour $f,g\in \mathcal L^1$ :
 >>$$\alpha \mathcal F [ f \star g ] = \mathcal F [ f ] \cdot \mathcal F [ g ]$$
 >>Pour $f,g\in \mathcal S$ ( ou $f,g\in \mathcal L^2$ avec $\mathcal F [ f ], \mathcal F [ g ]\in \mathcal L^1$ ) :
@@ -511,7 +531,16 @@ $$
 >>$$
 >
 >Donc 
->$$q_n = \mathcal F^{-1}[\tilde q_n] = \mathcal F^{-1}[\tilde q_n]$$
+>$$q_n = \mathcal F^{-1}[\tilde q_n]  = \mathcal F^{-1}[H_{n}\cdot \tilde F_n] = \alpha F^{-1}[H_{n}] \star F^{-1}[\tilde F_{n}].$$
+>Or ici on à $F^{-1}[\tilde F_{n}] = F_n$ mais il faut calculer $F^{-1}[H_{n}]$ et puis convoluer les deux. ce qui peux etre compliquer. On va plutôt calculer directement  $\mathcal F^{-1}[H_{n}\cdot \tilde F_n]$ :
+>$$
+>\begin{array}{rcl}
+>q_n(x) &=& \displaystyle \beta \int F_n^0 \frac{\Omega_0}{2 \beta} \frac{\left \{ ( \Omega_0 - 2 i \gamma ) \delta \left ( s - \frac{\Omega_0}\sigma  \right ) + ( \Omega_0 + 2 i \gamma ) \delta \left ( s + \frac{\Omega_0}\sigma  \right ) \right \}}{\omega_n^2 + 2 i \gamma \sigma s  - \sigma^2 s^2 } e^{+ i \sigma x s } \, ds \\
+>& = & \displaystyle F_n^0 \frac{\Omega_0}{2} \left \{ \frac{( \Omega_0 - 2 i \gamma ) e^{-i \Omega_0 x }}{ \omega_n^2 + 2 i \gamma \Omega_0 - \Omega_0^2} + \frac{( \Omega_0 + 2 i \gamma ) e^{+i \Omega_0 x }}{ \omega_n^2 - 2 i \gamma \Omega_0 - \Omega_0^2}\right \}
+>\end{array}.
+>$$
+>On remarque que l'on peut écrire le segond membre comme $z+\overline{z}$ soit comme $2\Re(z)$, soit :
+>$$q_n = \Re ( H_n(\Omega_0) \, \underline{F}_n), \quad \text{avec } \quad H_{n}(x) = H(\sigma x/ \omega_n ) \quad \text{et} \quad \underline{F}_n(x) = \underbrace{\overbrace{a \frac{\sqrt{2L}}{n\pi}}^{F_n^{0}}(\Omega_0^2 - 2 i \gamma \Omega_0 )}_{\underline{F}_{n,\Omega_0}} \, e^{i \Omega_0 x}  \quad \text{avec} \quad  H(x) = \frac{1/\omega_n^2}{1 + 2 i \frac{\gamma}{\omega_n} x - x^2}.$$
 
 
 
@@ -520,7 +549,7 @@ $$
 
 On voit directement que $\underline{H}_n(\Omega_0)$ est un filtre passe-bas, c'est-à-dire qu'il garde les mondes ($\omega_n$) proche de la fréquence d'oscillation de l'extrèmité de la corde ($\Omega_0$). Pour avoir $q_n$ on repasse dans le monde réelle ($q_n(t) = \Re(\underline{q}_n(t))$) :
 $$
-q_n(t)  = \Re\left(\underline{H}_n(\Omega_0) \underline{F}_n(t)\right).
+q_n(t)  = \Re\left({H}_n(\Omega_0) \underline{F}_n(t)\right).
 $$
 
 >[!info]- $\arg(z)$ 
