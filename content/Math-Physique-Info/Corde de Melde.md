@@ -392,7 +392,7 @@ $$
 >>$$
 >>On définie le complexe conjugais $\overline{f}$, alors 
 >>$$
->>\overline{\alpha} \alpha \int \overline{f}(s)e^{-i \sigma x s}\, ds = \alpha \overline{ \alpha \int f(s) e^{-i \sigma \lambda (-x) s}  \, ds}, \quad \text{donc} \quad \overline{\alpha} \mathcal  F [ \overline{f}](x)  =  \alpha \overline{\tilde{f}} (x).
+>>\overline{\alpha} \alpha \int \overline{f}(s)e^{-i \sigma x s}\, ds = \alpha \overline{ \alpha \int f(s) e^{-i \sigma (-x) s}  \, ds}, \quad \text{donc} \quad \overline{\alpha} \mathcal  F [ \overline{f}](x)  =  \alpha \overline{\tilde{f}} (-x).
 >>$$
 >>
 >> $$ 
@@ -401,10 +401,51 @@ $$
 >> 
 >> On définie les application $(\tau_a f)(x) = f ( x - a )$ , $(m_a f)(x) = e^{i \sigma a x } f(x)$ , $(\operatorname{D}_\lambda f )(x) = f(x/\lambda)$ et $(\Pi f)(x) = f(-x)$ :
 >> $$ 
->> \mathcal F \tau_a = m_{-a} \mathcal F, \quad \mathcal F m_a = \tau_{a} \mathcal F, \quad   \mathcal F \operatorname{D}_\lambda = \vert \lambda \vert \operatorname{D}_{1/\lambda}\mathcal F,  \quad  \overline{\alpha} \mathcal F \left [ \overline{f} \right ]  =  \alpha \Pi \overline{\mathcal F [f]}, \quad  \mathcal F \Pi = \Pi  \mathcal F, \quad \alpha \mathcal F^{-1} = \beta \Pi \mathcal F , \quad 2 \overline{\alpha} \mathcal F \Re = \overline{\alpha}  \mathcal F + \alpha \Pi  \overline{\mathcal F} , \quad 2i \overline{\alpha} \mathcal F \Im = \overline{\alpha}  \mathcal F - \alpha \Pi \overline{\mathcal F}  . 
+>> \mathcal F \tau_a = m_{-a} \mathcal F, \quad \mathcal F m_a = \tau_{a} \mathcal F, \quad   \mathcal F \operatorname{D}_\lambda = \vert \lambda \vert \operatorname{D}_{1/\lambda}\mathcal F,  \quad  \mathcal F \Pi = \Pi  \mathcal F, \quad \overline{\alpha} \mathcal F \left [ \overline{f} \right ]  =  \alpha \Pi \overline{\mathcal F} [f]. 
 >> $$
+>> $$
+>> \alpha \beta \int f(s)e^{+i \sigma x s}\, ds = \beta \alpha \int f(-u)e^{
+>> -i \sigma x s}\, ds, \quad \text{donc} \quad \alpha \mathcal  F^{-1} [ f](x)  =  \beta  \mathcal  F [ x \mapsto f(-x)](x) = \beta  \mathcal  F [ f](-x)
+>>$$    
+>>Avec l'opérateur $\Pi$ on peut définir  les opérateur partie symétrie $\mathcal S$ et antisymétrie  $\mathcal A$ tel que :
+>>$$ 2 \mathcal S = \operatorname{id} + \Pi, \quad 2 \mathcal A = \operatorname{id} - \Pi,$$
+>>ces opérateur commutent avec $\mathcal F$ , $\mathcal F^{-1}$ , ... 
+>>$$
+>>\mathcal F (\operatorname{id} \pm  \Pi) = (\operatorname{id} \pm  \Pi) \mathcal F , \quad \text{donc}\quad \mathcal F \mathcal S = \mathcal S \mathcal F , \quad \text{et }\quad \mathcal F \mathcal A = \mathcal A \mathcal F, 
+>>$$
+>>donc si $f$ est paire ( respectivement impaire ) alors $\mathcal F[f]$ est paire (respectivement impaire).
 >>
->>
+>> L'opérateur complex-conjugais $\overline{f}$ est définie tel que les opérateur partie réelle $\Re$ et imaginaire $\Im$ sont :
+>> $$ 2 \Re = \operatorname{id} + \overline{\operatorname{id}}, \quad 2 \Im = \operatorname{id} - \overline{\operatorname{id}},$$
+>> Donc
+>> $$ \overline{\alpha} \mathcal{F} [ f \pm \overline{f}] = \overline{\alpha} \mathcal{F} [ f ] \pm \overline{\alpha} \mathcal{F} [ \overline f ] = \overline{\alpha} \mathcal{F} [ f ] \pm \alpha \Pi \overline{\mathcal{F}} [ f ] \quad \text{donc} \quad 2 \overline{\alpha} \mathcal F \Re = \overline{\alpha} \mathcal F + \alpha \Pi \overline{F} \quad \text{et} \quad  2 \overline{\alpha} \mathcal F \Im = \overline{\alpha} \mathcal F - \alpha \Pi \overline{F}$$
+>> On retient :
+>> $$ 
+>> \alpha \mathcal F^{-1} = \beta \mathcal F \Pi  = \beta \Pi \mathcal F , \quad 2 \overline{\alpha} \mathcal F \Re = \overline{\alpha}  \mathcal F + \alpha \Pi  \overline{\mathcal F} , \quad 2i \overline{\alpha} \mathcal F \Im = \overline{\alpha}  \mathcal F - \alpha \Pi \overline{\mathcal F}  . 
+>> $$
+>> Restons sur les opérateur partie réelle $\Re$ et partie imaginaire $\Im$. 
+>> $$ \overline{\alpha} \Pi  \mathcal F [f \pm \overline{f}] =  \overline{\alpha} \mathcal F [\Pi (f \pm \overline{f})] = \overline{\alpha} \mathcal F [\Pi f] \pm \overline{\alpha} \mathcal F [\Pi \overline f] = \alpha \overline{\mathcal F}[\overline f ] \pm \alpha \overline{\mathcal F}[f ] = \pm \alpha \overline{\mathcal F} [f \pm \overline{f}]$$
+>> Soient
+>> $$  \overline{\alpha} \Pi \mathcal F  \Re =\overline{\alpha} \mathcal F \Pi \Re =\alpha \overline{ \mathcal F } \Re \quad \text{et} \quad \overline{\alpha} \Pi \mathcal F  \Im = \overline{\alpha} \mathcal F \Pi \Im = - \alpha \overline{ \mathcal F } \Im, $$
+>> donc si $\alpha \in \mathbb R$  (et donc $\beta = \sigma/(2\pi \alpha) \in \mathbb R$) alors : $g = \mathcal F[ \Re (f)]$ est **hermitenne** ($g(-x) = \overline{g}(x)$) et $g = \mathcal F[ \Im (f)]$ est **anti-hermitenne** ($g(-x) = -\overline{g}(x)$)
+>> 
+>> Et la commutation avec $\mathcal F$ ?  En utilisant la ligne juste au dessus ou plus généralement $\alpha \overline{\mathcal F} = \overline \alpha \Pi \mathcal F [\overline{\operatorname{id}}]$ :
+>> $$ \alpha ( \mathcal F \pm \overline{\mathcal F } ) = \alpha ( \mathcal F \Re + i \mathcal F \Im ) \pm \alpha ( \overline{\mathcal F} \Re + i \overline{\mathcal F}\Im ) = \alpha ( \mathcal F \Re + i \mathcal F \Im ) \pm \overline \alpha ( \Pi \mathcal F \Re - i \Pi \mathcal F\Im ) = ( \alpha \pm \overline{\alpha} \Pi ) \mathcal F \Re +i ( \alpha \mp \overline{\alpha} \Pi ) \mathcal F \Im.$$
+>> On peut démontrer que 
+>> $$\beta \overline{\mathcal{F}}^{-1} = \frac{\beta}{\overline \alpha} \overbrace{\overline \alpha \overline{\mathcal{F}}^{-1}}^{\overline{\beta \Pi \mathcal F }} = \frac{\beta}{\overline \alpha} \overline \beta \Pi \overline{\mathcal{F}} = \frac{\beta}{\overline \alpha} \frac{\overline  \beta}{\alpha} \overbrace{\alpha \Pi \mathcal F^{-1}}^{\overline \alpha \mathcal F [\overline{\operatorname{id}}]} =\frac{\beta}{\overline \alpha} \frac{\overline  \beta}{\alpha} \overline \alpha \mathcal F [\overline{\operatorname{id}}] = \frac{\beta}{\overline \alpha} \frac{\overline  \beta}{\alpha} \frac{\overline \beta}{\alpha}  \Pi \overbrace{\beta \Pi \mathcal F [\overline{\operatorname{id}}]}^{\alpha \mathcal F^{-1}[\overline{\operatorname{id}}]} = \frac{\overline  \beta}{\alpha} \Pi \alpha \mathcal F^{-1}[\overline{\operatorname{id}}] = \overline \beta \Pi \mathcal F^{-1}[\overline{\operatorname{id}}]$$
+>> Ici on retient 
+>> $$
+>> \begin{array}{rclcrcl}
+>> \alpha ( \mathcal F \pm \overline{\mathcal F } ) &=& ( \alpha \pm \overline{\alpha} \Pi ) \mathcal F \Re +i ( \alpha \mp \overline{\alpha} \Pi ) \mathcal F \Im. && \beta ( \mathcal F \pm \overline{\mathcal F } ) &=& (\alpha \Pi \pm \overline \alpha ) \mathcal F^{-1} \Re +i (\alpha \Pi \mp \overline \alpha ) \mathcal F^{-1} \Im \\
+>> \alpha ( \mathcal F^{-1} \pm \overline{\mathcal F }^{-1} ) &=& ( \beta  \Pi  \pm \overline \beta ) \mathcal F \Re + i (\beta  \Pi \pm \overline \beta  ) \mathcal F \Im, && \beta ( \mathcal F^{-1} \pm \overline{\mathcal F }^{-1} ) &=& ( \beta   \pm \overline \beta  \Pi ) \mathcal F^{-1} \Re + i (\beta   \pm \overline \beta  \Pi   ) \mathcal F^{-1} \Im,
+>> \end{array}
+>> $$
+>> $$
+>> \begin{array}{c|c} \text{Transformée directe}&\text{Transformée inverse}\\[3pt] \hline \alpha(\mathcal F\pm\overline{\mathcal F}) & \alpha(\mathcal F^{-1}\pm\overline{\mathcal F^{-1}}) \\[5pt] (\alpha I\pm\overline\alpha\Pi)\mathcal F\Re +i(\alpha I\mp\overline\alpha\Pi)\mathcal F\Im & (\beta\Pi\pm\overline\beta I)\mathcal F\Re +i(\beta\Pi\pm\overline\beta I)\mathcal F\Im \\[12pt] \beta(\mathcal F\pm\overline{\mathcal F}) & \beta(\mathcal F^{-1}\pm\overline{\mathcal F^{-1}}) \\[5pt] (\alpha\Pi\pm\overline\alpha I)\mathcal F^{-1}\Re +i(\alpha\Pi\mp\overline\alpha I)\mathcal F^{-1}\Im & (\beta I\pm\overline\beta\Pi)\mathcal F^{-1}\Re +i(\beta I\pm\overline\beta\Pi)\mathcal F^{-1}\Im \end{array}
+>> $$
+>> Puisque 
+>> On retiendra si $f$ est paire ... et si $f$ inpare 
+>
 >
 > En particulier le car de l'opérateur dérivation et multiplication :
 >
@@ -541,6 +582,53 @@ $$
 >$$
 >On remarque que l'on peut écrire le segond membre comme $z+\overline{z}$ soit comme $2\Re(z)$, soit :
 >$$q_n = \Re ( H_n(\Omega_0) \, \underline{F}_n), \quad \text{avec } \quad H_{n}(x) = H(\sigma x/ \omega_n ) \quad \text{et} \quad \underline{F}_n(x) = \underbrace{\overbrace{a \frac{\sqrt{2L}}{n\pi}}^{F_n^{0}}(\Omega_0^2 - 2 i \gamma \Omega_0 )}_{\underline{F}_{n,\Omega_0}} \, e^{i \Omega_0 x}  \quad \text{avec} \quad  H(x) = \frac{1/\omega_n^2}{1 + 2 i \frac{\gamma}{\omega_n} x - x^2}.$$
+>
+>
+>> [!info]- L'operateur $\mathcal L_n$
+>> Soit 
+>> $$ \mathcal L_n = \frac{d^2}{{dt}^2} + 2n\gamma \frac{d}{{dt}} + \omega_n^2, $$
+>> Un operateur à coeercient réelle et  linéaire  sur $\mathcal D^2 (  \mathbb R ,  \mathbb C  )$ , c'est-à-dire pour $\underline{f},\underline{g} \in \mathcal D^2 (  \mathbb R ,  \mathbb C  )$$ et $\underline{a} , \underline{b} \in \mathbb C$ :
+>> $$ \mathcal L_n( \underline{a} \underline{f} + \underline{b}\underline{g}) = \underline{a}\mathcal L_n(\underline{f}) + \underline{b}\mathcal L_n(\underline{g})$$
+>> Soit $\underline{q}_n, \underline{F}_n \in \mathcal D^2 (  \mathbb R ,  \mathbb C  )$ tel que 
+>> $$\mathcal L_n(\underline{q}_n) = \underline{F}_n, $$
+>> Or $\mathcal L_n$ est à coéfficient réelle donc $[\mathcal L_n,\Re]=0$ et $[\mathcal L_n,\Im]=0$
+>> $$\mathcal L_n(\Re \underline{q}_n) = \Re (\mathcal L_n( \underline{q}_n) ) = \Re (\underline{F}_n), \quad \mathcal L_n(\Im \underline{q}_n) = \Im (\mathcal L_n( \underline{q}_n) ) = \Im (\underline{F}_n).$$
+>> On note $\tilde{\mathcal H}_n$ tel que 
+>> $$ \tilde{\mathcal H}_n[f](x) = \frac{1}{-(\sigma x)^2 + 2 i \gamma \sigma x + \omega_n^2} f(x).$$
+>> Alors 
+>> $$ \mathcal F \mathcal L_n = \tilde{\mathcal H}_n^{-1} \mathcal F $$
+>> Donc 
+>> $$ \mathcal F^{-1} \tilde{\mathcal H}_n \mathcal F \mathcal L_n = \operatorname{id}, \quad \text{donc} \quad \mathcal L_n^{-1} = \mathcal F^{-1} \tilde{\mathcal H}_n \mathcal F$$
+>> $\mathcal L_n$ est à coéfficient réelle donc 
+>> $$ \mathcal L_n C = C \mathcal L_n$$
+>> Donc 
+>> $$ 2 \mathcal L_n \Re = \mathcal L_n + \mathcal L_n C = \mathcal L_n + C \mathcal L_n  = 2 \Re \mathcal L_n, \quad \text{et} \quad 2 \mathcal L_n \Im = \mathcal L_n - \mathcal L_n C = \mathcal L_n - C \mathcal L_n  = 2 \Im \mathcal L_n$$
+>> De plus prenont $g$ tel que $g = L_n[f]$ alors 
+>> $$ L_n[C f] = C L_n[f]  = C g \quad \text{et} \quad  L_n^{-1}[C g] = C f $$
+>> or $f = L_n^{-1}[g]$ donc 
+>> $$ L_n^{-1}C = C L_n^{-1}$$
+>> ceci est possible car $\tilde{\mathcal H}_n$ est hermitien.
+>> Donc 
+>> $$ \Re L_n = L_n \Re , \quad \Im L_n = L_n \Im , \quad \Re L_n^{-1} = L_n^{-1} \Re , \quad \Im L_n^{-1} = L_n^{-1} \Im $$
+>> Interpretation : l'opérateur différentielle et son inverse agissent indépendament sur les parties réelles et imaginaire. Ils ne semélangent pas ces deux composantes dans le domaine temporel, même si leur répresentation fréquancielle posède un partie imaginaire non nulle.
+>> 
+>>On cherche les fonction propres de $L_n$:
+>>$$L_n f = \lambda f $$
+>>soit 
+>>$$ f'' + 2 \gamma f' + (\omega_n^2 - \lambda) f = 0$$
+>>avec l'équation caractéristique 
+>>$$ r^2 + 2 \gamma r + (\omega_n^2 - \lambda ) = 0$$
+>>et le discriminant 
+>>$$ \Delta = 4 \gamma^2 - 4 ( \omega_n^2 - \lambda) = 4\gamma^2 \left (  1 - \frac{\omega_n^2}{ \gamma^2} + \frac{lambda}{\gamma^2} \right ) $$
+>>Sin on cheche $f$ réelle :
+>>Si $\Delta > 0$. alors 
+>>$$ r_\pm = - \gamma \left ( 1 \mp \sqrt{ 1 - \frac{\omega_n^2}{ \gamma^2} + \frac{lambda}{\gamma^2} } \right ) , \quad h(t) = C_- e^{r_- t } + C_+ e^{r_+ t } , \quad C_\pm \in \mathbb R $$
+>>Si $\Delta = 0$ soit $\lambda= \gamma^2 - \omega_n^2$ alors 
+>>$$ r_0 = - \gamma , \quad h(t) = (C_1 + C_2 t)e^{-\gamma t}, \quad C_1, C_2 \in \mathbb R $$
+>>Si $\Delta < 0$ alors 
+>>$$ r_\pm = - \gamma \left ( 1 \mp i \sqrt{ \frac{\omega_n^2}{ \gamma^2} - \frac{lambda}{\gamma^2} - 1  } \right ) = - \gamma \mp i \omega , \quad \text{avec} \quad \omega = \gamma \sqrt{ \frac{\omega_n^2}{ \gamma^2} - \frac{lambda}{\gamma^2} - 1  }, \quad h(t) = e^{-\gamma t} \left (  C_1 \cos \omega t + C_2 \sin \omega t\right )  =  e^{-\gamma t} \left (   \left ( \frac{C_1 - i C_2}{2}  \right ) e{i\omega t } +  \left ( \frac{C_1 + i C_2}{2}  \right ) e{-i\omega t } \right ), \quad C_1 , C_2 \in \mathbb R  $$
+>>Si on prend $\lambda = 0$, alors on a l'est pas des solutions de l'équation homogène $L_n f = 0$. Pour avoir l'ensemble des solutions de l'équation $L_n f = F_n$ il faus juste translater l'espace vertorielle  des solution de l'equation homogène par solution particulier. On en a déja une sulition particulier est $f_p = \Re(H_n(\Omega_0)F_n)$
+
 
 
 
@@ -563,20 +651,95 @@ $$
 
 0n peut écrire 
 $$
-\underline{H}_{n,\Omega_0} = \frac{1}{\sqrt{ \left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2 }} e^{ \left ( i \arg\underline{H}_{n,\Omega_0} \right ) } \quad \text{avec} \quad \arg\underline{H}_{n,\Omega_0}= -\begin{cases} \arctan\left(\frac{2\gamma \Omega_0}{\omega_n^2 - \Omega_0^2}\right) & \text{si }\omega_n^2 - \Omega_0^2>0,\\[8pt] \arctan\left(\frac{2\gamma \Omega_0}{\omega_n^2 - \Omega_0^2}\right)+ \pi \operatorname{sgn}(2\gamma \Omega_0) & \text{si }\omega_n^2 - \Omega_0^2<0,\ 2\gamma \Omega_0\neq 0,\\[8pt] \pi  & \text{si }\omega_n^2 - \Omega_0^2<0,\ 2\gamma \Omega_0=0,\\[8pt] \dfrac{\pi}{2}\operatorname{sgn}(2\gamma \Omega_0) & \text{si }\omega_n^2 - \Omega_0^2=0,\ 2\gamma \Omega_0\neq 0.\end{cases}, 
+\underline{H}_{n,\Omega_0} =  \vert \underline{H}_{n,\Omega_0} \vert  e^{ \left ( i \arg\underline{H}_{n,\Omega_0} \right ) } \quad \text{avec} \quad  \vert \underline{H}_{n,\Omega_0} \vert = \frac{1}{\sqrt{ \left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2 }} \quad \text{et } \quad \arg\underline{H}_{n,\Omega_0}= -\begin{cases} \arctan\left(\frac{2\gamma \Omega_0}{\omega_n^2 - \Omega_0^2}\right) & \text{si }\omega_n^2 - \Omega_0^2>0,\\[8pt] \arctan\left(\frac{2\gamma \Omega_0}{\omega_n^2 - \Omega_0^2}\right)+ \pi \operatorname{sgn}(2\gamma \Omega_0) & \text{si }\omega_n^2 - \Omega_0^2<0,\ 2\gamma \Omega_0\neq 0,\\[8pt] \pi  & \text{si }\omega_n^2 - \Omega_0^2<0,\ 2\gamma \Omega_0=0,\\[8pt] \dfrac{\pi}{2}\operatorname{sgn}(2\gamma \Omega_0) & \text{si }\omega_n^2 - \Omega_0^2=0,\ 2\gamma \Omega_0\neq 0.\end{cases}, 
 $$
 sans oublier que ($\Omega_0, \gamma \geq 0$). Et on peut écrire que :
 
 $$
-\underline{F}_{n,\Omega_0} = \sqrt{\Omega_0^2 + 4 \gamma^2  } e^{ \left ( i \arg\underline{F}_{n,\Omega_0}  \right ) } \quad \text{avec} \quad \arg\underline{F}_{n,\Omega_0}= - \operatorname{sgn}(n) \begin{cases} \arctan\left(\frac{2\gamma}{\Omega_0}\right) & \text{si }\Omega_0>0,\\[8pt] \arctan\left(\frac{2\gamma}{\Omega_0}\right)+ \pi \operatorname{sgn}(\gamma) & \text{si }\Omega_0<0,\ \gamma\neq 0,\\[8pt] \pi  & \text{si } \Omega_0<0,\ \gamma =0,\\[8pt] \dfrac{\pi}{2}\operatorname{sgn}(\gamma) & \text{si }\Omega_0=0,\ \gamma\neq 0.\end{cases}, 
+\underline{F}_{n,\Omega_0} = \vert \underline{F}_{n,\Omega_0} \vert  e^{ \left ( i \arg\underline{F}_{n,\Omega_0}  \right ) } \quad \text{avec} \quad  \vert \underline{F}_{n,\Omega_0}  \vert = a\frac{\sqrt{2L}}{n\pi}\sqrt{\Omega_0^2 + 4 \gamma^2  } \quad \text{et} \quad  \arg\underline{F}_{n,\Omega_0}= - \operatorname{sgn}(n) \begin{cases} \arctan\left(\frac{2\gamma}{\Omega_0}\right) & \text{si }\Omega_0>0,\\[8pt] \arctan\left(\frac{2\gamma}{\Omega_0}\right)+ \pi \operatorname{sgn}(\gamma) & \text{si }\Omega_0<0,\ \gamma\neq 0,\\[8pt] \pi  & \text{si } \Omega_0<0,\ \gamma =0,\\[8pt] \dfrac{\pi}{2}\operatorname{sgn}(\gamma) & \text{si }\Omega_0=0,\ \gamma\neq 0.\end{cases}, 
 $$
 sans oublier que ($n>0$). On a :
 $$
-\underline{H}_n(\Omega_0) \underline{F}_n(t) =  \underline{q}_{n, \Omega_0} e^{i \Omega_0t }, \quad \text{avec} \quad \underline{q}_{n, \Omega_0} = \sqrt{\frac{\Omega_0^2+4\gamma^2}{\left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2}} e^{i \left (  \arg\underline{H}_{n,\Omega_0} + \arg\underline{F}_{n,\Omega_0}  \right )}.
+\underline{H}_n(\Omega_0) \underline{F}_n(t) =  \underline{q}_{n, \Omega_0} e^{i \Omega_0t }, \quad \text{avec} \quad \underline{q}_{n, \Omega_0} = a\frac{\sqrt{2L}}{n\pi}\sqrt{\frac{\Omega_0^2+4\gamma^2}{\left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2}} e^{i \left (  \arg\underline{H}_{n,\Omega_0} + \arg\underline{F}_{n,\Omega_0}  \right )}.
 $$
 Et on a finalement dans le monde réel :
 $$
-q_n(t) = \sqrt{\frac{\Omega_0^2+4\gamma^2}{\left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2}} \cos \left ( \Omega_0 t + \arg\underline{H}_{n,\Omega_0} + \arg\underline{F}_{n,\Omega_0}    \right )
+q_n(t) = a\frac{\sqrt{2L}}{n\pi} \sqrt{\frac{\Omega_0^2+4\gamma^2}{\left(\omega_n^2 - \Omega_0^2 \right)^2 + 4 \gamma^2 \Omega_0^2}} \cos \left ( \Omega_0 t + \arg\underline{H}_{n,\Omega_0} + \arg\underline{F}_{n,\Omega_0}    \right )
 $$
 
+On peut aussi écrire 
+$$\underline{H}_n(\Omega_0) =  \Re(\underline{H}_n(\Omega_0)) + i \Im(\underline{H}_n(\Omega_0)), \quad \text{avec} \quad  \Re(\underline{H}_n(\Omega_0)) =  \frac{ \omega_n^2 - \Omega_0^2}{ (\omega_n^2 - \Omega_0^2)^2 +4 \gamma^2 \Omega_0^2}  \quad \text{et} \quad  \Im(\underline{H}_n(\Omega_0)) =  \frac{ -2 \gamma \Omega_0 }{ (\omega_n^2 - \Omega_0^2)^2 +4 \gamma^2 \Omega_0^2}. $$
+Et 
+$$ \underline{F}_n =  \Re(\underline{F}_n) + i \Im(\underline{F}_n(t))  , \quad \text{avec} \quad \Re(\underline{F}_n)(t) = a\,\frac{\sqrt{2L}}{n\pi}\left(\Omega_0^2\cos\Omega_0 t+2\gamma\Omega_0\sin\Omega_0 t\right) \quad \text{et} \quad \Im(\underline{F}_n)(t) = a\,\frac{\sqrt{2L}}{n\pi}\left(\Omega_0^2\sin\Omega_0 t-2\gamma\Omega_0\cos\Omega_0 t\right)$$
+Et 
+
+$$\underline q_n = \underline{H}_n(\Omega_0)\underline{F}_n = \underbrace{\Re(\underline{H}_n(\Omega_0))\Re(\underline{F}_n) - \Im(\underline{H}_n(\Omega_0))\Im(\underline{F}_n)}_{\Re(\underline{q}_n)} + i \underbrace{\left ( \Re(\underline{H}_n(\Omega_0)) \Im(\underline{F}_n) +  \Im(\underline{H}_n(\Omega_0)) \Re(\underline{F}_n)  \right)}_{\Im(\underline{q}_n)} \quad  $$
+On retrouve la méthode complexe. Elle donne le **régime permanent** ; la solution complète ajoute le régime libre, fixé par les conditions initiales et amorti en $e^{-\gamma t}$.
+
+Pour chaque mode, l'amplitude est proportionnelle à
+
+$$\frac{1}{\sqrt{(\omega_n^2-\Omega_0^2)^2+4\gamma^2\Omega_0^2}}$$
+
+Quand $\Omega_0\approx\omega_n$ (et $\gamma$ petit), le mode $n$ domine : on voit $n$ fuseaux.
+
+La solution totale est reconstruite par :
+
+$$u(t,x)= \underbrace{a\cos(\Omega_0 t)(1-x/L)}_{\text{mouvement imposé aux bords}} + \underbrace{\sum_{n=1}^{\infty}q_n(t)e_n(x)}_{\text{déformation à bords fixes}}.$$
+
+C'est une décomposition particulièrement intéressante : le mouvement de la corde est séparé en une partie imposée par le vibreur et une partie développée sur les modes propres.
+
+**À retenir :** la transformation \(u\mapsto v\) ne sert pas à séparer les variables temporelle et spatiale. Elle sert à homogénéiser les conditions aux limites. C'est ensuite le théorème spectral qui permet de découpler l'EDP en oscillateurs indépendants
+
+### Pourquoi passer dans les complexes ?
+
+Prenons $Px=x''+2\gamma x'+\omega_0^2x=F_0\cos\Omega t$.
+
+- **Vecteur propre.** $\partial_t e^{i\Omega t}=i\Omega\, e^{i\Omega t}$, donc $P$ agit sur l'exponentielle par une simple multiplication. Le cosinus n'est pas vecteur propre de $\partial_t$.
+- **Retour au réel.** $P$ est linéaire à coefficients réels, donc $P(\mathrm{Re}\,z)=\mathrm{Re}(Pz)$. Si $Pz=F_0e^{i\Omega t}$, alors $x=\mathrm{Re}\,z$ résout le problème réel.
+
+### 4. Avec la transformée de Fourier
+
+Avec $\hat x(\omega)=\int x(t)e^{-i\omega t}dt$, une intégration par parties donne $\widehat{x'}=i\omega\,\hat x$. L'équation différentielle devient algébrique :
+
+$$\hat x(\omega)=H(\omega)\,\hat F(\omega),\qquad H(\omega)=\frac{1}{\omega_0^2-\omega^2+2i\gamma\omega}$$
+
+Pour $F=F_0\cos\Omega t$, au sens des distributions, $\hat F=\pi F_0\,[\delta(\omega-\Omega)+\delta(\omega+\Omega)]$. Comme $H(-\Omega)=\overline{H(\Omega)}$, la transformée inverse donne
+
+$$x(t)=\mathrm{Re}\big[H(\Omega)\,F_0\,e^{i\Omega t}\big]$$
+
+On retrouve la méthode complexe. Elle donne le **régime permanent** ; la solution complète ajoute le régime libre, fixé par les conditions initiales et amorti en $e^{-\gamma t}$.
+
+Pour chaque mode, l'amplitude est proportionnelle à
+
+$$\frac{1}{\sqrt{(\omega_n^2-\Omega^2)^2+4\gamma^2\Omega^2}}$$
+
+Quand $\Omega\approx\omega_n$ (et $\gamma$ petit), le mode $n$ domine : on voit $n$ fuseaux.
+
+### 5. Et sans bords ?
+
+Sur tout l'espace, une transformée de Fourier en $(t,\vec x)$ change $\square u=0$ en
+
+$$\left(|\vec k|^2-\omega^2/c^2\right)\hat u=0$$
+
+Donc $\hat u$ est portée par le cône $\omega=\pm c|\vec k|$ : la solution est une **superposition continue d'ondes planes**. La somme discrète de la corde devient une intégrale.
+
+On cherche des solutions séparées **pour construire la base** dans laquelle on décomposera ensuite la solution. Cela marche quand ces quatre conditions sont réunies.
+
+1. **L'équation est linéaire**, pour pouvoir additionner les solutions.
+2. **L'opérateur se sépare** : $A_t u+B_x u=0$, où $A_t$ n'agit que sur $t$ et $B_x$ que sur $x$ (éventuellement après multiplication ou division par une fonction).
+3. **Le domaine est un produit**, par exemple $t>0$ et $0<x<L$. Pour un disque, c'est le cas en coordonnées polaires $(r,\theta)$, pas en cartésiennes.
+4. **Les conditions aux limites sont homogènes** et portent séparément sur chaque variable : $u=0$ en $x=0$ et $x=L$.
+
+Il faut ensuite que les fonctions propres de $B_x$ forment une **base**. C'est garanti dans le cas classique de Sturm-Liouville : opérateur auto-adjoint sur un intervalle borné, avec des coefficients réguliers et des conditions convenables.
+
+|Situation|Séparable ?|Que faire|
+|---|---|---|
+|Corde fixée, homogène|Oui|$u=\sum q_n(t)e_n(x)$|
+|Masse linéique $\mu(x)$ : $\mu(x)\,\partial_t^2u=T\,\partial_x^2u$|Oui|Résoudre $-Te''=\omega^2\mu(x)e$ ; les $e_n$ ne sont plus des sinus|
+|Force $F(t,x)$|Pas la solution en général|Garder les $e_n$ du problème sans force et projeter $F$|
+|Extrémité agitée|Pas directement|Soustraire un relèvement, puis projeter|
+|Vitesse $c(t,x)$ dépendant des deux variables|En général non|Autre méthode, souvent numérique|
+|Droite infinie|Oui, mais spectre continu|Transformée de Fourier|
+
+**En pratique** : on écrit d'abord le problème sans force avec des bords nuls, on y pose $u=g(t)f(x)$ pour trouver les $f_n$, puis on écrit la solution du problème complet sous la forme $\sum q_n(t)f_n(x)$.
 
