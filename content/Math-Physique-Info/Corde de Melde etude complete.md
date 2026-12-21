@@ -46,7 +46,7 @@ $$(c^{-2}\partial_t^2-\partial_x^2)\,y=0\qquad\text{ou}\qquad\square y=0,\qquad 
 
 Pour tenir compte des pertes (frottement de l'air, dissipation interne) on ajoute un terme de frottement visqueux $2\gamma\partial_tu$. Le problème de l'expérience de Melde est :
 
-$$\boxed{\;\partial_t^2u+2\gamma\,\partial_tu-c^2\partial_x^2u=0,\qquad u(t,0)=a\cos\Omega_0t,\quad u(t,L)=0,\qquad u(0,\cdot)=u_0,\ \partial_tu(0,\cdot)=u_1\;}\tag{M}$$
+$$\boxed{\;\partial_t^2u+2\gamma\,\partial_tu-c^2\partial_x^2u=0,\qquad u(t,0)=a\cos\Omega_0t,\quad u(t,L)=0,\qquad u(0,\cdot)=u_0,\ \partial_tu(0,\cdot)=u_1\; \quad }\tag{M}$$
 
 > [!info]- D'où vient l'équation ?
 > On isole un élément $[x,x+dx]$ de corde de masse $\mu\,dx$. Pour de petits angles, la composante verticale de la tension est $T\,\partial_xu$, et la force résultante sur l'élément est $T\,\partial_x^2u\,dx$. Newton donne $\mu\,\partial_t^2u=T\,\partial_x^2u$, soit $c^{-2}\partial_t^2u=\partial_x^2u$ avec $c=\sqrt{T/\mu}$. Un frottement proportionnel à la vitesse ajoute $-2\gamma\mu\,\partial_tu$ : c'est le terme en $2\gamma$ (le facteur 2 est une convention qui donne directement la forme usuelle $\ddot q+2\gamma\dot q+\omega_0^2q$ de l'oscillateur amorti).
@@ -119,15 +119,17 @@ et la même chose en échangeant les rôles : $\langle f,Bg\rangle=\langle f',g'
 
 **Positivité et caractère défini.** $\langle f,Bf\rangle=\|f'\|^2\ge0$. Si $\|f'\|=0$, $f$ est constante, donc nulle car $f(0)=0$. Ainsi $\langle f,Bf\rangle>0$ pour $f\neq0$, et $B$ est injectif.
 
-> [!warning]- Symétrique ne veut pas dire auto-adjoint (point manquant dans les notes)
+> [!warning]- Symétrique ne veut pas dire auto-adjoint (point manquant dans les notes [[Corde de Melde]])
 > L'intégration par parties seule démontre que $B$ est **symétrique** : $D(B)\subseteq D(B^*)$ et $B^*|_{D(B)}=B$. L'auto-adjonction exige en plus $D(B^*)=D(B)$. Le théorème spectral s'applique aux opérateurs auto-adjoints, pas simplement symétriques (un opérateur symétrique peut avoir des spectres pathologiques ou plusieurs extensions auto-adjointes). Voici la preuve complète.
 
 > [!info]- Preuve de $D(B^*)=D(B)$
 > Par définition, $g\in D(B^*)$ ssi il existe $h\in\mathcal L^2$ tel que
 > $$\forall f\in D(B),\qquad \langle g,Bf\rangle=\langle h,f\rangle,\quad\text{soit}\quad-\int_0^L\overline g\,f''=\int_0^L\overline h\,f.\tag{$*$}$$
+> 
 > **Étape 1 : régularité.** Prenons $f\in\mathcal C_c^\infty(]0,L[)\subset D(B)$. Alors $(*)$ dit que $-g''=h$ **au sens des distributions**, donc $g''=-h\in\mathcal L^2$. En intégrant deux fois, $g'=-\int h+\text{cste}\in\mathcal H^1$, donc $g\in\mathcal H^2(]0,L[)$.
 > **Étape 2 : conditions aux limites.** Maintenant $g\in\mathcal H^2$, et pour $f\in D(B)$ (avec $f(0)=f(L)=0$) deux intégrations par parties donnent
 > $$-\int_0^L\overline g\,f''=-[\overline g\,f']_0^L+[\overline{g'}f]_0^L-\int_0^L\overline{g''}f=-[\overline g\,f']_0^L+\int_0^L\overline h\,f .$$
+> 
 > En comparant avec $(*)$, on doit avoir $[\overline g\,f']_0^L=0$, soit $\overline{g(L)}f'(L)-\overline{g(0)}f'(0)=0$ pour toute $f\in D(B)$.
 > **Point décisif** : on peut choisir $f\in D(B)$ avec $f'(0)$ et $f'(L)$ arbitraires et indépendants (par exemple $f=x(L-x)(p+qx)$, avec $f'(0)=pL$ et $f'(L)=-L(p+qL)$). Donc $g(0)=g(L)=0$.
 > Ainsi $g\in\mathcal H^2\cap\mathcal H^1_0=D(B)$ et $B^*g=h=-g''=Bg$. L'inclusion $D(B)\subseteq D(B^*)$ étant celle de la symétrie : $D(B^*)=D(B)$. $\blacksquare$
@@ -157,7 +159,7 @@ Le théorème spectral pour les opérateurs compacts auto-adjoints donne une bas
 Résolvons $-e''=\lambda e$, $e(0)=e(L)=0$, avec $\lambda>0$ : $e(x)=\kappa\sin(\sqrt\lambda x)$, et $e(L)=0$ impose $\sqrt\lambda\,L=n\pi$. Chaque valeur propre est **simple** (l'EDO est du second ordre avec $e(0)=0$ : l'espace des solutions est de dimension $1$). Normalisation : $\int_0^L\sin^2(k_nx)dx=L/2$.
 $$\boxed{\lambda_n=k_n^2=\Big(\frac{n\pi}L\Big)^2,\qquad e_n(x)=\sqrt{\frac2L}\,\sin\Big(\frac{n\pi x}L\Big),\qquad \mathcal L^2(]0,L[)=\overline{\operatorname{Vect}(e_1,e_2,\dots)}.}$$
 
-> [!warning]- Notation : deux « $k_n$ » dans les notes
+> [!warning]- Notation : deux « $k_n$ » dans les notes [[Corde de Melde]]
 > Dans les notes, $k_n$ désigne tantôt la valeur propre ($k_n=1/\mu_n$), tantôt le nombre d'onde $n\pi/L$. Ici : **valeur propre $\lambda_n$**, **nombre d'onde $k_n=n\pi/L$**, donc $\lambda_n=k_n^2$. De même, c'est $B=-\partial_x^2$ qui est positif, pas $\partial_x^2$ (qui est négatif).
 
 > [!info]- Le lien avec la mécanique quantique
