@@ -236,6 +236,7 @@ Dans l'expérience, un vibreur agite l'extrémité $x=0$ : $u(t,0)=a\cos\Omega_0
 > $$w(t,x)=a\cos(\Omega_0t)\Big(1-\frac xL\Big),\qquad w(t,0)=a\cos\Omega_0t\ (=u(t,0)),\quad w(t,L)=0\ (=u(t,L)).$$
 > 
 > On pose $v=u-w$ ; alors $v(t,0)=v(t,L)=0$.
+> 
 > **Pourquoi affine en $x$ ?** C'est le choix le plus simple (une droite qui relie les deux déplacements imposés) et il a l'avantage $\partial_x^2w=0$. Le choix **n'est pas unique** : toute $w$ vérifiant les mêmes bords convient ; la solution $u=v+w$ est la même, seule la décomposition change.
 > **À retenir :** la transformation $u\mapsto v$ ne sert pas à séparer les variables $t$ et $x$. Elle sert à **homogénéiser** les conditions aux limites. C'est ensuite le théorème spectral qui découple l'EDP.
 
@@ -358,6 +359,7 @@ $$\boxed{L_n\Re=\Re L_n,\qquad L_n\Im=\Im L_n.}$$
 > [!success] Théorème 4 (solution particulière en régime forcé)
 > Soit $\gamma>0$ (ou $\gamma=0$ et $\Omega_0\neq\omega_n$). Posons
 > $$\underline H_n(\Omega_0)=\frac1{\omega_n^2-\Omega_0^2+2i\gamma\Omega_0}=\frac1{p(i\Omega_0)},\qquad \underline F_n(t)=\underline F_{n,\Omega_0}\,e^{i\Omega_0t},\quad\underline F_{n,\Omega_0}=F_n^0\,(\Omega_0^2-2i\gamma\Omega_0).$$
+> 
 > Alors $F_n=\Re\,\underline F_n$ et $\ \boxed{q_{n,p}(t)=\Re\big(\underline H_n(\Omega_0)\,\underline F_n(t)\big)}$ est une solution de $L_nq=F_n$.
 
 *Preuve.* $\Re\big[(\Omega_0^2-2i\gamma\Omega_0)(\cos+i\sin)\big]=\Omega_0^2\cos+2\gamma\Omega_0\sin$, donc $F_n=\Re\underline F_n$. Puis $L_n\big(\underline H_n\underline F_n\big)=\underline H_n\,p(i\Omega_0)\,\underline F_n=\underline F_n$ (propriété des exponentielles), et on prend la partie réelle grâce à $L_n\Re=\Re L_n$ : $L_nq_{n,p}=\Re\underline F_n=F_n$. $\blacksquare$
@@ -373,8 +375,10 @@ $$\boxed{q_{n,p}(t)=Q_n\cos(\Omega_0t+\varphi_n),\qquad Q_n=a\frac{\sqrt{2L}}{n\
 
 > [!info]- Les parties réelle et imaginaire (forme développée des notes, vérifiée)
 > $$\Re\underline H_n=\frac{\omega_n^2-\Omega_0^2}{\Delta_n},\qquad\Im\underline H_n=\frac{-2\gamma\Omega_0}{\Delta_n}.$$
+> 
 > Pour $\underline F_n(t)=\underline F_{n,\Omega_0}e^{i\Omega_0t}$ : $\Re\underline F_n(t)=F_n^0(\Omega_0^2\cos\Omega_0t+2\gamma\Omega_0\sin\Omega_0t)=F_n(t)$ et $\Im\underline F_n(t)=F_n^0(\Omega_0^2\sin\Omega_0t-2\gamma\Omega_0\cos\Omega_0t)$. Alors
 > $$\Re\underline q_n=\Re\underline H_n\,\Re\underline F_n-\Im\underline H_n\,\Im\underline F_n,\qquad\Im\underline q_n=\Re\underline H_n\,\Im\underline F_n+\Im\underline H_n\,\Re\underline F_n,$$
+> 
 > et $q_{n,p}=\Re\underline q_n$. On retrouve les coefficients $A,B$ du système réel $2\times2$ (section 6.2) : le calcul complexe ne fait que redonner, de façon structurée, ce système. *(Vérifié : écart $\sim10^{-15}$.)*
 
 > [!warning]- Correction de vocabulaire : « filtre passe-bas qui garde les modes proches de $\Omega_0$ »
@@ -385,6 +389,7 @@ $$\boxed{q_{n,p}(t)=Q_n\cos(\Omega_0t+\varphi_n),\qquad Q_n=a\frac{\sqrt{2L}}{n\
 > [!info]- Résonance sans amortissement ($\gamma=0$, $\Omega_0=\omega_n$)
 > Si $p(i\Omega_0)=0$ le calcul précédent est impossible. Alors $L_n\big(te^{rt}\big)=\big(p(r)t+p'(r)\big)e^{rt}$ avec $p(r)=0$ donne $L_n(te^{i\Omega_0t})=p'(i\Omega_0)e^{i\Omega_0t}=2i\Omega_0e^{i\Omega_0t}$. Pour $F_n=F_n^0\Omega_0^2\cos\Omega_0t=\Re(F_n^0\Omega_0^2e^{i\Omega_0t})$ :
 > $$q_{n,p}(t)=\Re\Big(\frac{F_n^0\Omega_0^2}{2i\Omega_0}\,t\,e^{i\Omega_0t}\Big)=\frac{F_n^0\,\Omega_0}2\,t\sin\Omega_0t,$$
+> 
 > amplitude qui croît linéairement : le modèle sans frottement ne décrit plus la réalité, et $\gamma>0$ devient indispensable. (On vérifie : $q=\kappa t\sin\Omega_0t$ donne $q''+\Omega_0^2q=2\kappa\Omega_0\cos\Omega_0t$.)
 
 ### 6.5 Toutes les solutions, et les conditions initiales
@@ -400,6 +405,7 @@ $$A_n=q_{n,0}-Q_n\cos\varphi_n,\qquad B_n=\frac{v_{n,0}+\Omega_0Q_n\sin\varphi_n
 > [!info]- Ce que la méthode complexe donne et ne donne pas
 > La méthode complexe fournit le **régime permanent** $q_{n,p}$ ; la solution complète ajoute le régime libre, fixé par les conditions initiales et amorti en $e^{-\gamma t}$. Donc
 > $$\lim_{t\to+\infty}\big[q_n(t)-Q_n\cos(\Omega_0t+\varphi_n)\big]=0\qquad(\gamma>0).$$
+> 
 > À long terme il ne reste que le régime forcé. La formule ci-dessus suppose $0<\gamma<\omega_n$ ; pour $\gamma=0$ le transitoire ne décroît pas, et pour $\gamma\ge\omega_n$ sa forme est celle du tableau 6.1 (au plus un nombre fini de modes).
 
 > [!success] Reconstruction de la corde
@@ -415,6 +421,7 @@ $$G(t)=\theta(t)\,e^{-\gamma t}\,\frac{\sin(\Omega_{n,d}t)}{\Omega_{n,d}}.$$
 > [!info]- Retrouver le régime permanent par convolution
 > Pour $F(s)=\Re\big(\underline F e^{i\Omega_0s}\big)$ allumé à $s=0$ :
 > $$q(t)=\int_0^tG(t-s)F(s)\,ds=\Re\Big[\underline Fe^{i\Omega_0t}\int_0^tG(\tau)e^{-i\Omega_0\tau}d\tau\Big]=\Re\Big[\underline Fe^{i\Omega_0t}\Big(\hat G(\Omega_0)-\int_t^\infty G(\tau)e^{-i\Omega_0\tau}d\tau\Big)\Big].$$
+> 
 > Or $\hat G(\Omega_0)=\int_0^\infty G(\tau)e^{-i\Omega_0\tau}d\tau=\dfrac1{2i\Omega_{n,d}}\Big[\dfrac1{\gamma+i\Omega_0-i\Omega_{n,d}}-\dfrac1{\gamma+i\Omega_0+i\Omega_{n,d}}\Big]=\dfrac1{(\gamma+i\Omega_0)^2+\Omega_{n,d}^2}=\dfrac1{\omega_n^2-\Omega_0^2+2i\gamma\Omega_0}=\underline H_n(\Omega_0).$
 > **La fonction de transfert $\underline H_n$ est la transformée de Fourier de la réponse impulsionnelle.** Le premier terme redonne $\Re(\underline H_n\underline F_n)$ (régime permanent), et le second, en $O(e^{-\gamma t})$, est une solution de l'équation homogène : c'est le transitoire. *(Vérifié numériquement : $\hat G(\Omega_0)=\underline H_n(\Omega_0)$ et $G\star F$ = régime permanent à $10^{-10}$.)*
 
@@ -527,8 +534,10 @@ Pour $\alpha\in\mathbb R$ ($\eta=\overline\alpha/\alpha=1$), la première identi
 > Posons $A=\Re\circ\mathcal F$, $B=\Im\circ\mathcal F$ (applications $\mathbb R$-linéaires à valeurs **réelles**, mais pas $\mathbb C$-linéaires). On a $\mathcal Ff=Af+iBf$, et en appliquant deux fois, comme $Af$, $Bf$ sont réelles :
 > $\mathcal F^2f=(A^2-B^2)f+i(AB+BA)f$. Avec $\mathcal F^2=a\Pi$, $a=\alpha/\beta\in\mathbb R$ :
 > $$A^2-B^2=a\,\Pi\Re,\qquad AB+BA=a\,\Pi\Im .$$
+> 
 > (Donc **pas** « $A^2-B^2=\Pi$ et $AB=0$ » : cette conclusion supposait à tort $A,B$ $\mathbb C$-linéaires.) Plus précisément, avec $f=u+iv$ ($u,v$ réelles) et les transformées en cosinus et sinus $Cu=\alpha\int u\cos(\sigma xs)ds$, $Su=\alpha\int u\sin(\sigma xs)ds$ (réelles pour $u$ réelle), $\mathcal Fu=Cu-iSu$, $C$ ne voit que la partie paire, $S$ que la partie impaire, d'où $CS=SC=0$, $C^2=aP_+$, $S^2=aP_-$ ; alors $Af=Cu+Sv$, $Bf=-Su+Cv$ et
 > $$AB f=a\,P_+v,\qquad BAf=-a\,P_-v,\qquad[A,B]f=a\,\Im f .$$
+> 
 > **Conclusion** : $A$ et $B$ commutent en $f$ si et seulement si **$f$ est réelle**, et alors $ABf=BAf=0$.
 > *(Vérifié numériquement.)*
 
@@ -555,12 +564,14 @@ Pour $\alpha\in\mathbb R$ ($\eta=\overline\alpha/\alpha=1$), la première identi
 > [!warning]- Correction : « $\mathcal F^{-1}[H]\star f=H\cdot f$ » et la version filtrage
 > L'égalité $\mathcal F^{-1}[H]\star f=H\cdot f$ est fausse en général. La bonne relation est le **filtrage** : de $\alpha\mathcal F[\varphi\star\psi]=\mathcal F\varphi\,\mathcal F\psi$ avec $\varphi=\mathcal F^{-1}H$ on tire
 > $$\boxed{\alpha\,\mathcal F^{-1}[H]\star f=\mathcal F^{-1}\big[H\cdot\mathcal F[f]\big]}\qquad(\text{multiplier par }H\text{ côté Fourier}\iff\text{convoluer par }\alpha\mathcal F^{-1}[H]\text{ côté direct}).$$
+> 
 > La réponse de ChatGPT omettait le facteur $\alpha$ (valable seulement pour $\alpha=1$). **C'est ce facteur qui fait que la fonction de Green est $G=\alpha\mathcal F^{-1}[\tilde H]$** (section 8).
 
 ### 7.9 Transformées usuelles (au sens des distributions)
 
 > [!example]- Table et calculs
 > $$\mathcal F\delta=\alpha\,\mathbf 1,\quad\mathcal F\mathbf 1=\beta^{-1}\delta,\quad\mathcal F[e^{i\sigma a\,\cdot}]=\beta^{-1}\delta(\cdot-a),\quad\mathcal F[e^{-a|x|}](x)=\frac{2\alpha a}{a^2+\sigma^2x^2},\quad\mathcal F[\operatorname{sgn}](x)=-\frac{2i\alpha}\sigma\operatorname{PV}\frac1x.$$
+> 
 > Justifications : $\int e^{-iyx}dx=2\pi\delta(y)$ et $\delta(ax)=\delta(x)/|a|$ donnent $\mathcal F\mathbf 1=\alpha\frac{2\pi}\sigma\delta=\beta^{-1}\delta$ (car $\frac{2\pi\alpha}{\sigma}=\frac1\beta$). La modulation donne le troisième. Pour $\mathcal F[e^{-a|x|}]$ : $\int e^{-a|s|}e^{-i\sigma xs}ds=\frac{2a}{a^2+\sigma^2x^2}$. Pour sgn : $\int\operatorname{sgn}(s)e^{-i\sigma xs}ds=-2i\int_0^\infty\sin(\sigma xs)ds=-\frac{2i}{\sigma}\operatorname{PV}\frac1x$.
 >
 > **L'exponentielle $x\mapsto e^{i\Omega x}$.** Directement : $\mathcal F[e^{i\Omega\,\cdot}]=\alpha\int e^{i\Omega s-i\sigma xs}ds=\beta^{-1}\delta\big(x-\Omega/\sigma\big)=\beta^{-1}\tau_{\Omega/\sigma}\delta$.
@@ -568,8 +579,10 @@ Pour $\alpha\in\mathbb R$ ($\eta=\overline\alpha/\alpha=1$), la première identi
 >
 > **Cosinus et sinus.** Par Euler :
 > $$2\beta\,\mathcal F[\cos]=(\tau_{1/\sigma}+\tau_{-1/\sigma})\delta,\qquad2i\beta\,\mathcal F[\sin]=(\tau_{1/\sigma}-\tau_{-1/\sigma})\delta,$$
+> 
 > puis, par dilatation ($\cos(\Omega_0\,\cdot)=\mathrm D_{1/\Omega_0}\cos$, $\mathrm D_{\Omega_0}\tau_a\delta=\Omega_0\tau_{\Omega_0a}\delta$ pour $\Omega_0>0$) :
 > $$2\beta\,\mathcal F[\cos(\Omega_0\cdot)]=(\tau_{\Omega_0/\sigma}+\tau_{-\Omega_0/\sigma})\delta,\qquad2i\beta\,\mathcal F[\sin(\Omega_0\cdot)]=(\tau_{\Omega_0/\sigma}-\tau_{-\Omega_0/\sigma})\delta.$$
+> 
 > **Cohérence avec l'identité $2\overline\alpha\mathcal F\Re$ :** avec $\alpha$ réel, $\mathcal F[\cos]=\frac12\big(\mathcal F[e^{i\cdot}]+\Pi\overline{\mathcal F[e^{i\cdot}]}\big)=\frac1{2\beta}(\delta_{1/\sigma}+\delta_{-1/\sigma})$ car $\beta$ est réel. (Dans les notes, le calcul de $2\overline\alpha\beta\mathcal F[\Re\exp(ix)]$ contenait une étape confuse « $\overline\alpha\frac{\alpha\beta}{\overline\alpha\overline\beta}$ » et une coquille $2\pi\alpha\beta=\gamma$ qui doit être $\sigma$ ; le calcul direct ci-dessus est plus sûr et n'exige pas que $\alpha$ soit réel pour les exponentielles.)
 
 ### 7.10 Quand un opérateur de Fourier est-il « réel » ?
@@ -579,11 +592,13 @@ C'est ici que la question « *les commutations sont pour les opérateurs de type
 > [!success] Théorème 6 (opérateur réel $\iff$ symbole hermitien)
 > Soit $\alpha\in\mathbb R$ et $m$ une fonction de classe $\mathcal C^\infty$ à croissance polynomiale (ainsi que ses dérivées). Posons $T_m=\mathcal F^{-1}\,m\,\mathcal F$ (multiplication par $m$ côté Fourier). Alors
 > $$C\,T_m=T_{m^*}\,C,\qquad m^*(\xi)\doteq\overline{m(-\xi)}.$$
+> 
 > En particulier **$T_m$ commute avec $C$ (donc avec $\Re$ et $\Im$, donc envoie les fonctions réelles sur des fonctions réelles) si et seulement si $m(-\xi)=\overline{m(\xi)}$**, c'est-à-dire si $m$ est **hermitien** au sens $m(-\xi)=\overline{m(\xi)}$.
 
 > [!info]- Preuve (avec les identités de la section 7.3)
 > Pour $\alpha\in\mathbb R$ : $C\mathcal F=\Pi\mathcal FC$ et $C\mathcal F^{-1}=\Pi\mathcal F^{-1}C$ (la seconde découle de $\mathcal F^{-1}=\frac\beta\alpha\Pi\mathcal F$ avec $\beta/\alpha$ réel). Alors
 > $$CT_m=C\mathcal F^{-1}m\mathcal F=\Pi\mathcal F^{-1}\,C\,m\,\mathcal F=\Pi\mathcal F^{-1}\,\overline m\,C\mathcal F=\Pi\mathcal F^{-1}\,\overline m\,\Pi\mathcal F\,C=\mathcal F^{-1}\,(\Pi\overline m\,\Pi)\,\mathcal F\,C=T_{m^*}C,$$
+> 
 > car $\Pi$ commute avec $\mathcal F^{-1}$ et $\Pi\overline m\Pi$ est la multiplication par $\overline{m(-\xi)}$. $\blacksquare$
 
 ---
@@ -603,6 +618,7 @@ c'est-à-dire que $L_nq=F_n$ équivaut à $\big(\omega_n^2-\sigma^2\xi^2+2i\gamm
 > [!success] Théorème 7 (inversibilité sur $\mathcal S'$ et solution unique)
 > Si $\gamma>0$, $L_n:\mathcal S'(\mathbb R)\to\mathcal S'(\mathbb R)$ est **bijectif** et
 > $$L_n^{-1}=\mathcal F^{-1}\,\tilde H_n\,\mathcal F,\qquad\text{avec}\quad L_n^{-1}f=G\star f,\quad G=\alpha\,\mathcal F^{-1}[\tilde H_n]=\theta(t)\,e^{-\gamma t}\frac{\sin\Omega_{n,d}t}{\Omega_{n,d}}.$$
+> 
 > En particulier l'équation $L_nq=F_n$ a **une unique solution tempérée**.
 
 > [!info]- Preuve
@@ -634,8 +650,10 @@ On retrouve **exactement** le théorème 4, et $\beta$ disparaît (c'est le rôl
 > **Convolution (ma remarque).** $q_n=\mathcal F^{-1}[\tilde H_n\tilde F_n]=\alpha\,\mathcal F^{-1}[\tilde H_n]\star\mathcal F^{-1}[\tilde F_n]=G\star F_n$. Calculer $\mathcal F^{-1}[\tilde H_n]$ puis convoluer est possible mais compliqué ; calculer directement $\mathcal F^{-1}[\tilde H_n\tilde F_n]$ est **trivial** car $\tilde F_n$ est une somme de deltas : $\tilde H_n$ n'est évalué qu'en deux points.
 > **Exponentielle propre.** Pour tout multiplicateur $m$ : $T_me^{i\Omega t}=\mathcal F^{-1}\big[m\,\beta^{-1}\delta_{\Omega/\sigma}\big]=m(\Omega/\sigma)\,e^{i\Omega t}$. **Les exponentielles complexes sont les fonctions propres de tous les opérateurs de convolution**, de valeur propre le symbole évalué en la fréquence. Avec $m=\tilde H_n$ :
 > $$\mathcal F^{-1}\tilde H_n\mathcal F\big[\underline F_{n,\Omega_0}e^{i\Omega_0t}\big]=\tilde H_n(\Omega_0/\sigma)\,\underline F_{n,\Omega_0}e^{i\Omega_0t}.$$
+> 
 > Comme $\mathcal F^{-1}\tilde H_n\mathcal F$ commute avec $\Re$ (théorème 6) :
 > $$\boxed{\mathcal F^{-1}\tilde H_n\mathcal F\big[\Re\,\underline F_n\big]=\Re\Big(\tilde H_n(\Omega_0/\sigma)\,\underline F_n\Big)}$$
+> 
 > C'est l'identité annoncée : **passer par les complexes, c'est exploiter que l'opérateur $L_n^{-1}$ est une convolution** (diagonale sur les exponentielles) **et qu'il est réel** (il commute avec $\Re$).
 
 ### 8.4 Fourier pour un oscillateur seul (rappel avec $\hat x(\omega)=\int x(t)e^{-i\omega t}dt$)
