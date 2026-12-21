@@ -73,16 +73,16 @@ Ce qu'on peut démontrer est plus faible, et c'est l'objet des sections 3 et 4 :
 
 La séparation de variables ne dit donc pas « toute solution est un produit », mais « les produits qui conviennent engendrent toutes les solutions ». C'est le **théorème spectral** qui le garantit.
 
-### 2.2 Ta piste : la commutation
+### 2.2 Ma piste : la commutation
 
-> [!question]- Ta réflexion de départ : $[\square,\partial_\mu]=0$
+> [!question]- Ma réflexion de départ : $[\square,\partial_\mu]=0$
 > *« Quand je vois $\square\doteq\partial_\mu\partial^\mu$ j'ai envie de commencer par dire que $[\square,\partial_\mu]=0$, et même pour tous polynômes $P$ et $Q$, $[P(\partial),Q(\partial)]=0$. On cherche le noyau $\operatorname{Ker}\square$. De la commutation on peut juste déduire que $\partial_\mu(\operatorname{Ker}\square)\subseteq\operatorname{Ker}\square$, et que chaque espace propre de $\partial_\mu$ est stable par $\square$. Mauvaise piste ? »*
 >
 > **Ce qui est exact.** Les dérivées partielles commutent (Schwarz), donc $[P(\partial),Q(\partial)]=0$. Si $\square u=0$ alors $\square(\partial_\mu u)=\partial_\mu\square u=0$ : le noyau est stable par $\partial_\mu$. Et si $\partial_\mu u=\lambda u$ alors $\partial_\mu(\square u)=\square\partial_\mu u=\lambda\square u$ : les espaces propres de $\partial_\mu$ sont stables par $\square$.
 >
 > **Pourquoi ça ne suffit pas, et pourquoi ce n'est pourtant pas une mauvaise piste.**
 > 1. **Stable n'est pas décomposé.** Une stabilité ne donne que des sous-espaces invariants. Pour décomposer une solution quelconque il faut une famille **complète** de vecteurs propres communs, c'est-à-dire un cadre où la diagonalisation a un sens.
-> 2. **Sans bords, ta piste est exactement la bonne.** Sur $\mathbb R^{1+1}$, $\partial_t$ et $\partial_x$ sont les générateurs des translations, ils commutent, leurs vecteurs propres communs sont les ondes planes $e^{i(kx-\omega t)}$, et $\square e^{i(kx-\omega t)}=(k^2-\omega^2/c^2)\,e^{i(kx-\omega t)}$. La transformée de Fourier réalise cette diagonalisation (section 8) : $\operatorname{Ker}\square$ est engendré par les ondes planes du cône $\omega=\pm ck$.
+> 2. **Sans bords, ma piste est exactement la bonne.** Sur $\mathbb R^{1+1}$, $\partial_t$ et $\partial_x$ sont les générateurs des translations, ils commutent, leurs vecteurs propres communs sont les ondes planes $e^{i(kx-\omega t)}$, et $\square e^{i(kx-\omega t)}=(k^2-\omega^2/c^2)\,e^{i(kx-\omega t)}$. La transformée de Fourier réalise cette diagonalisation (section 8) : $\operatorname{Ker}\square$ est engendré par les ondes planes du cône $\omega=\pm ck$.
 > 3. **Avec des bords, la symétrie par translation est brisée.** Les fonctions propres de $\partial_x$ sont les $e^{\lambda x}$, qui ne s'annulent jamais : aucune ne vérifie $u(0)=u(L)=0$. Plus généralement $\partial_x$ n'envoie pas les fonctions qui s'annulent aux deux bords dans elles-mêmes (il transforme $\sin$ en $\cos$). L'opérateur à utiliser est $B=-\partial_x^2$ **muni de son domaine de Dirichlet** : il respecte les conditions aux limites et commute avec $\partial_t^2$.
 
 ### 2.3 Pourquoi $\partial_x^2$ et pas $\partial_x$ : parité
@@ -199,7 +199,7 @@ $$\boxed{q_n''+\omega_n^2q_n=0,\qquad\omega_n=ck_n=\frac{n\pi c}L.}\qquad\blacks
 
 > [!info]- Où est la commutation ?
 > Soit $P_nu=\langle e_n,u\rangle e_n$ le projecteur spectral de $B$. Le calcul ci-dessus se lit : $P_n$ commute avec $A=\partial_t^2+c^2B$, car $\langle e_n,Bu\rangle=\langle Be_n,u\rangle=\lambda_n\langle e_n,u\rangle$ (c'est exactement l'auto-adjonction). Donc $Au=0\iff A(P_nu)=0$ pour tout $n$ : l'EDP se **découple** en une infinité d'EDO.
-> C'est la bonne version de ta piste : ce n'est pas $\partial_x$ qui commute **et** respecte les bords, c'est $B=-\partial_x^2$ avec son domaine ; et ce sont ses projecteurs spectraux qui diagonalisent le problème.
+> C'est la bonne version de ma piste : ce n'est pas $\partial_x$ qui commute **et** respecte les bords, c'est $B=-\partial_x^2$ avec son domaine ; et ce sont ses projecteurs spectraux qui diagonalisent le problème.
 
 > [!info]- Conditions initiales : elles fixent les coefficients, pas la base
 > La solution générale de $q_n''+\omega_n^2q_n=0$ est $q_n(t)=A_n\cos\omega_nt+B_n\sin\omega_nt$ ($A_n,B_n\in\mathbb C$). Avec $u(0,\cdot)=u_0$ et $\partial_tu(0,\cdot)=u_1$ :
@@ -211,6 +211,7 @@ $$\boxed{q_n''+\omega_n^2q_n=0,\qquad\omega_n=ck_n=\frac{n\pi c}L.}\qquad\blacks
 > [!example]- Exemple : on écarte la corde suivant une parabole et on la lâche
 > $u_0(x)=h\,\frac{4x(L-x)}{L^2}$, $u_1=0$. Alors $a_n=\langle e_n,u_0\rangle=\sqrt{\tfrac2L}\int_0^Lh\frac{4x(L-x)}{L^2}\sin\frac{n\pi x}L\,dx$. Avec $\int_0^Lx(L-x)\sin\frac{n\pi x}L\,dx=\frac{2L^3\,(1-(-1)^n)}{(n\pi)^3}$ :
 > $$a_n=\frac{8\sqrt{2L}\,h}{n^3\pi^3}\big(1-(-1)^n\big),\qquad u(t,x)=\sum_{n\ge1}a_n\cos\Big(\frac{n\pi c}Lt\Big)\sqrt{\frac2L}\sin\Big(\frac{n\pi x}L\Big).$$
+> 
 > Les modes pairs ne sont pas excités (la parabole est symétrique par rapport au milieu de la corde, comme les modes impairs). Les coefficients décroissent en $1/n^3$ : la série converge très vite. *(Vérifié numériquement pour $n=1,2,3$.)*
 
 ### 4.2 Ce que « $g(t)f(x)$ » fait vraiment
@@ -233,6 +234,7 @@ Dans l'expérience, un vibreur agite l'extrémité $x=0$ : $u(t,0)=a\cos\Omega_0
 > [!question]- Pourquoi poser $v=u-a\cos(\Omega_0t)\,(1-x/L)$ ?
 > C'est une astuce essentielle : **transformer des conditions aux limites non homogènes en conditions homogènes.** Pour utiliser la base des sinus, la fonction développée doit s'annuler aux deux extrémités. On construit donc une fonction auxiliaire (un *relèvement*)
 > $$w(t,x)=a\cos(\Omega_0t)\Big(1-\frac xL\Big),\qquad w(t,0)=a\cos\Omega_0t\ (=u(t,0)),\quad w(t,L)=0\ (=u(t,L)).$$
+> 
 > On pose $v=u-w$ ; alors $v(t,0)=v(t,L)=0$.
 > **Pourquoi affine en $x$ ?** C'est le choix le plus simple (une droite qui relie les deux déplacements imposés) et il a l'avantage $\partial_x^2w=0$. Le choix **n'est pas unique** : toute $w$ vérifiant les mêmes bords convient ; la solution $u=v+w$ est la même, seule la décomposition change.
 > **À retenir :** la transformation $u\mapsto v$ ne sert pas à séparer les variables $t$ et $x$. Elle sert à **homogénéiser** les conditions aux limites. C'est ensuite le théorème spectral qui découple l'EDP.
@@ -256,6 +258,7 @@ $$\boxed{q_n''+2\gamma q_n'+\omega_n^2q_n=F_n(t),\qquad F_n(t)=a\,\big(\Omega_0^
 
 > [!info]- Calcul détaillé de $I_n$
 > $$I_n=\sqrt{\frac2L}\Big[\int_0^L\sin(k_nx)\,dx-\frac1L\int_0^Lx\sin(k_nx)\,dx\Big].$$
+> 
 > Première intégrale : $\int_0^L\sin(k_nx)dx=\dfrac{1-\cos(k_nL)}{k_n}$.
 > Seconde (par parties) : $\int_0^Lx\sin(k_nx)dx=\Big[-\dfrac{x\cos k_nx}{k_n}\Big]_0^L+\dfrac1{k_n}\int_0^L\cos(k_nx)dx=-\dfrac{L\cos(k_nL)}{k_n}+\dfrac{\sin(k_nL)}{k_n^2}$.
 > Or $k_nL=n\pi$, donc $\cos(k_nL)=(-1)^n$ et $\sin(k_nL)=0$ :
@@ -304,10 +307,10 @@ Autrement dit **les exponentielles sont des vecteurs propres de $L_n$**.
 > - Racines complexes conjuguées : les solutions complexes $e^{r_\pm t}$ ont pour parties réelle et imaginaire $e^{-\gamma t}\cos\Omega_{n,d}t$ et $\pm e^{-\gamma t}\sin\Omega_{n,d}t$ (c'est exactement le principe « $L_n$ réel donc $L_n\Re=\Re L_n$ », section 6.3). Et $e^{-\gamma t}(C_1\cos+C_2\sin)=e^{-\gamma t}\big[\tfrac{C_1-iC_2}2e^{i\Omega t}+\tfrac{C_1+iC_2}2e^{-i\Omega t}\big]$.
 > - Comme $\omega_n=n\pi c/L\to\infty$, **seuls un nombre fini de modes** ne sont pas sous-amortis : pour tout $n>\gamma L/(\pi c)$, on est dans le régime sous-amorti.
 
-> [!question]- Ta piste : les fonctions propres de $L_n$ (corrigée)
+> [!question]- Ma piste : les fonctions propres de $L_n$ (corrigée)
 > *« On cherche les fonctions propres de $L_n$ : $L_nf=\lambda f$, soit $f''+2\gamma f'+(\omega_n^2-\lambda)f=0$... »* L'équation caractéristique est $r^2+2\gamma r+(\omega_n^2-\lambda)=0$, de discriminant $\Delta=4\big(\gamma^2-\omega_n^2+\lambda\big)=4\gamma^2\big(1-\frac{\omega_n^2}{\gamma^2}+\frac\lambda{\gamma^2}\big)$. On retrouve les trois cas selon le signe de $\Delta$ (avec $\omega^2:=\omega_n^2-\lambda-\gamma^2$ pour $\Delta<0$) : c'est le tableau ci-dessus avec $\omega_n^2$ remplacé par $\omega_n^2-\lambda$. Pour $\lambda=0$ on retrouve exactement l'équation homogène $L_nf=0$.
 > **Ce qu'il faut en retenir.** $L_n$ n'est pas auto-adjoint (à cause du terme en $\gamma\frac d{dt}$), et sur $\mathbb R$ ses « vecteurs propres » sont **toutes** les exponentielles $e^{rt}$ avec la valeur propre $p(r)$, ce qui est la propriété de tout opérateur commutant avec les translations. Une solution de $L_nq=F_n$ s'obtient alors par un **translaté** de $\ker L_n$ par une solution particulière : $q=q_p+q_h$.
-> *(Dans ta version il y avait deux coquilles : `lambda` sans barre oblique, et `e{i\omega t}` sans `^`.)*
+> *(Dans ma version brouillonne [[Corde de Melde]] il y avait deux coquilles : `lambda` sans barre oblique, et `e{i\omega t}` sans `^`.)*
 
 ### 6.2 Première approche : chercher $q_p$ sans nombres complexes
 
@@ -332,6 +335,7 @@ $$q=\Re\big(z\,e^{i\Omega_0t}\big).$$
 > [!info]- L'illustration classique : le couplage réel disparaît
 > Dans le monde réel : $\frac d{dx}\cos x=-\sin x$ et $\frac d{dx}\sin x=\cos x$ ; la dérivation **couple** les deux fonctions :
 > $$\frac d{dx}\begin{pmatrix}\cos x\\\sin x\end{pmatrix}=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\begin{pmatrix}\cos x\\\sin x\end{pmatrix}.$$
+> 
 > Dans le monde complexe, avec $e^{ix}=\cos x+i\sin x$ : $\frac d{dx}e^{ix}=i\,e^{ix}$, un simple facteur. De même, la transformée de Fourier envoie $f^{(q)}$ sur $(i\sigma\xi)^q\tilde f$ : un opérateur différentiel devient une multiplication.
 >
 > | Monde réel | Monde complexe |
@@ -519,7 +523,7 @@ Pour $\alpha\in\mathbb R$ ($\eta=\overline\alpha/\alpha=1$), la première identi
 > - Les relations avec $\pm i$ dans le cas impair sont **les tiennes**, et elles sont correctes.
 > - L'identité $C\mathcal F=\Pi\mathcal FC$ (valable pour $\alpha\in\mathbb R$) exprime l'**hermiticité**, pas la commutation.
 
-> [!info]- Que dire de $\Re\circ\mathcal F$ et $\Im\circ\mathcal F$ « quand ils commutent » ? (ta question de départ)
+> [!info]- Que dire de $\Re\circ\mathcal F$ et $\Im\circ\mathcal F$ « quand ils commutent » ? (ma question de départ)
 > Posons $A=\Re\circ\mathcal F$, $B=\Im\circ\mathcal F$ (applications $\mathbb R$-linéaires à valeurs **réelles**, mais pas $\mathbb C$-linéaires). On a $\mathcal Ff=Af+iBf$, et en appliquant deux fois, comme $Af$, $Bf$ sont réelles :
 > $\mathcal F^2f=(A^2-B^2)f+i(AB+BA)f$. Avec $\mathcal F^2=a\Pi$, $a=\alpha/\beta\in\mathbb R$ :
 > $$A^2-B^2=a\,\Pi\Re,\qquad AB+BA=a\,\Pi\Im .$$
@@ -560,7 +564,7 @@ Pour $\alpha\in\mathbb R$ ($\eta=\overline\alpha/\alpha=1$), la première identi
 > Justifications : $\int e^{-iyx}dx=2\pi\delta(y)$ et $\delta(ax)=\delta(x)/|a|$ donnent $\mathcal F\mathbf 1=\alpha\frac{2\pi}\sigma\delta=\beta^{-1}\delta$ (car $\frac{2\pi\alpha}{\sigma}=\frac1\beta$). La modulation donne le troisième. Pour $\mathcal F[e^{-a|x|}]$ : $\int e^{-a|s|}e^{-i\sigma xs}ds=\frac{2a}{a^2+\sigma^2x^2}$. Pour sgn : $\int\operatorname{sgn}(s)e^{-i\sigma xs}ds=-2i\int_0^\infty\sin(\sigma xs)ds=-\frac{2i}{\sigma}\operatorname{PV}\frac1x$.
 >
 > **L'exponentielle $x\mapsto e^{i\Omega x}$.** Directement : $\mathcal F[e^{i\Omega\,\cdot}]=\alpha\int e^{i\Omega s-i\sigma xs}ds=\beta^{-1}\delta\big(x-\Omega/\sigma\big)=\beta^{-1}\tau_{\Omega/\sigma}\delta$.
-> *Version opératorielle (ta méthode, conservée) :* $x\mapsto e^{ix}=\mathrm D_{\sigma a}m_a\mathbf 1$ pour tout $a\neq0$ (car $m_a\mathbf1=e^{i\sigma ax}$ et $\mathrm D_\lambda$ remplace $x$ par $x/\lambda$). Alors $\mathcal F[\mathrm D_{\sigma a}m_a\mathbf1]=|\sigma a|\,\mathrm D_{1/(\sigma a)}\tau_a\mathcal F[\mathbf1]=\frac{|\sigma a|}\beta\mathrm D_{1/(\sigma a)}\tau_a\delta$, et comme $\mathrm D_\lambda\delta_a=|\lambda|\delta_{a\lambda}$, on a $\mathrm D_{1/(\sigma a)}\tau_a\delta=\frac1{|\sigma a|}\tau_{1/\sigma}\delta$, d'où $\mathcal F[e^{i\,\cdot}]=\beta^{-1}\tau_{1/\sigma}\delta$ (indépendant de $a$ : cohérent). De même $\mathcal F[e^{-i\,\cdot}]=\beta^{-1}\tau_{-1/\sigma}\delta=\beta^{-1}\Pi\tau_{1/\sigma}\delta$.
+> *Version opératorielle (ma méthode, conservée) :* $x\mapsto e^{ix}=\mathrm D_{\sigma a}m_a\mathbf 1$ pour tout $a\neq0$ (car $m_a\mathbf1=e^{i\sigma ax}$ et $\mathrm D_\lambda$ remplace $x$ par $x/\lambda$). Alors $\mathcal F[\mathrm D_{\sigma a}m_a\mathbf1]=|\sigma a|\,\mathrm D_{1/(\sigma a)}\tau_a\mathcal F[\mathbf1]=\frac{|\sigma a|}\beta\mathrm D_{1/(\sigma a)}\tau_a\delta$, et comme $\mathrm D_\lambda\delta_a=|\lambda|\delta_{a\lambda}$, on a $\mathrm D_{1/(\sigma a)}\tau_a\delta=\frac1{|\sigma a|}\tau_{1/\sigma}\delta$, d'où $\mathcal F[e^{i\,\cdot}]=\beta^{-1}\tau_{1/\sigma}\delta$ (indépendant de $a$ : cohérent). De même $\mathcal F[e^{-i\,\cdot}]=\beta^{-1}\tau_{-1/\sigma}\delta=\beta^{-1}\Pi\tau_{1/\sigma}\delta$.
 >
 > **Cosinus et sinus.** Par Euler :
 > $$2\beta\,\mathcal F[\cos]=(\tau_{1/\sigma}+\tau_{-1/\sigma})\delta,\qquad2i\beta\,\mathcal F[\sin]=(\tau_{1/\sigma}-\tau_{-1/\sigma})\delta,$$
@@ -606,7 +610,7 @@ c'est-à-dire que $L_nq=F_n$ équivaut à $\big(\omega_n^2-\sigma^2\xi^2+2i\gamm
 > **Interprétation.** Les solutions de l'équation homogène $e^{-\gamma t}(\dots)$ **ne sont pas tempérées** : elles explosent quand $t\to-\infty$. La contrainte « être dans $\mathcal S'$ » sélectionne donc **l'unique solution qui reste bornée dans le passé**, c'est-à-dire le **régime permanent**. Pour $\gamma=0$, le symbole s'annule en $\xi=\pm\omega_n/\sigma$ : on perd l'unicité (et l'inversibilité), ce qui est la **résonance**.
 
 > [!info]- L'opérateur de ton cadre : $\mathcal L_n^{-1}=\mathcal F^{-1}\tilde{\mathcal H}_n\mathcal F$ commute avec $\Re$ et $\Im$
-> Avec ta notation $\tilde{\mathcal H}_n[f](\xi)=\tilde H_n(\xi)f(\xi)$ : $\mathcal F\mathcal L_n=\tilde{\mathcal H}_n^{-1}\mathcal F$, donc $\mathcal L_n^{-1}=\mathcal F^{-1}\tilde{\mathcal H}_n\mathcal F$. Comme $L_n$ est à coefficients réels, $L_nC=CL_n$ et donc $L_n^{-1}C=CL_n^{-1}$, d'où $\Re L_n^{\pm1}=L_n^{\pm1}\Re$ et $\Im L_n^{\pm1}=L_n^{\pm1}\Im$. Côté Fourier, c'est exactement le **théorème 6** : $\tilde H_n(-\xi)=\overline{\tilde H_n(\xi)}$ car $\omega_n^2-\sigma^2\xi^2-2i\gamma\sigma\xi$ est le conjugué de $\omega_n^2-\sigma^2\xi^2+2i\gamma\sigma\xi$. La symétrie hermitienne du symbole $\iff$ l'opérateur $L_n^{-1}$ préserve la réalité.
+> Avec ma notation $\tilde{\mathcal H}_n[f](\xi)=\tilde H_n(\xi)f(\xi)$ : $\mathcal F\mathcal L_n=\tilde{\mathcal H}_n^{-1}\mathcal F$, donc $\mathcal L_n^{-1}=\mathcal F^{-1}\tilde{\mathcal H}_n\mathcal F$. Comme $L_n$ est à coefficients réels, $L_nC=CL_n$ et donc $L_n^{-1}C=CL_n^{-1}$, d'où $\Re L_n^{\pm1}=L_n^{\pm1}\Re$ et $\Im L_n^{\pm1}=L_n^{\pm1}\Im$. Côté Fourier, c'est exactement le **théorème 6** : $\tilde H_n(-\xi)=\overline{\tilde H_n(\xi)}$ car $\omega_n^2-\sigma^2\xi^2-2i\gamma\sigma\xi$ est le conjugué de $\omega_n^2-\sigma^2\xi^2+2i\gamma\sigma\xi$. La symétrie hermitienne du symbole $\iff$ l'opérateur $L_n^{-1}$ préserve la réalité.
 
 ### 8.2 Transformée du second membre
 
@@ -627,7 +631,7 @@ On retrouve **exactement** le théorème 4, et $\beta$ disparaît (c'est le rôl
 > Dans les notes la même ligne s'écrivait avec $(\Omega_0-2i\gamma)\,e^{-i\Omega_0x}$ au-dessus de $\omega_n^2+2i\gamma\Omega_0-\Omega_0^2$, et $(\Omega_0+2i\gamma)\,e^{+i\Omega_0x}$ au-dessus de $\omega_n^2-2i\gamma\Omega_0-\Omega_0^2$. Les signes des exponentielles étaient **échangés** : le delta en $\xi=+\Omega_0/\sigma$ est affecté de $(\Omega_0-2i\gamma)$ **et** donne $e^{+i\sigma t\xi}=e^{+i\Omega_0t}$, avec le dénominateur évalué en $\sigma\xi=+\Omega_0$ soit $+2i\gamma\Omega_0$. (Et la variable de la solution est $t$, non $x$.)
 
 > [!info]- Deux autres lectures du même résultat
-> **Convolution (ta remarque).** $q_n=\mathcal F^{-1}[\tilde H_n\tilde F_n]=\alpha\,\mathcal F^{-1}[\tilde H_n]\star\mathcal F^{-1}[\tilde F_n]=G\star F_n$. Calculer $\mathcal F^{-1}[\tilde H_n]$ puis convoluer est possible mais compliqué ; calculer directement $\mathcal F^{-1}[\tilde H_n\tilde F_n]$ est **trivial** car $\tilde F_n$ est une somme de deltas : $\tilde H_n$ n'est évalué qu'en deux points.
+> **Convolution (ma remarque).** $q_n=\mathcal F^{-1}[\tilde H_n\tilde F_n]=\alpha\,\mathcal F^{-1}[\tilde H_n]\star\mathcal F^{-1}[\tilde F_n]=G\star F_n$. Calculer $\mathcal F^{-1}[\tilde H_n]$ puis convoluer est possible mais compliqué ; calculer directement $\mathcal F^{-1}[\tilde H_n\tilde F_n]$ est **trivial** car $\tilde F_n$ est une somme de deltas : $\tilde H_n$ n'est évalué qu'en deux points.
 > **Exponentielle propre.** Pour tout multiplicateur $m$ : $T_me^{i\Omega t}=\mathcal F^{-1}\big[m\,\beta^{-1}\delta_{\Omega/\sigma}\big]=m(\Omega/\sigma)\,e^{i\Omega t}$. **Les exponentielles complexes sont les fonctions propres de tous les opérateurs de convolution**, de valeur propre le symbole évalué en la fréquence. Avec $m=\tilde H_n$ :
 > $$\mathcal F^{-1}\tilde H_n\mathcal F\big[\underline F_{n,\Omega_0}e^{i\Omega_0t}\big]=\tilde H_n(\Omega_0/\sigma)\,\underline F_{n,\Omega_0}e^{i\Omega_0t}.$$
 > Comme $\mathcal F^{-1}\tilde H_n\mathcal F$ commute avec $\Re$ (théorème 6) :
@@ -657,7 +661,7 @@ Dans la convention $\alpha=1$, $\sigma=1$ : $\widehat{x'}=i\omega\hat x$, et l'�
 
 Sur tout l'espace, une transformée de Fourier en $(t,\vec x)$ change $\square u=0$ en
 $$\big(|\vec k|^2-\omega^2/c^2\big)\hat u=0,$$
-donc $\hat u$ est portée par le cône $\omega=\pm c|\vec k|$ : la solution est une **superposition continue d'ondes planes**. La somme discrète de la corde devient une intégrale. C'est le cadre de ta piste initiale (section 2.2) : ici les vecteurs propres communs de $\partial_t,\partial_x$ existent et forment un « continu ».
+donc $\hat u$ est portée par le cône $\omega=\pm c|\vec k|$ : la solution est une **superposition continue d'ondes planes**. La somme discrète de la corde devient une intégrale. C'est le cadre de ma piste initiale (section 2.2) : ici les vecteurs propres communs de $\partial_t,\partial_x$ existent et forment un « continu ».
 
 ### 9.3 Quand « chercher des solutions séparées » fonctionne-t-il ?
 
