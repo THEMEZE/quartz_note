@@ -261,10 +261,20 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
-  - source:
-      name: quartz-themes
-      repo: "https://github.com/saberzero1/quartz-themes.git"
-      subdir: plugin
+  # - source:
+  #     name: quartz-themes
+  #     repo: "https://github.com/saberzero1/quartz-themes.git"
+  #     subdir: plugin
+  #   enabled: true
+  #   options:
+  #     theme: tokyo-night
+  #     mode: both
+  - source: "@quartz-themes/core"
+    enabled: true
+    options:
+      theme: tokyo-night
+      mode: both
+  - source: github:quartz-themes/core
     enabled: true
     options:
       theme: tokyo-night

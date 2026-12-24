@@ -30,6 +30,11 @@ async function main() {
     parsePluginSource(plugin.source),
   )
 
+  console.log("Plugins à installer :")
+  specs.forEach((spec: any, index: number) => {
+    console.log(`${index + 1}.`, spec)
+  })
+
   const installed = await installPlugins(specs, { verbose: true })
 
   if (installed.size !== specs.length) {
