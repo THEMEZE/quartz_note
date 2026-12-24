@@ -4,13 +4,13 @@ tags:
   - cours
 ---
 
-[[physique/agregation-physique/index|⬅ Préparation Agrégation de Physique]]
+[[Aggregation Physique-Chimie/index|⬅ Préparation Agrégation de Physique]]
 
 *Leçon d'agrégation (exemple / gabarit à compléter)*
 
 <a href="/pdfs/agregation_physique_lecon_oscillateurs.pdf" target="_blank" rel="noopener">📄 PDF</a>
 
-**Sujets :** [[physique/IPSA/ipsa-physique-ondes|Ondes mécaniques]]
+**Sujets :** [[physique/agregation-physique|Agrégation de physique]] · [[physique/IPSA/ipsa-physique-ondes|Ondes mécaniques]]
 
 ## 1. Introduction, motivation, plan
 
