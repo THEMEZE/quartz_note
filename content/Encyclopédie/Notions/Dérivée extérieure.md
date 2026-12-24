@@ -1,9 +1,9 @@
 ---
-title: "Dérivée extérieure"
+title: Dérivée extérieure
 type: notion
-domaine: "Fondements mathématiques"
+domaine: Fondements mathématiques
 niveau: 3
-niveau_label: "Master 1"
+niveau_label: Master 1
 status: partiel
 generated: true
 prerequisites:
@@ -11,7 +11,7 @@ prerequisites:
 related:
   - "[[Théories de jauge]]"
 sources:
-  - "[[Frameworks/Quelques Notation pour théorie de jauge|Quelques Notation pour théorie de jauge]]"
+  - "[[content/Unified Science Fondamentale/Quelques Notation pour théorie de jauge|Quelques Notation pour théorie de jauge]]"
 paths:
   - "[[Parcours F]]"
 tags:
@@ -30,7 +30,7 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Frameworks/Quelques Notation pour théorie de jauge|Quelques Notation pour théorie de jauge]]
+- [[content/Unified Science Fondamentale/Quelques Notation pour théorie de jauge|Quelques Notation pour théorie de jauge]]
 
 ## Définition
 

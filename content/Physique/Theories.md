@@ -5,10 +5,10 @@ tags:
 cssclasses:
 ---
 
-[[Théorie de jauge]]
+[[content/Unified Science Fondamentale/Théorie de jauge]]
 [[Mécanique quantique]]
 [[Théorie quantique des champs]]
 [[Relativité générale]]
-[[Supergravité]]
+[[content/Unified Science Fondamentale/Supergravité]]
 [[Théorie des cordes]]
 [[Théorie M]]

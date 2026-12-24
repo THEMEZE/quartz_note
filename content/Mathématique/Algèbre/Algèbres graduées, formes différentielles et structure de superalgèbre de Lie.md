@@ -2203,7 +2203,7 @@ ou $E^\bullet$ et $(E^\bullet)'$ peuvent etre différent algèbres graduée (mê
 >
 
 
-(cf [[Supergravité]] [[Théorie de jauge]] )
+(cf [[content/Unified Science Fondamentale/Supergravité]] [[content/Unified Science Fondamentale/Théorie de jauge]] )
 
 
 

@@ -19,7 +19,7 @@ title: Algèbre
 - ●●●●○ [[Super-algèbre de Lie|Super-algèbre de Lie]] — * .*
 - ●●●○○ [[Algèbres graduées, formes différentielles et structure de superalgèbre de Lie|Algèbres graduées, formes différentielles et structure de superalgèbre de Lie]] — * .*
 - ●●●○○ [[Supersymétrie]] — * .*
-- ●●●○○ [[Supergravité]] — * .*
+- ●●●○○ [[content/Unified Science Fondamentale/Supergravité]] — * .*
 - ●●●○○ [[Théorie M]] — * .*
 - ●●○○○ [[Forme-différentielle|Forme-différentielle]] — * .*
 

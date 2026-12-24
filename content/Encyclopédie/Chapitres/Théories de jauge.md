@@ -1,9 +1,9 @@
 ---
-title: "Théories de jauge"
+title: Théories de jauge
 type: chapitre
-domaine: "Théories des champs"
+domaine: Théories des champs
 niveau: 4
-niveau_label: "Master 2"
+niveau_label: Master 2
 status: partiel
 generated: true
 prerequisites:
@@ -13,9 +13,9 @@ prerequisites:
 related:
   - "[[Fibré principal]]"
 sources:
-  - "[[Frameworks/Théorie de jauge|Théorie de jauge]]"
-  - "[[Frameworks/Quelques Notation pour théorie de jauge|Quelques Notation pour théorie de jauge]]"
-  - "[[Frameworks/Théorie de jauge en électromagnétisme et Yang–Mills|Théorie de jauge en électromagnétisme et Yang–Mills]]"
+  - "[[content/Unified Science Fondamentale/Théorie de jauge|Théorie de jauge]]"
+  - "[[content/Unified Science Fondamentale/Quelques Notation pour théorie de jauge|Quelques Notation pour théorie de jauge]]"
+  - "[[content/Unified Science Fondamentale/Théorie de jauge en électromagnétisme et Yang–Mills|Théorie de jauge en électromagnétisme et Yang–Mills]]"
 paths:
   - "[[Parcours F]]"
   - "[[Parcours G]]"
@@ -37,9 +37,9 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Frameworks/Théorie de jauge|Théorie de jauge]]
-- [[Frameworks/Quelques Notation pour théorie de jauge|Quelques Notation pour théorie de jauge]]
-- [[Frameworks/Théorie de jauge en électromagnétisme et Yang–Mills|Théorie de jauge en électromagnétisme et Yang–Mills]]
+- [[content/Unified Science Fondamentale/Théorie de jauge|Théorie de jauge]]
+- [[content/Unified Science Fondamentale/Quelques Notation pour théorie de jauge|Quelques Notation pour théorie de jauge]]
+- [[content/Unified Science Fondamentale/Théorie de jauge en électromagnétisme et Yang–Mills|Théorie de jauge en électromagnétisme et Yang–Mills]]
 
 ## Plan type (à adapter)
 

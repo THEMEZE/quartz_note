@@ -1,9 +1,9 @@
 ---
-title: "Courbure"
+title: Courbure
 type: notion
-domaine: "Fondements mathématiques"
+domaine: Fondements mathématiques
 niveau: 4
-niveau_label: "Master 2"
+niveau_label: Master 2
 status: partiel
 generated: true
 prerequisites:
@@ -11,7 +11,7 @@ prerequisites:
 related:
   - "[[Équations d'Einstein]]"
 sources:
-  - "[[Frameworks/ChatGPT-Connexion et courbure|ChatGPT-Connexion et courbure]]"
+  - "[[content/Unified Science Fondamentale/ChatGPT-Connexion et courbure|ChatGPT-Connexion et courbure]]"
 paths:
   - "[[Parcours E]]"
   - "[[Parcours F]]"
@@ -31,7 +31,7 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Frameworks/ChatGPT-Connexion et courbure|ChatGPT-Connexion et courbure]]
+- [[content/Unified Science Fondamentale/ChatGPT-Connexion et courbure|ChatGPT-Connexion et courbure]]
 
 ## Définition
 

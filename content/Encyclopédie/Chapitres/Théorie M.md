@@ -1,9 +1,9 @@
 ---
-title: "Théorie M"
+title: Théorie M
 type: chapitre
-domaine: "Physique théorique avancée"
+domaine: Physique théorique avancée
 niveau: 5
-niveau_label: "Doctorat"
+niveau_label: Doctorat
 status: partiel
 generated: true
 prerequisites:
@@ -11,7 +11,7 @@ prerequisites:
   - "[[Supergravité (fiche)|Supergravité]]"
 related: []
 sources:
-  - "[[Frameworks/ChatGPT-Supersymétrie et théorie M|ChatGPT-Supersymétrie et théorie M]]"
+  - "[[content/Unified Science Fondamentale/ChatGPT-Supersymétrie et théorie M|ChatGPT-Supersymétrie et théorie M]]"
 paths:
   - "[[Parcours F]]"
 tags:
@@ -31,7 +31,7 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Frameworks/ChatGPT-Supersymétrie et théorie M|ChatGPT-Supersymétrie et théorie M]]
+- [[content/Unified Science Fondamentale/ChatGPT-Supersymétrie et théorie M|ChatGPT-Supersymétrie et théorie M]]
 
 ## Plan type (à adapter)
 

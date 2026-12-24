@@ -1,9 +1,9 @@
 ---
-title: "Équations d'Einstein"
+title: Équations d'Einstein
 type: chapitre
-domaine: "Relativité et gravitation"
+domaine: Relativité et gravitation
 niveau: 4
-niveau_label: "Master 2"
+niveau_label: Master 2
 status: partiel
 generated: true
 prerequisites:
@@ -11,7 +11,7 @@ prerequisites:
 related:
   - "[[Courbure]]"
 sources:
-  - "[[Frameworks/ChatGPT-Tenseur de Fermi et Einstein|ChatGPT-Tenseur de Fermi et Einstein]]"
+  - "[[content/Unified Science Fondamentale/ChatGPT-Tenseur de Fermi et Einstein|ChatGPT-Tenseur de Fermi et Einstein]]"
 paths:
   - "[[Parcours E]]"
 tags:
@@ -30,7 +30,7 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Frameworks/ChatGPT-Tenseur de Fermi et Einstein|ChatGPT-Tenseur de Fermi et Einstein]]
+- [[content/Unified Science Fondamentale/ChatGPT-Tenseur de Fermi et Einstein|ChatGPT-Tenseur de Fermi et Einstein]]
 
 ## Plan type (à adapter)
 

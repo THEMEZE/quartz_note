@@ -13,7 +13,7 @@ tags:
 [[Cohomologie]]
 [[Connexions]]
 
-# [[Frameworks]]
+# [[content/Unified Science Fondamentale/Frameworks]]
 
 # [[Algèbre (brouillon)]]
 [[Algèbre linéaire]]

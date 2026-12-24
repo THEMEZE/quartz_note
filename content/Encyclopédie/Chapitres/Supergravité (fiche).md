@@ -1,9 +1,9 @@
 ---
-title: "Supergravité"
+title: Supergravité
 type: chapitre
-domaine: "Physique théorique avancée"
+domaine: Physique théorique avancée
 niveau: 5
-niveau_label: "Doctorat"
+niveau_label: Doctorat
 status: partiel
 generated: true
 prerequisites:
@@ -13,8 +13,8 @@ prerequisites:
 related:
   - "[[Super-algèbre de Lie (fiche)|Super-algèbre de Lie]]"
 sources:
-  - "[[Frameworks/Supergravité|Supergravité]]"
-  - "[[Frameworks/ChatGPT-Super-connexion en supergravité|ChatGPT-Super-connexion en supergravité]]"
+  - "[[content/Unified Science Fondamentale/Supergravité|Supergravité]]"
+  - "[[content/Unified Science Fondamentale/ChatGPT-Super-connexion en supergravité|ChatGPT-Super-connexion en supergravité]]"
 paths:
   - "[[Parcours F]]"
   - "[[Parcours G]]"
@@ -36,10 +36,10 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Frameworks/Supergravité|Supergravité]]
-- [[Frameworks/ChatGPT-Super-connexion en supergravité|ChatGPT-Super-connexion en supergravité]]
+- [[content/Unified Science Fondamentale/Supergravité|Supergravité]]
+- [[content/Unified Science Fondamentale/ChatGPT-Super-connexion en supergravité|ChatGPT-Super-connexion en supergravité]]
 
-> [!note] Note de référence existante : [[Supergravité]]
+> [!note] Note de référence existante : [[content/Unified Science Fondamentale/Supergravité]]
 
 ## Plan type (à adapter)
 
