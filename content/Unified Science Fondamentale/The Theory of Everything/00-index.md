@@ -24,6 +24,7 @@ tags: [Science, index]
 ## Symétries
 - [[13-noether|Théorème de Noether]]
 - [[14-poincare-spins|Poincaré, représentations et spins]]
+- [[19-equation-de-dirac|L’équation de Dirac]]
 - [[03-supersymetrie|Supersymétrie]]
 
 ## Gravitation
@@ -33,7 +34,13 @@ tags: [Science, index]
 - [[17-cordes-dualites-holographie|Cordes, dualités, holographie]]
 - [[06-theorie-M|Théorie M]]
 
-## Applications et errata
+## Ondes, mécanique, compléments
+- [[20-corde-de-melde-fourier|Corde de Melde et transformée de Fourier]]
+- [[21-mouvement-2d|Mouvement à deux dimensions]]
+- [[22-faraday-fermi-kaluza-klein|Faraday, Lorentz, Fermi, Kaluza–Klein, BCH]]
+
+## Applications, errata, traçabilité
+- [[23-couverture|Couverture : d’où vient quoi]]
 - [[18-fluides-de-lumiere|Fluides quantiques de lumière]]
 - [[07-corrections|Corrections apportées aux notes]]
 
