@@ -19,7 +19,7 @@ const config: QuartzConfig = {
       websiteId: "fb835a92-1337-46e6-a13c-eb363975d5f4",
     },
     locale: "fr-FR",
-    baseUrl: "physique-chimie-lycee-3B.github.io/quartz_note",
+    baseUrl: "themeze.github.io/quartz_note",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "created",
     generateSocialImages: false,
