@@ -6,6 +6,7 @@ tags:
 
 ## O 
 - [[content/Unified Science Fondamentale/Corde de Melde etude complete|Corde de Melde etude complete]]
+- [[Épicycles et séries de Fourier]]
 - [[content/Unified Science Fondamentale/Théorie de jauge|Théorie de jauge]]
 - [[content/Unified Science Fondamentale/Théorie de jauge en électromagnétisme et Yang–Mills|Théorie de jauge en électromagnétisme et Yang–Mills]]
 - [[content/Unified Science Fondamentale/Théories de jauge : électromagnétisme et analogies gravitationnelles|Théories de jauge : électromagnétisme et analogies gravitationnelles]]
@@ -97,22 +98,22 @@ Fondations (F), Navier–Stokes (NS), Riemann (RH), Poincaré (PC), Yang–Mills
 5)  [[Livre F5 Groupes de Lie topologie et varietes]]
 6) [[Livre F6 Probabilites et calcul]]
 
-1) [[Livre NS1 Lois de conservation Euler Navier-Stokes]]
-2) [[Livre NS2 Stokes Leray et solutions faibles]]
-3) [[Livre NS3 Solutions fortes et explosion]]
+7) [[Livre NS1 Lois de conservation Euler Navier-Stokes]]
+8) [[Livre NS2 Stokes Leray et solutions faibles]]
+9) [[Livre NS3 Solutions fortes et explosion]]
 
-1) [[Livre PC1 Varietes de dimension 3 et geometrisation]]
-2) [[Livre PC2 Flot de Ricci et Perelman]]
+10) [[Livre PC1 Varietes de dimension 3 et geometrisation]]
+11) [[Livre PC2 Flot de Ricci et Perelman]]
 
-1) [[Livre PNP1 Calculabilite P NP et reductions]]
-2) [[Livre PNP2 Circuits et barrieres]]
+12) [[Livre PNP1 Calculabilite P NP et reductions]]
+13) [[Livre PNP2 Circuits et barrieres]]
 
-1) [[Livre RH1 Dirichlet et equation fonctionnelle]]
-2) [[Livre RH2 Premiers formule explicite et zeros]]
-3) [[Livre RH3 Matrices aleatoires et corps finis]]
+14) [[Livre RH1 Dirichlet et equation fonctionnelle]]
+15) [[Livre RH2 Premiers formule explicite et zeros]]
+16) [[Livre RH3 Matrices aleatoires et corps finis]]
 
-1) [[Livre YM1 Champs de jauge et instantons]]
-2) [[Livre YM2 Axiomes reseau et ecart de masse]]
+17) [[Livre YM1 Champs de jauge et instantons]]
+18) [[Livre YM2 Axiomes reseau et ecart de masse]]
 
 ### E - Maths de l'IA
 Algèbre/probas, optimisation, classification, théorie de l'apprentissage.

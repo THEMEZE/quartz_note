@@ -6,6 +6,7 @@ tags:
 
 ## O 
 - [[content/Unified Science Fondamentale/Corde de Melde etude complete|Corde de Melde etude complete]]
+- [[Épicycles et séries de Fourier]]
 - [[content/Unified Science Fondamentale/Théorie de jauge|Théorie de jauge]]
 - [[content/Unified Science Fondamentale/Théorie de jauge en électromagnétisme et Yang–Mills|Théorie de jauge en électromagnétisme et Yang–Mills]]
 - [[content/Unified Science Fondamentale/Théories de jauge : électromagnétisme et analogies gravitationnelles|Théories de jauge : électromagnétisme et analogies gravitationnelles]]
