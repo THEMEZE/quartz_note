@@ -9,7 +9,7 @@ tags:
 - [[Épicycles et séries de Fourier]]
 - [[Unified Science Fondamentale/Théorie de jauge|Théorie de jauge]]
 - [[Unified Science Fondamentale/Théorie de jauge en électromagnétisme et Yang–Mills|Théorie de jauge en électromagnétisme et Yang–Mills]]
-- [[Unified Science Fondamentale/Théories de jauge : électromagnétisme et analogies gravitationnelles|Théories de jauge : électromagnétisme et analogies gravitationnelles]]
+- [[Unified Science Fondamentale/Théories de jauge , électromagnétisme et analogies gravitationnelles|Théories de jauge : électromagnétisme et analogies gravitationnelles]]
 - [[Unified Science Fondamentale/Supergravité|Supergravité]]
 
 ## I - Labo
