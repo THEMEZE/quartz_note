@@ -1,5 +1,6 @@
 ---
 title: "Corde de Melde : Pourquoi chercher des solution en $g(t)f(x)$ ?"
+draft: true
 ---
 Pour des petite pertubations, l'amplitude des perturbation de la  corde de **Merde** suis l'**équation de D'allembert**
 $$
