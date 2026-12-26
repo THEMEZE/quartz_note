@@ -5,12 +5,12 @@ tags:
 ---
 
 ## O 
-- [[content/Unified Science Fondamentale/Corde de Melde etude complete|Corde de Melde etude complete]]
+- [[Unified Science Fondamentale/Corde de Melde etude complete|Corde de Melde etude complete]]
 - [[Épicycles et séries de Fourier]]
-- [[content/Unified Science Fondamentale/Théorie de jauge|Théorie de jauge]]
-- [[content/Unified Science Fondamentale/Théorie de jauge en électromagnétisme et Yang–Mills|Théorie de jauge en électromagnétisme et Yang–Mills]]
-- [[content/Unified Science Fondamentale/Théories de jauge : électromagnétisme et analogies gravitationnelles|Théories de jauge : électromagnétisme et analogies gravitationnelles]]
-- [[content/Unified Science Fondamentale/Supergravité|Supergravité]]
+- [[Unified Science Fondamentale/Théorie de jauge|Théorie de jauge]]
+- [[Unified Science Fondamentale/Théorie de jauge en électromagnétisme et Yang–Mills|Théorie de jauge en électromagnétisme et Yang–Mills]]
+- [[Unified Science Fondamentale/Théories de jauge : électromagnétisme et analogies gravitationnelles|Théories de jauge : électromagnétisme et analogies gravitationnelles]]
+- [[Unified Science Fondamentale/Supergravité|Supergravité]]
 
 ## I - Labo
 
@@ -132,6 +132,6 @@ Bash/Git, web, SQL, calcul scientifique (Python/Julia/C++).
 6) [[Calcul 03 Julia C++ et performance]]
 
 ## Archives
-- [[content/Unified Science Fondamentale/Archives/Algèbre totale des formes différentielles à valeurs dans une super-algèbre de Lie|Algèbre totale des formes différentielles à valeurs dans une super-algèbre de Lie]]
-- [[content/Unified Science Fondamentale/Archives/Quelques Notation pour théorie de jauge|Quelques Notation pour théorie de jauge]]
+- [[Unified Science Fondamentale/Archives/Algèbre totale des formes différentielles à valeurs dans une super-algèbre de Lie|Algèbre totale des formes différentielles à valeurs dans une super-algèbre de Lie]]
+- [[Unified Science Fondamentale/Archives/Quelques Notation pour théorie de jauge|Quelques Notation pour théorie de jauge]]
 
