@@ -1,9 +1,9 @@
 ---
-title: "Vecteur de Runge–Lenz–Laplace"
+title: Vecteur de Runge–Lenz–Laplace
 type: notion
-domaine: "Mécanique classique"
+domaine: Mécanique classique
 niveau: 3
-niveau_label: "Master 1"
+niveau_label: Master 1
 status: rédigé (à relire)
 generated: true
 prerequisites:
@@ -11,7 +11,7 @@ prerequisites:
 related:
   - "[[Symétrie cachée SO(n+1)]]"
 sources:
-  - "[[Physique/Mécanique du Solide/V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]"
+  - "[[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]"
 paths:
   - "[[Parcours G]]"
 tags:
@@ -30,7 +30,7 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Physique/Mécanique du Solide/V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]
+- [[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]
 
 ## 1. Définition et conservation
 

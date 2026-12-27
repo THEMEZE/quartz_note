@@ -1,9 +1,9 @@
 ---
-title: "Tenseur"
+title: Tenseur
 type: notion
-domaine: "Fondements mathématiques"
+domaine: Fondements mathématiques
 niveau: 3
-niveau_label: "Master 1"
+niveau_label: Master 1
 status: partiel
 generated: true
 prerequisites:
@@ -11,7 +11,7 @@ prerequisites:
   - "[[Métrique]]"
 related: []
 sources:
-  - "[[Physique/Mécanique du Solide/VI - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]"
+  - "[[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]"
 paths:
   - "[[Parcours E]]"
 tags:
@@ -31,7 +31,7 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Physique/Mécanique du Solide/VI - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]
+- [[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]
 
 ## Définition
 

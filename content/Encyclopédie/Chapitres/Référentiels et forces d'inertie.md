@@ -1,9 +1,9 @@
 ---
-title: "Référentiels et forces d'inertie"
+title: Référentiels et forces d'inertie
 type: chapitre
-domaine: "Mécanique classique"
+domaine: Mécanique classique
 niveau: 2
-niveau_label: "Licence (L2–L3)"
+niveau_label: Licence (L2–L3)
 status: partiel
 generated: true
 prerequisites:
@@ -12,7 +12,7 @@ related:
   - "[[Tenseur]]"
 sources:
   - "[[Aggregation Physique-Chimie/LP/L.P. 03 - M0 - Caractère non galiléen du référentiel terrestre|L.P. 03 - M0 - Caractère non galiléen du référentiel te]]"
-  - "[[Physique/Mécanique du Solide/VI - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]"
+  - "[[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]"
 paths:
   - "[[Parcours H]]"
 tags:
@@ -32,7 +32,7 @@ tags:
 ## Contenu déjà rédigé
 
 - [[Aggregation Physique-Chimie/LP/L.P. 03 - M0 - Caractère non galiléen du référentiel terrestre|L.P. 03 - M0 - Caractère non galiléen du référentiel te]]
-- [[Physique/Mécanique du Solide/VI - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]
+- [[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]
 
 ## Plan type (à adapter)
 

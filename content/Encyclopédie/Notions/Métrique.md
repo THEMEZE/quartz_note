@@ -1,9 +1,9 @@
 ---
-title: "Métrique"
+title: Métrique
 type: notion
-domaine: "Fondements mathématiques"
+domaine: Fondements mathématiques
 niveau: 2
-niveau_label: "Licence (L2–L3)"
+niveau_label: Licence (L2–L3)
 status: partiel
 generated: true
 prerequisites:
@@ -11,7 +11,7 @@ prerequisites:
 related:
   - "[[Variété différentielle]]"
 sources:
-  - "[[Physique/Mécanique du Solide/VI - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]"
+  - "[[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]"
 paths:
   - "[[Parcours A]]"
   - "[[Parcours B]]"
@@ -32,7 +32,7 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Physique/Mécanique du Solide/VI - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]
+- [[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]
 
 ## Définition
 

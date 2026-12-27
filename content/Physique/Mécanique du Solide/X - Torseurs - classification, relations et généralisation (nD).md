@@ -1,5 +1,5 @@
 ---
-title: IX - Torseurs — classification, relations et généralisation (nD)
+title: X - Torseurs — classification, relations et généralisation (nD)
 tags:
   - Physique
   - Mécanique

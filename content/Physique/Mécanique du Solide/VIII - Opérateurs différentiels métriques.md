@@ -1,5 +1,5 @@
 ---
-title: VII - Opérateurs différentiels métriques
+title: VIII - Opérateurs différentiels métriques
 lang: fr
 tags:
   - géométrie-différentielle

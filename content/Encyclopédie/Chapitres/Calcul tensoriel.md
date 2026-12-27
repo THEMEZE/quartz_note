@@ -1,9 +1,9 @@
 ---
-title: "Calcul tensoriel"
+title: Calcul tensoriel
 type: chapitre
-domaine: "Fondements mathématiques"
+domaine: Fondements mathématiques
 niveau: 3
-niveau_label: "Master 1"
+niveau_label: Master 1
 status: partiel
 generated: true
 prerequisites:
@@ -12,9 +12,9 @@ prerequisites:
 related:
   - "[[Mécanique du solide]]"
 sources:
-  - "[[Physique/Mécanique du Solide/VI - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]"
-  - "[[Physique/Mécanique du Solide/VII - Opérateurs différentiels métriques|VII - Opérateurs différentiels métriques]]"
-  - "[[Physique/Mécanique du Solide/VIII - Opérateurs différentiels et métrique en coordonnées curvilignes|VIII - Opérateurs différentiels et métrique en coordonn]]"
+  - "[[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]"
+  - "[[VIII - Opérateurs différentiels métriques|VIII - Opérateurs différentiels métriques]]"
+  - "[[IX - Opérateurs différentiels et métrique en coordonnées curvilignes|VIII - Opérateurs différentiels et métrique en coordonn]]"
 paths:
   - "[[Parcours E]]"
   - "[[Parcours H]]"
@@ -35,9 +35,9 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Physique/Mécanique du Solide/VI - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]
-- [[Physique/Mécanique du Solide/VII - Opérateurs différentiels métriques|VII - Opérateurs différentiels métriques]]
-- [[Physique/Mécanique du Solide/VIII - Opérateurs différentiels et métrique en coordonnées curvilignes|VIII - Opérateurs différentiels et métrique en coordonn]]
+- [[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]
+- [[VIII - Opérateurs différentiels métriques|VIII - Opérateurs différentiels métriques]]
+- [[IX - Opérateurs différentiels et métrique en coordonnées curvilignes|VIII - Opérateurs différentiels et métrique en coordonn]]
 
 ## Plan type (à adapter)
 

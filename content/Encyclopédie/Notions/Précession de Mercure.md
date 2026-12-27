@@ -1,9 +1,9 @@
 ---
-title: "Précession de Mercure"
+title: Précession de Mercure
 type: notion
-domaine: "Relativité et gravitation"
+domaine: Relativité et gravitation
 niveau: 4
-niveau_label: "Master 2"
+niveau_label: Master 2
 status: partiel
 generated: true
 prerequisites:
@@ -12,7 +12,7 @@ prerequisites:
 related:
   - "[[Vecteur de Runge–Lenz–Laplace]]"
 sources:
-  - "[[Physique/Mécanique du Solide/V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]"
+  - "[[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]"
 paths:
   - "[[Parcours E]]"
 tags:
@@ -32,7 +32,7 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Physique/Mécanique du Solide/V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]
+- [[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]
 
 ## Définition
 

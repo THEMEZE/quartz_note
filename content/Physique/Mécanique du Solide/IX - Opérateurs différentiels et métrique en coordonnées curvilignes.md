@@ -1,5 +1,5 @@
 ---
-title: VIII - Opérateurs différentiels et métrique en coordonnées curvilignes
+title: IX - Opérateurs différentiels et métrique en coordonnées curvilignes
 tags:
   - Mathématiques
   - Physique

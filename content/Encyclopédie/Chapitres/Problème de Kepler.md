@@ -1,9 +1,9 @@
 ---
-title: "Problème de Kepler"
+title: Problème de Kepler
 type: chapitre
-domaine: "Mécanique classique"
+domaine: Mécanique classique
 niveau: 3
-niveau_label: "Master 1"
+niveau_label: Master 1
 status: partiel
 generated: true
 prerequisites:
@@ -12,7 +12,7 @@ prerequisites:
 related:
   - "[[Vecteur de Runge–Lenz–Laplace]]"
 sources:
-  - "[[Physique/Mécanique du Solide/V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]"
+  - "[[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]"
 paths:
   - "[[Parcours G]]"
   - "[[Parcours H]]"
@@ -33,7 +33,7 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Physique/Mécanique du Solide/V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]
+- [[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]
 
 ## Plan type (à adapter)
 

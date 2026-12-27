@@ -1,5 +1,5 @@
 ---
-title: VI - Cinématique et géométrie différentielle des référentiels — formulation tensorielle
+title: VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle
 tags:
   - Physique
   - Mécanique
