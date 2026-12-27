@@ -8,7 +8,7 @@ tags: [maths, fourier, schwartz, plancherel, séries-de-fourier, zak, dft, conve
 > [!abstract] En bref
 > Convention à trois paramètres $(\alpha,\beta,\gamma)$, $\gamma=2\pi\alpha\beta$, qui couvre toutes les conventions usuelles. On prouve : Riemann–Lebesgue sur $L^1$, **dualité dérivation $\leftrightarrow$ multiplication**, stabilité de $\mathcal S$, inversion, Parseval/Plancherel (unitaire ssi $|\alpha|^2=\gamma/2\pi$), puis séries de Fourier, périodisation, transformée de Zak et DFT.
 > Fil rouge : $\mathcal F$ diagonalise les opérateurs qui commutent avec les translations ; $\mathcal F^2=\tfrac\alpha\beta\,\Pi$.
-> Le tableau « incohérences entre sources » (§1) dit comment passer de cette note à [[Corde de Melde etude complete]] (convention $\mathcal F_{\alpha,\sigma}$, avec $\sigma=\gamma$).
+> Le tableau « incohérences entre sources » (§1) dit comment passer de cette note à [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] (convention $\mathcal F_{\alpha,\sigma}$, avec $\sigma=\gamma$).
 > Distributions, peigne, Poisson : [[Maths 04 Distributions peigne et Poisson]]. Usage en mécanique quantique : [[Maths 05 Fourier et mecanique quantique]].
 
 ## 1. Conventions
@@ -29,7 +29,7 @@ Unitaire $\iff|\alpha|^2=\gamma/2\pi\iff\beta=\bar\alpha$ (étant donné $\gamma
 > [!warning] Incohérences de convention entre les sources
 > | # | Sources | Constat | Dictionnaire |
 > |---|---|---|---|
-> | 1 | article, cours (parties 04/05) vs [[Corde de Melde etude complete]] | même formule, **noms différents** : échelle $\gamma$ (article, cours) $=\sigma$ (Melde) ; variable duale $k$ (article, cours) $=x$ puis $\xi$ (Melde) | $\mathcal F_{\alpha,\gamma}=\mathcal F_{\alpha,\sigma}$ si $\sigma=\gamma$ |
+> | 1 | article, cours (parties 04/05) vs [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] | même formule, **noms différents** : échelle $\gamma$ (article, cours) $=\sigma$ (Melde) ; variable duale $k$ (article, cours) $=x$ puis $\xi$ (Melde) | $\mathcal F_{\alpha,\gamma}=\mathcal F_{\alpha,\sigma}$ si $\sigma=\gamma$ |
 > | 2 | article/cours vs Melde | **collision de symbole** : dans Melde $\gamma\ge0$ est l'**amortissement** ($q''+2\gamma q'+\omega_n^2q$), pas l'échelle de Fourier | ne jamais lire « $\gamma$ de Melde » comme « $\gamma$ de cette note » |
 > | 3 | Melde vs article/cours | **signe en temps** : Melde transforme aussi en $t$ avec $e^{-i\sigma\xi t}$ et cherche $e^{+i\Omega t}$ ; $\underline H_n(\omega)=1/(\omega_n^2-\omega^2+2i\gamma\omega)$. Le cours/article utilise la physique $e^{i(kx-\omega t)}$, $e^{-iEt/\hbar}$ : réponse $\chi(\omega)=1/(\omega_n^2-\omega^2-2i\gamma\omega)$ | $\underline H_n=\overline{\chi}$ pour $\omega$ réel ; $\mathcal F_t^{\rm Melde}=\mathcal F_t^{\rm phys}\,\Pi$ |
 > | 4 | cours, §EDP | « avec $\gamma=1$ : $\ddot{\tilde y}+\omega^2\tilde y=0$, $\omega=c|k|$ » puis $e^{\mp ickt}$ : valable seulement pour $\gamma=1$ ; en général $\omega=c\gamma|k|$ | lire $e^{\mp ic\gamma kt}$ |
@@ -76,7 +76,7 @@ Régularité de $f$ $\leftrightarrow$ décroissance de $\tilde f$, et décroissa
 
 **Forme opératorielle.** Soit $D=-\tfrac i\gamma\partial$ (impulsion, $D=P$ si $\gamma=1/\hbar$) et $X$ la multiplication par $x$ :
 $$\mathcal F\,D\,\mathcal F^{-1}=k\cdot,\qquad \mathcal F\,X\,\mathcal F^{-1}=\tfrac i\gamma\partial_k=-D_k,\qquad [X,D]=\tfrac i\gamma .$$
-Les exponentielles $e^{i\gamma kx}$ sont les fonctions propres généralisées de $\partial_x$ : $\mathcal F$ diagonalise **simultanément** tous les opérateurs de dérivation (ils commutent, cf. [[Maths 02 Operateurs et theorie spectrale]]). C'est la version rigoureuse du passage aux complexes de [[Corde de Melde etude complete]] (section 6.3).
+Les exponentielles $e^{i\gamma kx}$ sont les fonctions propres généralisées de $\partial_x$ : $\mathcal F$ diagonalise **simultanément** tous les opérateurs de dérivation (ils commutent, cf. [[Maths 02 Operateurs et theorie spectrale]]). C'est la version rigoureuse du passage aux complexes de [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] (section 6.3).
 
 > [!info]- Preuve de la dualité
 > (i) $q=1$ puis récurrence. $f(x)=f(0)+\int_0^xf'$ a des limites en $\pm\infty$ ; $f\in L^1$ les force à $0$. Intégration par parties sur $[-R,R]$ :
@@ -87,7 +87,7 @@ Les exponentielles $e^{i\gamma kx}$ sont les fonctions propres généralisées d
 > [!success] Convolution
 > $f,g\in L^1$ : $\alpha\,\mathcal F[f*g]=\mathcal Ff\cdot\mathcal Fg$. $f,g\in\mathcal S$ (ou $L^2$ avec $\tilde f,\tilde g\in L^1$) : $\mathcal F[fg]=\beta\,\tilde f*\tilde g$. Symétriquement $\beta\mathcal F^{-1}[f*g]=\mathcal F^{-1}f\cdot\mathcal F^{-1}g$ et $\mathcal F^{-1}[fg]=\alpha\,\mathcal F^{-1}f*\mathcal F^{-1}g$.
 
-Conséquence (filtrage) : $\mathcal F^{-1}[H\cdot\mathcal Ff]=\alpha\,(\mathcal F^{-1}H)*f$ ; c'est le facteur $\alpha$ de la fonction de Green $G=\alpha\mathcal F^{-1}[\tilde H_n]$ de [[Corde de Melde etude complete]]. Donc $\alpha^{-1}\mathcal F$ envoie $*$ sur $\cdot$ (« morphisme d'algèbres » seulement à constante près).
+Conséquence (filtrage) : $\mathcal F^{-1}[H\cdot\mathcal Ff]=\alpha\,(\mathcal F^{-1}H)*f$ ; c'est le facteur $\alpha$ de la fonction de Green $G=\alpha\mathcal F^{-1}[\tilde H_n]$ de [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]]. Donc $\alpha^{-1}\mathcal F$ envoie $*$ sur $\cdot$ (« morphisme d'algèbres » seulement à constante près).
 
 > [!info]- Preuve (Fubini)
 > $\iint|f(y)g(x-y)|=\|f\|_1\|g\|_1$ licite : $\mathcal F[f*g](k)=\alpha\int f(y)e^{-i\gamma ky}dy\int g(u)e^{-i\gamma ku}du=\tilde f\tilde g/\alpha$. Produit : écrire $f=\mathcal F^{-1}\tilde f$ (inversion) puis Fubini : $\mathcal F[fg](k)=\alpha\beta\int\tilde f(q)\!\int g(x)e^{-i\gamma(k-q)x}dxdq=\beta(\tilde f*\tilde g)(k)$.
@@ -205,7 +205,7 @@ $(F_N)_{jl}=N^{-1/2}e^{-2\pi ijl/N}$, $0\le j,l<N$ : unitaire, $F_N^2=\Pi_N:j\ma
 - [[Maths 04 Distributions peigne et Poisson]] : $\mathcal F$ sur $\mathcal S'$, Dirac, peigne, Poisson.
 - [[Maths 05 Fourier et mecanique quantique]] : $X,P$, Weyl, Hermite, spectre de $\mathcal F$.
 - [[Maths 06 Fourier ponts vers Bethe]] : d'Alembert, EDP, noyau de Lieb.
-- [[Corde de Melde etude complete]] : mêmes formules en convention $\mathcal F_{\alpha,\sigma}$, résolution de l'oscillateur forcé.
+- [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] : mêmes formules en convention $\mathcal F_{\alpha,\sigma}$, résolution de l'oscillateur forcé.
 - [[Maths 01 Algebre lineaire et Hilbert]], [[Maths 02 Operateurs et theorie spectrale]] : Hilbert, opérateurs.
 - [[Calcul 02 Equation de la chaleur et schemas]] : noyau de la chaleur et schémas.
 

@@ -6,7 +6,7 @@ tags: [maths, relativité, minkowski, maxwell, levi-civita, courbure, einstein, 
 # Relativité et géométrie : de Minkowski à Einstein
 
 > [!abstract] En bref
-> L'opérateur de d'Alembert de la corde ([[Corde de Melde etude complete]], [[Maths 06 Fourier ponts vers Bethe]]) est le prototype d'un opérateur **invariant par le groupe de Lorentz** : c'est la métrique $\eta=\mathrm{diag}(1,-1,-1,-1)$.
+> L'opérateur de d'Alembert de la corde ([[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]], [[Maths 06 Fourier ponts vers Bethe]]) est le prototype d'un opérateur **invariant par le groupe de Lorentz** : c'est la métrique $\eta=\mathrm{diag}(1,-1,-1,-1)$.
 > On prouve : invariance de $\Box$, Maxwell covariant, unicité de la connexion de Levi-Civita, équation des géodésiques, symétries et Bianchi de la courbure, forme divergence de $\Box_g$ (lemme de Jacobi), et on situe les équations d'Einstein (limite newtonienne, ondes).
 > **Corrections majeures** : signe de la Bianchi contractée, « $R=0\Rightarrow$ plat » faux, conventions de signature des équations d'Einstein (voir fin).
 > Conventions : signature $(+,-,-,-)$, $x^\mu=(ct,x,y,z)$, sommation d'Einstein.
@@ -139,7 +139,7 @@ Suite géométrique du programme : flot de Ricci et géométrisation, [[Livre PC
 
 - [[Maths 08 Groupes et algebres de Lie]] : Lorentz, $SL(2,\mathbb C)$, spin, SUSY.
 - [[Maths 09 Physique statistique et dictionnaire]] : dictionnaire math–physique, parcours de lecture.
-- [[Maths 06 Fourier ponts vers Bethe]], [[Corde de Melde etude complete]] : d'Alembert sur la corde.
+- [[Maths 06 Fourier ponts vers Bethe]], [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] : d'Alembert sur la corde.
 - [[QFT 01 Mecanique analytique et relativiste]], [[QFT 03 Ligne continue et champ scalaire]], [[QFT 05 Electromagnetisme et photons]].
 - [[Livre F5 Groupes de Lie topologie et varietes]], [[Livre PC2 Flot de Ricci et Perelman]], [[00 Index]].
 

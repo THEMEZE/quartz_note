@@ -43,10 +43,10 @@ Corde de masse linéique $\mu$, tension $F$ : $\partial_t^2y=c^2\partial_x^2y$, 
 > [!success] Corde fixée aux deux bouts (méthode des images)
 > Données compatibles ($y_0(0)=y_0(L)=0$, $y_0''(0)=y_0''(L)=0$, $v_0(0)=v_0(L)=0$) prolongées en fonctions impaires $2L$-périodiques : la solution est la restriction de d'Alembert, $2L/c$-périodique en temps. Réflexion : $g(s)=-f(-s)$ en $x=0$.
 
-**Séparation des variables** : $X''+\lambda X=0$, $X(0)=X(L)=0$ donne $\lambda_N=(N\pi/L)^2$, $\omega_N=N\pi c/L$, $f_N=Nf_1$, $f_1=c/2L$. La solution générale est $y=\sum_N[a_N\cos\omega_Nt+\frac{b_N}{\omega_N}\sin\omega_Nt]\varphi_N$, $\varphi_N=\sqrt{2/L}\sin\frac{N\pi x}L$, avec $\mathcal E=\frac12\sum\mu(b_N^2+\omega_N^2a_N^2)$ (Parseval). L'ansatz produit n'est pas une restriction : on **projette** sur la base propre de $A_D=-d^2/dx^2$. Tout est détaillé (théorie spectrale, forçage, résonance, Green) dans [[Corde de Melde etude complete]] et [[Maths 02 Operateurs et theorie spectrale]] ; ici seulement le lien : $\sin(k_Nx)\cos\omega_Nt=\frac12[\sin k_N(x-ct)+\sin k_N(x+ct)]$ (deux ondes contra-propagatives).
+**Séparation des variables** : $X''+\lambda X=0$, $X(0)=X(L)=0$ donne $\lambda_N=(N\pi/L)^2$, $\omega_N=N\pi c/L$, $f_N=Nf_1$, $f_1=c/2L$. La solution générale est $y=\sum_N[a_N\cos\omega_Nt+\frac{b_N}{\omega_N}\sin\omega_Nt]\varphi_N$, $\varphi_N=\sqrt{2/L}\sin\frac{N\pi x}L$, avec $\mathcal E=\frac12\sum\mu(b_N^2+\omega_N^2a_N^2)$ (Parseval). L'ansatz produit n'est pas une restriction : on **projette** sur la base propre de $A_D=-d^2/dx^2$. Tout est détaillé (théorie spectrale, forçage, résonance, Green) dans [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] et [[Maths 02 Operateurs et theorie spectrale]] ; ici seulement le lien : $\sin(k_Nx)\cos\omega_Nt=\frac12[\sin k_N(x-ct)+\sin k_N(x+ct)]$ (deux ondes contra-propagatives).
 
 > [!example]- Forçage de Melde : réponse et résonance
-> $y(0,t)=ae^{i\omega t}$, $y(\ell,t)=0$, $\ell=0{,}5$ m, $k=\omega/c$ : si $\sin k\ell\ne0$, $Y(x)=a\frac{\sin k(\ell-x)}{\sin k\ell}$ unique ; si $\sin k\ell=0$ ($f=Nf_1$, $f_1=50$ Hz) aucune solution de cette forme (résonance), $k^2\in\sigma(A_D)$. Avec amortissement ($k=k_r+ik_i$) : $|\sin k\ell|^2=\sin^2k_r\ell+\sinh^2k_i\ell\ge\sinh^2k_i\ell>0$, amplitude finie $\propto1/k_i$. Le maximum de $|\sin k(\ell-x)|$ vaut $1$ dès que $f\ge f_1/2$. Attention au signe temporel : notation $e^{+i\omega t}$ comme [[Corde de Melde etude complete]] ; voir le tableau d'incohérences de [[Maths 03 Transformee de Fourier L1 L2]].
+> $y(0,t)=ae^{i\omega t}$, $y(\ell,t)=0$, $\ell=0{,}5$ m, $k=\omega/c$ : si $\sin k\ell\ne0$, $Y(x)=a\frac{\sin k(\ell-x)}{\sin k\ell}$ unique ; si $\sin k\ell=0$ ($f=Nf_1$, $f_1=50$ Hz) aucune solution de cette forme (résonance), $k^2\in\sigma(A_D)$. Avec amortissement ($k=k_r+ik_i$) : $|\sin k\ell|^2=\sin^2k_r\ell+\sinh^2k_i\ell\ge\sinh^2k_i\ell>0$, amplitude finie $\propto1/k_i$. Le maximum de $|\sin k(\ell-x)|$ vaut $1$ dès que $f\ge f_1/2$. Attention au signe temporel : notation $e^{+i\omega t}$ comme [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] ; voir le tableau d'incohérences de [[Maths 03 Transformee de Fourier L1 L2]].
 
 **Solutions faibles** : $f\in L^1_{\rm loc}$, $f(x-ct)$ résout d'Alembert dans $\mathcal D'$ ([[Maths 04 Distributions peigne et Poisson]]). Énergie finie ($H^1\times L^2$) : formule de d'Alembert avec $y_0\in H^1_{\rm loc}$, $v_0\in L^2_{\rm loc}$.
 
@@ -183,7 +183,7 @@ Statuts : D dérivé, N numérique, **C** conjecture, A analogie, † référenc
 
 ## Voir aussi
 - [[Maths 03 Transformee de Fourier L1 L2]], [[Maths 04 Distributions peigne et Poisson]], [[Maths 05 Fourier et mecanique quantique]].
-- [[Corde de Melde etude complete]] : corde, forçage, Green ; convention $\mathcal F_{\alpha,\sigma}$.
+- [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] : corde, forçage, Green ; convention $\mathcal F_{\alpha,\sigma}$.
 - [[GHD 02 Ansatz de Bethe et limite thermodynamique]], [[GHD 03 Integrabilite Lax et QISM]], [[GHD 06 Hydrodynamique generalisee]], [[GHD 08 Matrices aleatoires et Hermite]].
 - [[QFT 09 Ponts phonons Bogoliubov et Lieb-Liniger]], [[Livre RH3 Matrices aleatoires et corps finis]], [[Calcul 02 Equation de la chaleur et schemas]].
 
@@ -196,4 +196,4 @@ Statuts : D dérivé, N numérique, **C** conjecture, A analogie, † référenc
 > 6. **Piste 1** : tableau confirmé à 900 nœuds ; le dernier point ($K=128$) est sous-résolu (1500 nœuds : $1{,}31957$) ; $K=256$ à 900 nœuds est aberrant.
 > 7. Cours, preuve 2 de d'Alembert : première affirmation fausse corrigée dans le texte même (voir ci-dessus).
 > 8. Les 20 points de l'annexe (§D). Références marquées † ou « citées de mémoire » : non vérifiées à la source.
-> Convention de Fourier : cohérente entre article, cours et [[Corde de Melde etude complete]] à renommage près ($\gamma=\sigma$) ; deux vraies divergences de forme : collision du symbole $\gamma$ (amortissement chez Melde) et signe en temps ($e^{+i\Omega t}$ chez Melde, $e^{-i\omega t}$ physique) ; table dans [[Maths 03 Transformee de Fourier L1 L2]].
+> Convention de Fourier : cohérente entre article, cours et [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] à renommage près ($\gamma=\sigma$) ; deux vraies divergences de forme : collision du symbole $\gamma$ (amortissement chez Melde) et signe en temps ($e^{+i\Omega t}$ chez Melde, $e^{-i\omega t}$ physique) ; table dans [[Maths 03 Transformee de Fourier L1 L2]].

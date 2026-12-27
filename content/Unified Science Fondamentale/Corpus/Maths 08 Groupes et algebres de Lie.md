@@ -99,7 +99,7 @@ Superalgèbre de Lie : $\mathfrak g=\mathfrak g_0\oplus\mathfrak g_1$, commutate
 
 > [!question]- Piste : supergravité, cordes, théorie M (situation, non démontré)
 > - **Supergravité** : SUSY locale $\Rightarrow$ graviton (spin 2) + gravitino ($\frac32$) ; en $D=11$ : $g_{MN}$, gravitino de Majorana, 3-forme $C_{MNP}$.
-> - **Cordes** : $S=-T\int\sqrt{-\det(\partial_aX\cdot\partial_bX)}\,\mathrm d^2\sigma$ ; en jauge conforme $(\partial_\tau^2-\partial_\sigma^2)X^\mu=0$ : la corde vibrante, modes = oscillateurs ; ouvertes (Dirichlet/Neumann) et fermées (périodiques) = trois domaines de $-\mathrm d^2/\mathrm dx^2$ ([[Corde de Melde etude complete]], [[Maths 02 Operateurs et theorie spectrale]]). Cohérence : $D=26$ (bosonique), $D=10$ (supercordes) — admis.
+> - **Cordes** : $S=-T\int\sqrt{-\det(\partial_aX\cdot\partial_bX)}\,\mathrm d^2\sigma$ ; en jauge conforme $(\partial_\tau^2-\partial_\sigma^2)X^\mu=0$ : la corde vibrante, modes = oscillateurs ; ouvertes (Dirichlet/Neumann) et fermées (périodiques) = trois domaines de $-\mathrm d^2/\mathrm dx^2$ ([[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]], [[Maths 02 Operateurs et theorie spectrale]]). Cohérence : $D=26$ (bosonique), $D=10$ (supercordes) — admis.
 > - **Compactification** sur un cercle de rayon $R$ : $m_n=|n|/R$ (spectre du laplacien, [[Maths 07 Relativite et geometrie]]) ; dualité T $R\leftrightarrow\alpha'/R$. **Théorie M** : $D=11$, basse énergie = supergravité 11D. Tout ceci : références Polchinski, Freedman–Van Proeyen, non revérifié.
 
 ## Voir aussi

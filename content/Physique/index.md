@@ -76,8 +76,9 @@ Notes de cours et de recherche en physique.
 - [[03_Gravitation_quantique|03 - Gravitation quantique]]
 - [[04_Cordes_et_theorie_M|04 - Cordes et theorie M]]
 
+#### Autres 
 - [[Mecanique_de_3D_a_nD_et_au_dela|Mecanique de 3D a nD et au dela]]
-- [[content/Physique/I - Mecanique/Mecanique_de_3D_a_nD_et_au_dela|Mecanique_de_3D_a_nD_et_au_dela]]
+- [[Physique/I - Mecanique/Mecanique_de_3D_a_nD_et_au_dela|Mecanique_de_3D_a_nD_et_au_dela]]
 - [[99_Errata_des_notes_importees|99- Errata des notes importees]]
 
 
@@ -97,7 +98,7 @@ Notes de cours et de recherche en physique.
 - [[Proie-prédateur]] · [[Épidémie SIRD]] · [[Lorenz]]
 - [[Fractales géométriques]] · [[Julia et Mandelbrot]]
 
-###[[Figures|Figures]]
+### [[Figures|Figures]]
 - [[attracteur.png]]
 - [[bif_global.png]], [[bif_zoom.png]]
 - [[bille_chaos.gif]],  [[bille_periode_T.gif]],  [[bille_periode_2T.gif]]

@@ -61,7 +61,7 @@ Obtenu par $\langle n_k\rangle=-\frac1\beta\partial_{\varepsilon_k}\ln\mathcal Z
 | Mesure spectrale $E_A(B)$ | probabilité de $A\in B$ | [[Maths 02 Operateurs et theorie spectrale]] |
 | Commutation forte | observables compatibles, ECOC | [[Maths 02 Operateurs et theorie spectrale]] |
 | Groupe unitaire $e^{-itH}$ (Stone) | évolution | [[Maths 05 Fourier et mecanique quantique]] |
-| Séparation des variables | états stationnaires, modes | [[Corde de Melde etude complete]] |
+| Séparation des variables | états stationnaires, modes | [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] |
 | Série de Fourier | modes d'un système borné | [[Maths 03 Transformee de Fourier L1 L2]] |
 | Transformée de Fourier | représentation impulsion, modes d'un milieu infini | [[Maths 03 Transformee de Fourier L1 L2]], [[Maths 04 Distributions peigne et Poisson]] |
 | Cauchy–Schwarz / Robertson | incertitude de Heisenberg | [[Maths 05 Fourier et mecanique quantique]] |
@@ -133,9 +133,9 @@ Lecture : chaque flèche = « utilise ». La chaîne centrale : $\Box$ de la cor
 ## C. Parcours de lecture
 
 > [!tip] Si l'on ne lit qu'un fil
-> [[Corde de Melde etude complete]] $\to$ [[Maths 02 Operateurs et theorie spectrale]] $\to$ [[Maths 03 Transformee de Fourier L1 L2]] $\to$ [[Maths 05 Fourier et mecanique quantique]] : d'Alembert $\to$ séparation $\to$ $-\mathrm d^2/\mathrm dx^2$ $\to$ Fourier $\to$ quantique.
+> [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] $\to$ [[Maths 02 Operateurs et theorie spectrale]] $\to$ [[Maths 03 Transformee de Fourier L1 L2]] $\to$ [[Maths 05 Fourier et mecanique quantique]] : d'Alembert $\to$ séparation $\to$ $-\mathrm d^2/\mathrm dx^2$ $\to$ Fourier $\to$ quantique.
 
-**Licence (L2–L3)** : [[Maths 01 Algebre lineaire et Hilbert]] (§1–4), [[Corde de Melde etude complete]], début de [[Maths 03 Transformee de Fourier L1 L2]] (séries), [[Maths 02 Operateurs et theorie spectrale]] §1 (dimension finie).
+**Licence (L2–L3)** : [[Maths 01 Algebre lineaire et Hilbert]] (§1–4), [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]], début de [[Maths 03 Transformee de Fourier L1 L2]] (séries), [[Maths 02 Operateurs et theorie spectrale]] §1 (dimension finie).
 
 **Master (M1–M2)** :
 1. Analyse : [[Maths 01 Algebre lineaire et Hilbert]] §5, [[Maths 02 Operateurs et theorie spectrale]], [[Maths 03 Transformee de Fourier L1 L2]], [[Maths 04 Distributions peigne et Poisson]].

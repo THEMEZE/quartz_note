@@ -124,7 +124,7 @@ $$Q_k=\tfrac1{\sqrt N}\sum_je^{-ikaj}u_j,\quad P_k=\tfrac1{\sqrt N}\sum_je^{-ika
 - [[QFT 03 Ligne continue et champ scalaire]] : $a\to0$, énergie du vide, Casimir.
 - [[QFT 04 Espace de Fock CCR CAR]] : $\mathcal F_+(\mathfrak h)$ et $\hat H=d\Gamma(\omega)+E_0$.
 - [[QFT 09 Ponts phonons Bogoliubov et Lieb-Liniger]] : phonons du gaz de Bose 1D.
-- [[Maths 04 Distributions peigne et Poisson]] (sommes $\frac1N\sum e^{ik\cdot}$, peigne), [[Corde de Melde etude complete]] (corde vibrante, modes), [[00 Index]].
+- [[Maths 04 Distributions peigne et Poisson]] (sommes $\frac1N\sum e^{ik\cdot}$, peigne), [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] (corde vibrante, modes), [[00 Index]].
 
 > [!warning]- Erreurs corrigées dans les sources
 > 1. **Signe de $M$** ($\ddot\Phi=M\Phi$ puis $+M\Phi=0$) : unifié (errata n°4).

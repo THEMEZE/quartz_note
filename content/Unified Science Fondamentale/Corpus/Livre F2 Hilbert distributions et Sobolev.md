@@ -45,7 +45,7 @@ Convention (physiciens) : $\langle\cdot,\cdot\rangle$ **antilinéaire à gauche*
 
 - Suite orthonormée $(e_n)$, $F=\overline{\operatorname{span}}$ : $\sum\lvert\langle e_n,x\rangle\rvert^2\le\lVert x\rVert^2$ (Bessel), $P_Fx=\sum\langle e_n,x\rangle e_n$ ; $\sum c_ne_n$ converge ssi $c\in\ell^2$.
 - **Base** $\iff$ Parseval $\lVert x\rVert^2=\sum\lvert\langle e_n,x\rangle\rvert^2$ $\iff$ $F^\perp=0$. Tout Hilbert séparable de dim. infinie $\cong\ell^2$.
-- **Base de Fourier** : $e_n=e^{inx}/\sqrt{2\pi}$ base de $L^2(0,2\pi)$. Preuve : noyau de Fejér $K_N=\frac1N\sum_{n<N}D_n=\frac1N\frac{\sin^2(Nt/2)}{\sin^2(t/2)}\ge0$, $\frac1{2\pi}\int K_N=1$, $K_N\le\frac1{N\sin^2(\delta/2)}$ pour $\lvert t\rvert\ge\delta$ : $\sigma_Nf\to f$ uniformément pour $f$ continue périodique, puis densité de $C_c$ dans $L^2$. Voir [[Maths 03 Transformee de Fourier L1 L2]] et la physique de la corde : [[Corde de Melde etude complete]].
+- **Base de Fourier** : $e_n=e^{inx}/\sqrt{2\pi}$ base de $L^2(0,2\pi)$. Preuve : noyau de Fejér $K_N=\frac1N\sum_{n<N}D_n=\frac1N\frac{\sin^2(Nt/2)}{\sin^2(t/2)}\ge0$, $\frac1{2\pi}\int K_N=1$, $K_N\le\frac1{N\sin^2(\delta/2)}$ pour $\lvert t\rvert\ge\delta$ : $\sigma_Nf\to f$ uniformément pour $f$ continue périodique, puis densité de $C_c$ dans $L^2$. Voir [[Maths 03 Transformee de Fourier L1 L2]] et la physique de la corde : [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]].
 - Contraste avec [[Livre F1 Espaces metriques normes et Lebesgue]] : les sommes de Fourier $S_Nf$ peuvent diverger (Banach–Steinhaus), les moyennes de Fejér jamais : la **positivité** du noyau fait la différence.
 
 > [!tip]- $\zeta(2)$ par Parseval, Wirtinger, isopérimétrique

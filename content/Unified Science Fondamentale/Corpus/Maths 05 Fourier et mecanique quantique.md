@@ -147,7 +147,7 @@ $(\mathsf Bf)(z)=\pi^{-1/4}\int e^{-(z^2+x^2)/2+\sqrt2zx}f(x)dx$ est unitaire de
 
 **Libre.** $i\hbar\partial_t\psi=-\frac{\hbar^2}{2m}\partial_x^2\psi$ devient $\tilde\psi(p,t)=\tilde\psi_0(p)e^{-ip^2t/2m\hbar}$ ($\tilde\psi=(2\pi\hbar)^{-1/2}\int\psi e^{-ipx/\hbar}dx$) : $|\tilde\psi|$ constant, donc $\langle p\rangle$, $\Delta p$ constants, norme conservée (Plancherel). Rotation de Wick $t\to-i\tau$ : $e^{-ip^2t/2m\hbar}\to e^{-p^2\tau/2m\hbar}$, c'est la chaleur avec $D=\hbar/2m$ ([[Calcul 02 Equation de la chaleur et schemas]]).
 
-**Spectral.** $H$ autoadjoint : $\psi(t)=e^{-itH/\hbar}\psi_0=\sum_nc_ne^{-iE_nt/\hbar}\varphi_n$, $c_n=\langle\varphi_n,\psi_0\rangle$ (même structure que la séparation des variables de [[Corde de Melde etude complete]] : $\partial_t^2\to i\partial_t$). Boîte $[0,L]$ : $E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}=n^2E_1$, donc $\psi(t+2\pi\hbar/E_1)=\psi(t)$ : résurgence totale (temps $4mL^2/\pi\hbar$).
+**Spectral.** $H$ autoadjoint : $\psi(t)=e^{-itH/\hbar}\psi_0=\sum_nc_ne^{-iE_nt/\hbar}\varphi_n$, $c_n=\langle\varphi_n,\psi_0\rangle$ (même structure que la séparation des variables de [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] : $\partial_t^2\to i\partial_t$). Boîte $[0,L]$ : $E_n=\frac{\hbar^2\pi^2n^2}{2mL^2}=n^2E_1$, donc $\psi(t+2\pi\hbar/E_1)=\psi(t)$ : résurgence totale (temps $4mL^2/\pi\hbar$).
 
 > [!example]- Étalement du paquet libre
 > $X(t)=X+\frac Pmt$, $P(t)=P$ (Heisenberg, $[P^2,X]=-2i\hbar P$) :
@@ -160,7 +160,7 @@ $(\mathsf Bf)(z)=\pi^{-1/4}\int e^{-(z^2+x^2)/2+\sqrt2zx}f(x)dx$ est unitaire de
 - [[Maths 06 Fourier ponts vers Bethe]] : quart de période, autodualité GUE, noyau de Lieb.
 - [[Maths 02 Operateurs et theorie spectrale]], [[Maths 01 Algebre lineaire et Hilbert]], [[Maths 08 Groupes et algebres de Lie]].
 - [[QFT 02 Oscillateur et phonons]], [[QFT 04 Espace de Fock CCR CAR]], [[GHD 08 Matrices aleatoires et Hermite]].
-- [[Corde de Melde etude complete]] : convention $\mathcal F_{\alpha,\sigma}$ ; voir les incohérences listées dans [[Maths 03 Transformee de Fourier L1 L2]].
+- [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] : convention $\mathcal F_{\alpha,\sigma}$ ; voir les incohérences listées dans [[Maths 03 Transformee de Fourier L1 L2]].
 
 > [!warning]- Erreurs corrigées dans les sources
 > 1. Wintner–Wielandt : l'article invoque la trace (invalide en dimension infinie) ; preuve par la norme de la partie cours reprise ci-dessus.
@@ -172,4 +172,4 @@ $(\mathsf Bf)(z)=\pi^{-1/4}\int e^{-(z^2+x^2)/2+\sqrt2zx}f(x)dx$ est unitaire de
 > 7. **Mehler** : vérification numérique annoncée non reproductible avec les scripts (placeholder à $0{,}55$, $|r|=1$ à $0{,}19$) ; résultat exact reverifié ici (erreurs $10^{-13}$).
 > 8. Robertson (cours, remarque sur le TD 2) : correct. $|z|^2=(\operatorname{Re}z)^2+(\operatorname{Im}z)^2$ est une égalité, l'inégalité vient du terme réel omis ; le polynôme de Cohen-Tannoudji est $\langle B^2\rangle\lambda^2+i\langle[A,B]\rangle\lambda+\langle A^2\rangle$.
 > 9. Références citées de mémoire (Reed–Simon VIII.3, von Neumann 1931, Hall chap. 14, Folland, Bargmann 1961, Gelfand–Maurin) : non vérifiées à la source.
-> Convention de Fourier : cohérente entre article, cours et [[Corde de Melde etude complete]] (à renommage près) ; incohérences de forme listées dans [[Maths 03 Transformee de Fourier L1 L2]].
+> Convention de Fourier : cohérente entre article, cours et [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] (à renommage près) ; incohérences de forme listées dans [[Maths 03 Transformee de Fourier L1 L2]].

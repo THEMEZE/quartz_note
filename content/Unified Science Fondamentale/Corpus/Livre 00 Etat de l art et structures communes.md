@@ -23,7 +23,7 @@ tags: [livre, millenaire, etat-de-l-art, annonces-2026, echelle, spectre, calcul
 | VII Liens | 37 | cette note |
 
 Volume estimé : I 380 p. ; II 220 ; III 215 ; IV 200 ; V 185 ; VI 150 ; VII 40, soit **1390 pages** (sommes recalculées, exactes).
-Retour au sommaire : [[00 Index]]. Notes voisines hors livre : [[Maths 01 Algebre lineaire et Hilbert]], [[Maths 08 Groupes et algebres de Lie]], [[Corde de Melde etude complete]].
+Retour au sommaire : [[00 Index]]. Notes voisines hors livre : [[Maths 01 Algebre lineaire et Hilbert]], [[Maths 08 Groupes et algebres de Lie]], [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]].
 
 ## 2. Mode d'emploi
 

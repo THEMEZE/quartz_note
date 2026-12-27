@@ -111,7 +111,7 @@ Une forme sesquilinéaire hermitienne $\varphi$ (antilinéaire à gauche, $\varp
 > - Mais $(e_n)_{n\ge2}$ n'est pas totale dans $E$ (la 1re coordonnée est continue, nulle sur $\operatorname{Vect}(e_n)_{n\ge2}$, égale à $1$ en $w$), et Parseval échoue : $\|w\|^2=1+\sum_{n\ge2}4^{-n}=\frac{13}{12}\neq\frac1{12}=\sum_{n\ge2}|\langle e_n,w\rangle|^2$ (valeurs vérifiées).
 
 > [!example]- Application : une somme de série par Parseval
-> Dans $L^2(0,L)$, $\varphi_n=\sqrt{2/L}\sin(n\pi x/L)$ est orthonormée ; $\langle\varphi_n,x(L-x)\rangle=\sqrt{2/L}\,\frac{4L^3}{(n\pi)^3}$ ($n$ impair, $0$ sinon) et $\|x(L-x)\|^2=L^5/30$. Parseval donne $\frac{L^5}{30}=\frac{32L^5}{\pi^6}\sum_{n\text{ impair}}n^{-6}$, d'où $\sum_{n\ \mathrm{impair}}n^{-6}=\pi^6/960$ (vérifié numériquement : $1{,}0014470766\ldots$). Totalité des $\varphi_n$ : [[Maths 02 Operateurs et theorie spectrale]] (§4) et [[Corde de Melde etude complete]].
+> Dans $L^2(0,L)$, $\varphi_n=\sqrt{2/L}\sin(n\pi x/L)$ est orthonormée ; $\langle\varphi_n,x(L-x)\rangle=\sqrt{2/L}\,\frac{4L^3}{(n\pi)^3}$ ($n$ impair, $0$ sinon) et $\|x(L-x)\|^2=L^5/30$. Parseval donne $\frac{L^5}{30}=\frac{32L^5}{\pi^6}\sum_{n\text{ impair}}n^{-6}$, d'où $\sum_{n\ \mathrm{impair}}n^{-6}=\pi^6/960$ (vérifié numériquement : $1{,}0014470766\ldots$). Totalité des $\varphi_n$ : [[Maths 02 Operateurs et theorie spectrale]] (§4) et [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]].
 
 ## 5. Hilbert : complétude, projection, Riesz
 
@@ -135,7 +135,7 @@ Un **Hilbert** est un préhilbertien complet. $\ell^2(\mathbb N)$ en est un (sui
 > $(c_n)$ est de Cauchy, converge vers $p\in C$ ; l'unicité vient de la même identité. Pour $F$ sous-espace : $\|x-p-tv\|^2\ge\|x-p\|^2$ pour tout $t\in\mathbb R$, $v\in F$ force $\operatorname{Re}\langle x-p,v\rangle=0$, et avec $iv$ : $\langle x-p,v\rangle=0$.
 
 > [!tip]- Lien physique
-> $\sum_n|c_n|^2=1$ pour $\psi=\sum c_n\varphi_n$ est la normalisation de la probabilité ; l'énergie de la corde est la somme des énergies modales ([[Corde de Melde etude complete]]). Espace de Fock et CCR : [[QFT 04 Espace de Fock CCR CAR]]. Algèbre linéaire pour l'apprentissage : [[IA 01 Algebre et probabilites]].
+> $\sum_n|c_n|^2=1$ pour $\psi=\sum c_n\varphi_n$ est la normalisation de la probabilité ; l'énergie de la corde est la somme des énergies modales ([[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]]). Espace de Fock et CCR : [[QFT 04 Espace de Fock CCR CAR]]. Algèbre linéaire pour l'apprentissage : [[IA 01 Algebre et probabilites]].
 
 ## Voir aussi
 - [[Maths 02 Operateurs et theorie spectrale]] : adjoint, spectre, théorème spectral.

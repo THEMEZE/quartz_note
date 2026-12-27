@@ -46,10 +46,25 @@ tags:
 22) [[22-faraday-fermi-kaluza-klein]]
 23) [[23-couverture]]
 
-## Vault
+### **Corpus**
+
+Une bibliothèque scientifique personnelle
+Un espace structuré regroupant mathématiques, physique théorique, recherche, informatique et enseignement.
+
 - [[00 Index]]
+
+Corpus/
+├── 00 Index
+├── A - Mathématiques pour la physique
+├── B - Des phonons aux champs quantiques
+├── C - Gaz de Bose 1D, Bethe, GGE
+├── D - Problèmes du millénaire
+├── E - Maths de l'IA
+└── F - Informatique
+
+
 ### A - Mathématiques pour la physique
-Espaces de Hilbert, théorie spectrale, Fourier (L¹, L², distributions), MQ, relativité, Lie, stat. La note [[Corde de Melde etude complete]] est le fil rouge Fourier/EDP.
+Espaces de Hilbert, théorie spectrale, Fourier (L¹, L², distributions), MQ, relativité, Lie, stat. La note [[Unified Science Fondamentale/Corde de Melde etude complete | Corde de Melde etude complete]] est le fil rouge Fourier/EDP.
 1) [[Maths 01 Algebre lineaire et Hilbert]]
 2) [[Maths 02 Operateurs et theorie spectrale]]
 3) [[Maths 03 Transformee de Fourier L1 L2]]
@@ -59,7 +74,7 @@ Espaces de Hilbert, théorie spectrale, Fourier (L¹, L², distributions), MQ, r
 7) [[Maths 07 Relativite et geometrie]]
 8) [[Maths 08 Groupes et algebres de Lie]]
 9) [[Maths 09 Physique statistique et dictionnaire]]
-10) [[Corde de Melde etude complete]]
+10) [[content/Unified Science Fondamentale/Corde de Melde etude complete]]
 
 ### B - Des phonons aux champs quantiques
 Mécanique analytique, oscillateurs, champ scalaire, Fock, EM, Dirac, matrice S, jauge.

@@ -9,7 +9,7 @@ tags: [maths, opérateurs, théorie-spectrale, autoadjoint, compacts, ingham, co
 > On passe des matrices (théorème spectral en dimension finie) aux opérateurs sur un Hilbert : bornés, compacts (Hilbert–Schmidt), puis **non bornés**, où le *domaine fait partie de l'opérateur* et où « symétrique $\ne$ autoadjoint ».
 > Exemple pivot : $A=-d^2/dx^2$ sur $L^2(0,L)$ avec Dirichlet, autoadjoint car $D(A^*)=D(A)$ (preuve complète), à résolvante compacte, spectre $\{(n\pi/L)^2\}$.
 > Puis : théorème spectral général (mesure spectrale, Stone), inégalité d'Ingham, commutation forte et diagonalisation simultanée, formules de commutateurs et BCH central.
-> Prérequis : [[Maths 01 Algebre lineaire et Hilbert]]. Applications : [[Corde de Melde etude complete]], [[Maths 05 Fourier et mecanique quantique]].
+> Prérequis : [[Maths 01 Algebre lineaire et Hilbert]]. Applications : [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]], [[Maths 05 Fourier et mecanique quantique]].
 
 ## 1. Dimension finie
 
@@ -123,7 +123,7 @@ $K\in\mathcal B(\mathcal H)$ est **compact** si $K(\text{boule unité})$ est rel
 > 4. **Complétude** : $F=\overline{\operatorname{Vect}(u_n)}^\perp$ est stable et $\|K|_F\|\le|\mu_n|\to0$, donc $K|_F=0$ ; on complète par une base de $F=\ker K\cap F$. Enfin $\|K-\sum_{n\le N}\mu_n|u_n\rangle\langle u_n|\|\le|\mu_{N+1}|$.
 
 > [!example]- Application : modes d'une corde sans calcul
-> $A_D^{-1}=G$ (noyau de Green ci-dessus) est Hilbert–Schmidt donc compact, autoadjoint, injectif. D'où une base propre $G\varphi_n=\mu_n\varphi_n$, $\mu_n\to0$ et $A_D\varphi_n=\mu_n^{-1}\varphi_n$ : spectre discret, valeurs propres $\to\infty$. Vérification numérique (discrétisation, $L=2$, $N=1500$) : $\mu_n\approx L^2/(n\pi)^2$ à $10^{-6}$ près et $G(-u'')=u$ pour $u=\sin(\pi x/L)$. Les modes **existent** et sont complets avant tout calcul explicite : c'est le cœur de [[Corde de Melde etude complete]].
+> $A_D^{-1}=G$ (noyau de Green ci-dessus) est Hilbert–Schmidt donc compact, autoadjoint, injectif. D'où une base propre $G\varphi_n=\mu_n\varphi_n$, $\mu_n\to0$ et $A_D\varphi_n=\mu_n^{-1}\varphi_n$ : spectre discret, valeurs propres $\to\infty$. Vérification numérique (discrétisation, $L=2$, $N=1500$) : $\mu_n\approx L^2/(n\pi)^2$ à $10^{-6}$ près et $G(-u'')=u$ pour $u=\sin(\pi x/L)$. Les modes **existent** et sont complets avant tout calcul explicite : c'est le cœur de [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]].
 
 ## 6. Théorème spectral général
 
@@ -179,7 +179,7 @@ Exponentielles $e^{i\lambda_kt}$ sur $(-T,T)$ : orthogonales ssi $\lambda_k-\lam
 > [!tip]- Application : observabilité de la corde
 > Corde fixée : $\lambda_n=n\pi c/L$, $\gamma=\pi c/L$. Pour $y=\sum a_n\sin(n\pi x/L)e^{i\lambda_nt}$, $y_x(0,t)=\sum a_n\frac{n\pi}{L}e^{i\lambda_nt}$ (pente, pas vitesse) ; pour une solution réelle on utilise les fréquences $\pm\lambda_n$, toujours séparées d'au moins $\gamma$. Ingham donne, pour $T>L/c$ :
 > $$C_1\sum n^2|a_n|^2\le\int_{-T}^T|y_x(0,t)|^2dt\le C_2\sum n^2|a_n|^2,$$
-> donc l'énergie se lit sur un bout pendant le temps $2T>2L/c$ (aller-retour d'une onde). Voir [[Corde de Melde etude complete]].
+> donc l'énergie se lit sur un bout pendant le temps $2T>2L/c$ (aller-retour d'une onde). Voir [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]].
 
 ## 8. Opérateurs qui commutent
 
@@ -234,7 +234,7 @@ Exponentielles $e^{i\lambda_kt}$ sur $(-T,T)$ : orthogonales ssi $\lambda_k-\lam
 ## Voir aussi
 - [[Maths 01 Algebre lineaire et Hilbert]] (prérequis), [[Maths 03 Transformee de Fourier L1 L2]] (spectre de $-d^2/dx^2$ sur $\mathbb R$, base de Fourier).
 - [[Maths 05 Fourier et mecanique quantique]], [[Maths 06 Fourier ponts vers Bethe]], [[Maths 08 Groupes et algebres de Lie]].
-- [[Corde de Melde etude complete]] : $B=-\partial_x^2$ autoadjoint, base de modes, corde forcée.
+- [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] : $B=-\partial_x^2$ autoadjoint, base de modes, corde forcée.
 - [[Livre F3 Operateurs et theorie spectrale]], [[Livre F2 Hilbert distributions et Sobolev]] ; matrices aléatoires et spectre : [[Livre RH3 Matrices aleatoires et corps finis]].
 - [[00 Index]].
 

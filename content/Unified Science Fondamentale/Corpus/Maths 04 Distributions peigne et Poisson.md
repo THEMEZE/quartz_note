@@ -8,7 +8,7 @@ tags: [maths, distributions, dirac, peigne, poisson, fourier, schwartz]
 > [!abstract] En bref
 > Le bon cadre pour transformer $\delta$, $1$, $e^{i\gamma k_0x}$, $\operatorname{sgn}$, $\mathrm{PV}\,1/x$ est $\mathcal S'$ (duale de $\mathcal S$), **pas** $C_c^\infty$ : $\mathcal F$ n'envoie pas $C_c^\infty$ dans lui-même.
 > On démontre : $\mathcal F:\mathcal S'\to\mathcal S'$ bijective, table de transformées usuelles (toutes constantes en $\alpha,\beta,\gamma$), **formule de Poisson** $\sum_nf(x-na)=\frac1{a\alpha}\sum_m\tilde f(k_m)e^{i\gamma k_mx}$, transformée du peigne, sommes de Riemann exponentiellement précises.
-> Prérequis : [[Maths 03 Transformee de Fourier L1 L2]] (conventions $(\alpha,\beta,\gamma)$, $\gamma=2\pi\alpha\beta$). Usage : [[Maths 05 Fourier et mecanique quantique]] (bras–kets), [[Maths 06 Fourier ponts vers Bethe]] (sommes de Bethe), [[Corde de Melde etude complete]] (§7.9 : mêmes transformées, notation $\sigma=\gamma$).
+> Prérequis : [[Maths 03 Transformee de Fourier L1 L2]] (conventions $(\alpha,\beta,\gamma)$, $\gamma=2\pi\alpha\beta$). Usage : [[Maths 05 Fourier et mecanique quantique]] (bras–kets), [[Maths 06 Fourier ponts vers Bethe]] (sommes de Bethe), [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] (§7.9 : mêmes transformées, notation $\sigma=\gamma$).
 
 ## 1. Distributions tempérées
 
@@ -109,7 +109,7 @@ $\langle\mathcal F\mathbf 1,\varphi\rangle=\int\tilde\varphi=2{,}634881$ contre 
 - [[Maths 03 Transformee de Fourier L1 L2]] : $L^1$, $L^2$, Schwartz, Zak.
 - [[Maths 05 Fourier et mecanique quantique]] : $\delta$ comme bra $\langle x|$, relation de fermeture.
 - [[Maths 06 Fourier ponts vers Bethe]] : noyau de Lieb, sommes de Bethe (piste 4).
-- [[Corde de Melde etude complete]] : transformées de $\cos,\sin$, $e^{i\Omega t}$ en $\mathcal F_{\alpha,\sigma}$.
+- [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] : transformées de $\cos,\sin$, $e^{i\Omega t}$ en $\mathcal F_{\alpha,\sigma}$.
 - [[Maths 02 Operateurs et theorie spectrale]] : spectre continu, mesure spectrale.
 - [[GHD 02 Ansatz de Bethe et limite thermodynamique]] : sommes de Bethe $\to$ intégrales.
 
@@ -117,6 +117,6 @@ $\langle\mathcal F\mathbf 1,\varphi\rangle=\int\tilde\varphi=2{,}634881$ contre 
 > 1. Espace test : $C_c^\infty$ $\to$ $\mathcal S$ (la transformée d'une fonction à support compact n'est pas à support compact) ; $\delta\in\mathcal S'$, pas $\mathcal S$.
 > 2. Formule de Poisson : $f\to\tilde f$, facteur $1/\alpha$, nœuds $2\pi n/(\gamma a)$ (annexe erronée ; version corrigée vérifiée à $2\cdot10^{-12}$).
 > 3. Preuve de $\int e^{\pm i\gamma(x-x')k}dk=\frac{2\pi}\gamma\delta$ : calcul formel seulement, rendu rigoureux par $\mathcal F\mathbf 1=\beta^{-1}\delta$ dans $\mathcal S'$.
-> 4. Conventions : aucune incohérence entre l'article, le cours (partie 04) et [[Corde de Melde etude complete]] sur la table des transformées (mêmes formules avec $\gamma\leftrightarrow\sigma$) ; voir le tableau des incohérences de [[Maths 03 Transformee de Fourier L1 L2]] (signe en temps, collision de $\gamma$).
+> 4. Conventions : aucune incohérence entre l'article, le cours (partie 04) et [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] sur la table des transformées (mêmes formules avec $\gamma\leftrightarrow\sigma$) ; voir le tableau des incohérences de [[Maths 03 Transformee de Fourier L1 L2]] (signe en temps, collision de $\gamma$).
 > 5. Vérifications additionnelles (non présentes dans les sources) : pairings $\mathbf 1$, $\operatorname{sgn}$ et peigne, ci-dessus.
 > Aucune autre erreur détectée dans les énoncés de cette note.
