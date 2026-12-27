@@ -127,6 +127,36 @@ Notes de cours et de recherche en physique.
 - [[Physique/Theories|Theories]]
 
 
+## Électro-magnetique Quantique 
+- [[Physique/cours-qed/index|Sommaire]]
+- [[laboratoires]]
+
+- [[01-corde-quantique]]
+- [[02-lagrangiens-noether]]
+- [[03-champ-electromagnetique]]
+- [[04-dirac-qed]]
+- [[05-wick-feynman]]
+- [[06-matiere-lumiere]]
+- [[07-ciel-bleu]]
+- [[08-coucher-orange]]
+- [[09-rayon-vert]]
+- [[10-voile-solaire]]
+- [[11-boucles]]
+- [[12-yang-mills-higgs]]
+
+- [[errata-exercice]]
+
+### image
+- [[anim_dipole.gif]]
+- [[anim_voile.gif]]
+- [[couleurs_soleil.png]]
+- [[feynman_compton.svg]]
+- [[mexicain.png]]
+- [[modes_corde.gif]]
+- [[niveaux.svg]]
+- [[rayleigh.png]]
+- [[rayon_vert.gif]]
+- [[voile.gif]]
 ## Recherche / sujets avancés
 
 - [[physique/gravitation-quantique/index|Gravitation quantique]]

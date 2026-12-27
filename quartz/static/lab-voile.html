@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voile solaire : mécanique orbitale</title><style>
+body{margin:0;padding:12px;font:15px system-ui,sans-serif;background:#10141c;color:#e6e9ef}
+h1{font-size:18px;margin:0 0 8px}label{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:140px}canvas{width:100%;height:auto;background:#000;border-radius:8px}
+output,.r{font-variant-numeric:tabular-nums;color:#ffd27f}
+</style></head><body><h1>Voile solaire : mécanique orbitale</h1><label>Légèreté β<input type="range" id="b" min="0" max="0.8" step="0.005" value="0.05"><output id="bo">0.05</output></label><label>Inclinaison θ (°)<input type="range" id="t" min="-80" max="80" step="1" value="35"><output id="to">35</output></label><canvas id="c" width="800" height="420"></canvas><p class="r" id="info"></p>
+<script>
+const $=id=>document.getElementById(id),cv=$("c"),g=cv.getContext("2d");
+const val=id=>{const v=+$(id).value;const o=$(id+"o");if(o)o.textContent=v;return v};
+
+let r,v,trace,t;
+function reset(){r=[1,0];v=[0,1];trace=[];t=0}
+function acc(r){const b=+$("b").value,th=+$("t").value*Math.PI/180,d=Math.hypot(...r),n=[r[0]/d,r[1]/d],c=Math.cos(th),s=Math.sin(th);
+ const N=[c*n[0]-s*n[1],c*n[1]+s*n[0]];return [0,1].map(i=>-r[i]/d**3+b*c*c/d**2*N[i])}
+function step(dt){const a=acc(r);r=[0,1].map(i=>r[i]+v[i]*dt+a[i]*dt*dt/2);const a2=acc(r);v=[0,1].map(i=>v[i]+(a[i]+a2[i])*dt/2);t+=dt}
+function frame(){val("b");val("t");const d0=Math.hypot(...r);
+ if(d0>0.15&&d0<12)for(let i=0;i<8;i++){step(.004);if(Math.hypot(...r)<.15)break}
+ trace.push(r);if(trace.length>3000)trace.shift();
+ const S=200/Math.max(1,...trace.map(p=>Math.hypot(...p))),P=p=>[400+S*p[0],210-S*p[1]];
+ g.fillStyle="#000";g.fillRect(0,0,800,420);
+ g.strokeStyle="#355";g.beginPath();g.arc(400,210,S,0,7);g.stroke();
+ g.fillStyle="#fa0";g.beginPath();g.arc(400,210,9,0,7);g.fill();
+ g.strokeStyle="#8cf";g.beginPath();trace.forEach((p,i)=>i?g.lineTo(...P(p)):g.moveTo(...P(p)));g.stroke();
+ g.fillStyle="#fff";g.beginPath();g.arc(...P(r),4,0,7);g.fill();
+ const d=Math.hypot(...r),E=(v[0]**2+v[1]**2)/2-(1-+$("b").value*(+$("t").value==0))/d;
+ $("info").textContent=`r = ${d.toFixed(2)} ua ; t = ${(t/(2*Math.PI)).toFixed(2)} an ; masse surfacique ≈ ${(+$("b").value>0?(1.53/+$("b").value).toFixed(1):"∞")} g/m²`+(+$("t").value==0?` ; énergie ${E.toFixed(3)} (${E>0?"libre":"liée"})`:"");
+ requestAnimationFrame(frame)}
+document.oninput=reset;reset();frame();
+
+</script></body></html>

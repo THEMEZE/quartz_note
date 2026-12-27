@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rayon vert : dispersion, extinction, mirage</title><style>
+body{margin:0;padding:12px;font:15px system-ui,sans-serif;background:#10141c;color:#e6e9ef}
+h1{font-size:18px;margin:0 0 8px}label{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:140px}canvas{width:100%;height:auto;background:#000;border-radius:8px}
+output,.r{font-variant-numeric:tabular-nums;color:#ffd27f}
+</style></head><body><h1>Rayon vert : dispersion, extinction, mirage</h1><label>Hauteur du centre du Soleil (″)<input type="range" id="h" min="-1100" max="1100" step="2" value="-880"><output id="ho">-880</output></label><label>Amplification de la dispersion<input type="range" id="k" min="1" max="60" step="1" value="30"><output id="ko">30</output></label><label>Grossissement vertical du mirage<input type="range" id="m" min="1" max="8" step="0.1" value="1"><output id="mo">1</output></label><label>Extinction (Rayleigh + aérosols), masse d'air<input type="range" id="e" min="0" max="80" step="1" value="38"><output id="eo">38</output></label><canvas id="c" width="800" height="420"></canvas><p class="r" id="info"></p>
+<script>
+const $=id=>document.getElementById(id),cv=$("c"),g=cv.getContext("2d");
+const val=id=>{const v=+$(id).value;const o=$(id+"o");if(o)o.textContent=v;return v};
+
+const C=[[650,"#f00"],[530,"#0f0"],[460,"#00f"]];
+const n1=l=>{const s=(1000/l)**2;return 1e-8*(8342.13+2406030/(130-s)+15997/(38.9-s))};
+function draw(){const h=val("h"),k=val("k"),mir=val("m"),e=val("e");
+ g.globalCompositeOperation="source-over";g.fillStyle="#000";g.fillRect(0,0,800,420);
+ g.globalCompositeOperation="lighter";
+ const R=960,s=0.3,hor=340;
+ C.forEach(([l,col])=>{const d=2040*(n1(l)-n1(550))/n1(550)*k;
+  const t=Math.exp(-e*0.0969*((550/l)**4.08-(550/650)**4.08));
+  g.save();g.beginPath();g.rect(0,0,800,hor);g.clip();g.globalAlpha=Math.min(1,t)**(1/2.2);g.fillStyle=col;
+  const top=h+d+R;           /* bord supérieur, en secondes d'arc */
+  if(top>0){g.translate(400,hor-top*s*mir);g.scale(s,s*mir);g.beginPath();g.arc(0,R,R,0,7);g.fill()}
+  g.restore()});
+ g.globalAlpha=1;g.globalCompositeOperation="source-over";g.fillStyle="#08131f";g.fillRect(0,hor,800,80);
+ $("info").textContent=`Dispersion réelle 650–530 nm : ${(2040*(n1(530)-n1(650))/n1(550)).toFixed(1)}″ ; affichée ×${k}. Couleurs relatives (rouge non atténué). Mirage schématisé par un étirement vertical.`}
+document.oninput=draw;draw();
+
+</script></body></html>

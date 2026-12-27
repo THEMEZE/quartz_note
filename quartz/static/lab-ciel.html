@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ciel et Soleil : Rayleigh en direct</title><style>
+body{margin:0;padding:12px;font:15px system-ui,sans-serif;background:#10141c;color:#e6e9ef}
+h1{font-size:18px;margin:0 0 8px}label{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:140px}canvas{width:100%;height:auto;background:#000;border-radius:8px}
+output,.r{font-variant-numeric:tabular-nums;color:#ffd27f}
+</style></head><body><h1>Ciel et Soleil : Rayleigh en direct</h1><label>Angle zénithal du Soleil (°)<input type="range" id="z" min="0" max="90" step="0.5" value="45"><output id="zo">45</output></label><label>Pression (atm)<input type="range" id="p" min="0" max="3" step="0.05" value="1"><output id="po">1</output></label><label>Aérosols τ(550)<input type="range" id="a" min="0" max="0.5" step="0.01" value="0"><output id="ao">0</output></label><canvas id="c" width="800" height="420"></canvas><p class="r" id="info"></p>
+<script>
+const $=id=>document.getElementById(id),cv=$("c"),g=cv.getContext("2d");
+const val=id=>{const v=+$(id).value;const o=$(id+"o");if(o)o.textContent=v;return v};
+
+const L=[];for(let l=380;l<=750;l+=5)L.push(l);
+const gauss=(l,m,a,b)=>Math.exp(-.5*((l-m)/(l<m?a:b))**2);
+const xyz=l=>[1.056*gauss(l,599.8,37.9,31)+.362*gauss(l,442,16,26.7)-.065*gauss(l,501.1,20.4,26.2),
+ .821*gauss(l,568.8,46.9,40.5)+.286*gauss(l,530.9,16.3,31.1),1.217*gauss(l,437,11.8,36)+.681*gauss(l,459,26,13.8)];
+const planck=l=>Math.pow(l,-5)/Math.expm1(1.4388e7/(l*5772));
+const tauR=l=>0.0969*Math.pow(550/l,4.08);
+const air=z=>1/(Math.cos(z*Math.PI/180)+.50572*Math.pow(96.07995-z,-1.6364));
+function rgb(S){let X=0,Y=0,Z=0;L.forEach((l,i)=>{const c=xyz(l);X+=c[0]*S[i];Y+=c[1]*S[i];Z+=c[2]*S[i]});
+ let v=[3.2406*X-1.5372*Y-.4986*Z,-.9689*X+1.8758*Y+.0415*Z,.0557*X-.204*Y+1.057*Z];const m=Math.max(...v,1e-300);
+ return "rgb("+v.map(u=>{u=Math.max(0,u/m);return Math.round(255*(u<=.0031308?12.92*u:1.055*u**(1/2.4)-.055))}).join()+")"}
+function draw(){const z=val("z"),p=val("p"),a=val("a"),m=air(z);
+ const T=L.map(l=>Math.exp(-(p*tauR(l)+a*(550/l)**1.3)*m));
+ const sun=L.map((l,i)=>planck(l)*T[i]);
+ /* diffusion simple, direction zénithale, atmosphère mince plan-parallèle */
+ const mu=Math.max(Math.cos(z*Math.PI/180),.03);
+ const sky=L.map(l=>{const t=p*tauR(l)+a*(550/l)**1.3,ms=Math.min(1/mu,m);
+   const f=Math.abs(ms-1)<1e-3?t*Math.exp(-t):(Math.exp(-t)-Math.exp(-t*ms))/(ms-1);return planck(l)*p*tauR(l)/(t||1)*f});
+ g.fillStyle=p>0?rgb(sky):"#000";g.fillRect(0,0,800,220);
+ g.fillStyle=rgb(sun);g.beginPath();g.arc(120+560*z/90,30+160*z/90,24,0,7);g.fill();
+ g.fillStyle="#000";g.fillRect(0,220,800,200);
+ L.forEach((l,i)=>{const c=xyz(l);g.fillStyle=rgb(L.map((_,j)=>j==i?1:0));g.fillRect(40+i*9.6,400-160*T[i],9,160*T[i])});
+ g.fillStyle="#fff";g.font="14px system-ui";g.fillText("Transmission directe de 380 à 750 nm (hauteur = I/I₀)",40,238);
+ $("info").textContent=`masse d'air ${m.toFixed(1)} ; I/I₀ : 450 nm = ${T[14].toExponential(2)}, 650 nm = ${T[54].toExponential(2)}. Ciel : diffusion simple au zénith (modèle qualitatif, sans ozone).`}
+document.oninput=draw;draw();
+
+</script></body></html>
