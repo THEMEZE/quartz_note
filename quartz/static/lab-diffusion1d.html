@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barrière de potentiel : réflexion et force</title><style>
+body{margin:0;padding:12px;font:15px system-ui,sans-serif;background:#10141c;color:#e6e9ef}
+h1{font-size:18px;margin:0 0 8px}label{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:140px}canvas{width:100%;height:auto;background:#000;border-radius:8px}
+output,.r{font-variant-numeric:tabular-nums;color:#ffd27f}
+</style></head><body><h1>Barrière de potentiel : réflexion et force</h1><label>Hauteur V0 (ħ = m = 1)<input type="range" id="V" min="-8" max="8" step="0.1" value="4"><output id="Vo">4</output></label><label>Largeur d<input type="range" id="d" min="0.2" max="5" step="0.1" value="2"><output id="do">2</output></label><label>Énergie E<input type="range" id="E" min="0.05" max="12" step="0.05" value="3"><output id="Eo">3</output></label><canvas id="c" width="800" height="420"></canvas><p class="r" id="info"></p>
+<script>
+const $=id=>document.getElementById(id),cv=$("c"),g=cv.getContext("2d");
+const val=id=>{const v=+$(id).value;const o=$(id+"o");if(o)o.textContent=v;return v};
+
+function R(E,V,d){if(Math.abs(E-V)<1e-9){const a=E*d*d/2;return a/(1+a)}
+ const s=E>V?Math.sin(Math.sqrt(2*(E-V))*d)**2:-(Math.sinh(Math.sqrt(2*(V-E))*d)**2),a=V*V*s/(4*E*(E-V));return a/(1+a)}
+function draw(){const V=val("V"),d=val("d"),E=val("E");
+ g.fillStyle="#000";g.fillRect(0,0,800,420);g.font="13px system-ui";
+ const X=e=>50+e/12*720,Fm=Math.max(1,...Array.from({length:240},(_,k)=>4*((k+1)/20)*R((k+1)/20,V,d)));
+ const courbe=(f,col,y0,h)=>{g.strokeStyle=col;g.beginPath();for(let k=1;k<=480;k++){const e=k/40,y=y0-h*f(e);k>1?g.lineTo(X(e),y):g.moveTo(X(e),y)}g.stroke();
+  g.fillStyle="#f55";g.beginPath();g.arc(X(E),y0-h*f(E),5,0,7);g.fill()};
+ g.strokeStyle="#555";[190,390].forEach(y=>{g.beginPath();g.moveTo(50,y);g.lineTo(770,y);g.stroke()});
+ courbe(e=>R(e,V,d),"#ffd27f",190,160);courbe(e=>4*e*R(e,V,d)/Fm,"#7f7",390,160);
+ g.fillStyle="#ffd27f";g.fillText("|r|²(E), de 0 à 1",55,20);g.fillStyle="#7f7";g.fillText(`|F|/A² = 2|r|²p²/m = 4E|r|² (maximum ${Fm.toFixed(2)})`,55,220);
+ $("info").textContent=`|r|² = ${R(E,V,d).toFixed(4)} ; |t|² = ${(1-R(E,V,d)).toFixed(4)} ; force sur l'obstacle = +${(4*E*R(E,V,d)).toFixed(3)} A²`}
+document.oninput=draw;draw();
+
+</script></body></html>

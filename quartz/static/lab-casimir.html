@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casimir : somme régularisée et température</title><style>
+body{margin:0;padding:12px;font:15px system-ui,sans-serif;background:#10141c;color:#e6e9ef}
+h1{font-size:18px;margin:0 0 8px}label{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:140px}canvas{width:100%;height:auto;background:#000;border-radius:8px}
+output,.r{font-variant-numeric:tabular-nums;color:#ffd27f}
+</style></head><body><h1>Casimir : somme régularisée et température</h1><label>Coupure χ<select id="f"><option value="e">exp(−x)</option><option value="g">exp(−x²)</option><option value="l">1/(1+x⁴)</option><option value="s">brutale (marche)</option></select></label><label>log10(ε = Lc/ℓ0)<input type="range" id="q" min="-2.5" max="-0.3" step="0.05" value="-1"><output id="qo">-1</output></label><label>Température kT / (ħπc/ℓ0)<input type="range" id="T" min="0" max="3" step="0.02" value="0.5"><output id="To">0.5</output></label><canvas id="c" width="800" height="420"></canvas><p class="r" id="info"></p>
+<script>
+const $=id=>document.getElementById(id),cv=$("c"),g=cv.getContext("2d");
+const val=id=>{const v=+$(id).value;const o=$(id+"o");if(o)o.textContent=v;return v};
+
+const chi={e:x=>Math.exp(-x),g:x=>Math.exp(-x*x),l:x=>1/(1+x**4),s:x=>x<=1?1:0},I={e:1,g:.5,l:Math.PI/4,s:.5};
+function reste(f,e){const N=Math.ceil((f=="l"?60:f=="s"?1:40)/e);let S=0;for(let n=1;n<=N;n++)S+=n*chi[f](e*n);
+ if(f=="l"){const M=(N+.5)*e;S+=(Math.PI/2-Math.atan(M*M))/(2*e*e)}return S-I[f]/(e*e)}
+function force(t){let F=-1/24;if(t>0){const th=1/t;if(th<.05)return -t/2;
+  for(let n=1;n*th<40;n++)F+=n/Math.expm1(n*th);F-=Math.PI**2/(6*th*th)}return F}
+function draw(){const f=$("f").value,q=val("q"),T=val("T");
+ g.fillStyle="#000";g.fillRect(0,0,800,420);g.font="13px system-ui";
+ const X=u=>50+(u+2.5)/2.2*320,Y=v=>200-v*900;
+ g.strokeStyle="#6cf";g.beginPath();g.moveTo(50,Y(-1/12));g.lineTo(370,Y(-1/12));g.stroke();g.fillStyle="#6cf";g.fillText("−1/12",375,Y(-1/12)+4);
+ g.strokeStyle="#ffd27f";g.beginPath();for(let k=0;k<=440;k++){const u=-2.5+k/200,v=Math.max(-.22,Math.min(.22,reste(f,10**u)));k?g.lineTo(X(u),Y(v)):g.moveTo(X(u),Y(v))}g.stroke();
+ g.fillStyle="#f55";g.beginPath();g.arc(X(q),Y(Math.max(-.22,Math.min(.22,reste(f,10**q)))),5,0,7);g.fill();
+ g.fillStyle="#fff";g.fillText("Σ g(n) − ∫g en fonction de log10 ε",50,20);
+ const X2=t=>450+t/3*320,Y2=F=>60-F*200;
+ g.strokeStyle="#555";g.beginPath();g.moveTo(450,Y2(0));g.lineTo(770,Y2(0));g.stroke();
+ g.strokeStyle="#ffd27f";g.beginPath();for(let k=0;k<=300;k++){const t=k/100,y=Y2(force(t));k?g.lineTo(X2(t),y):g.moveTo(X2(t),y)}g.stroke();
+ g.strokeStyle="#7f7";g.setLineDash([5,5]);g.beginPath();g.moveTo(X2(0),Y2(0));g.lineTo(X2(3),Y2(-1.5));g.stroke();g.setLineDash([]);
+ g.fillStyle="#f55";g.beginPath();g.arc(X2(T),Y2(force(T)),5,0,7);g.fill();
+ g.fillStyle="#fff";g.fillText("F(T) / (πħc/ℓ0²)  ; pointillés : −kT/2ℓ0",450,20);
+ $("info").textContent=`Σ − ∫ = ${reste(f,10**q).toFixed(6)} (attendu −0,083333 pour une coupure lisse) ; F(T) = ${force(T).toFixed(5)} (à T=0 : −1/24 = −0,04167)`}
+document.oninput=draw;draw();
+
+</script></body></html>

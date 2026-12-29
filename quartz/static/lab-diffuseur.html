@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Électron lié : Rayleigh, résonance, Thomson</title><style>
+body{margin:0;padding:12px;font:15px system-ui,sans-serif;background:#10141c;color:#e6e9ef}
+h1{font-size:18px;margin:0 0 8px}label{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:140px}canvas{width:100%;height:auto;background:#000;border-radius:8px}
+output,.r{font-variant-numeric:tabular-nums;color:#ffd27f}
+</style></head><body><h1>Électron lié : Rayleigh, résonance, Thomson</h1><label>log10(γ0/ω0)<input type="range" id="l" min="-8" max="-0.5" step="0.1" value="-2"><output id="lo">-2</output></label><canvas id="c" width="800" height="420"></canvas><p class="r" id="info"></p>
+<script>
+const $=id=>document.getElementById(id),cv=$("c"),g=cv.getContext("2d");
+const val=id=>{const v=+$(id).value;const o=$(id+"o");if(o)o.textContent=v;return v};
+
+function draw(){const l=val("l"),gm=10**l;
+ g.fillStyle="#000";g.fillRect(0,0,800,420);g.font="13px system-ui";
+ const xa=-2,xb=4,ya=-9,yb=17,X=u=>60+(u-xa)/(xb-xa)*720,Y=v=>390-(v-ya)/(yb-ya)*370;
+ g.strokeStyle="#333";g.fillStyle="#aaa";
+ for(let u=xa;u<=xb;u++){g.beginPath();g.moveTo(X(u),20);g.lineTo(X(u),390);g.stroke();g.fillText("10^"+u,X(u)-14,408)}
+ for(let v=-8;v<=16;v+=4){g.beginPath();g.moveTo(60,Y(v));g.lineTo(780,Y(v));g.stroke();g.fillText("10^"+v,15,Y(v)+4)}
+ const s=x=>x**4/((1-x*x)**2+(gm*x**3)**2);
+ g.strokeStyle="#ffd27f";g.lineWidth=2;g.beginPath();
+ let pts=[];for(let k=0;k<=1500;k++)pts.push(xa+(xb-xa)*k/1500);
+ for(let k=-300;k<=300;k++){const x=1+gm*k/40;if(x>0)pts.push(Math.log10(x))}
+ pts.sort((a,b)=>a-b).forEach((u,i)=>{const v=Math.max(ya,Math.log10(s(10**u)));i?g.lineTo(X(u),Y(v)):g.moveTo(X(u),Y(v))});g.stroke();g.lineWidth=1;
+ g.strokeStyle="#6cf";g.beginPath();g.moveTo(60,Y(0));g.lineTo(780,Y(0));g.stroke();
+ g.fillStyle="#6cf";g.fillText("σ = σ_Thomson",680,Y(0)-6);g.fillStyle="#fff";g.fillText("σ/σ_T en fonction de ω/ω0",70,16);
+ $("info").textContent=`pic à ω = ω0 : σ/σ_T = (ω0/γ0)² = ${(1/gm**2).toExponential(2)} ; largeur à mi-hauteur γ0 ; au-delà de ω ≈ ω0²/γ0 (≈ c/r0) le modèle classique n'est plus valable.`}
+document.oninput=draw;draw();
+
+</script></body></html>

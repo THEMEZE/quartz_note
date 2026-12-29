@@ -34,6 +34,12 @@ Cours de niveau M2 / thèse. Une seule question sert de fil : **que fait un phot
 11. [[11-boucles|Boucles et renormalisation]]
 12. [[12-yang-mills-higgs|Yang-Mills, Goldstone, Higgs]]
 
+**IV. Cours complets et exercices corrigés**
+
+- [[tqc-index|Théorie quantique des champs]] : les 136 questions du polycopié d'UJF, démontrées
+- [[ecq-index|Électrodynamique classique et quantique]] : relativité, rayonnement, lagrangien, quantification
+- [[td-index|Neuf TD corrigés]] : monopôle, Rayleigh, Proca, voile, Higgs, Casimir, Thomson
+
 **Annexes** : [[laboratoires|Laboratoires, animations et code]] · [[errata-exercice|Errata de l'exercice « ciel bleu »]]
 
 ## Conventions

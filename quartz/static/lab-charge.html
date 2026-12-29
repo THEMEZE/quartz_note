@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Champ d'une charge en mouvement uniforme</title><style>
+body{margin:0;padding:12px;font:15px system-ui,sans-serif;background:#10141c;color:#e6e9ef}
+h1{font-size:18px;margin:0 0 8px}label{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:140px}canvas{width:100%;height:auto;background:#000;border-radius:8px}
+output,.r{font-variant-numeric:tabular-nums;color:#ffd27f}
+</style></head><body><h1>Champ d'une charge en mouvement uniforme</h1><label>Vitesse β = v/c<input type="range" id="b" min="0" max="0.99" step="0.01" value="0.6"><output id="bo">0.6</output></label><label>Nombre de lignes<input type="range" id="n" min="8" max="40" step="2" value="24"><output id="no">24</output></label><canvas id="c" width="800" height="420"></canvas><p class="r" id="info"></p>
+<script>
+const $=id=>document.getElementById(id),cv=$("c"),g=cv.getContext("2d");
+const val=id=>{const v=+$(id).value;const o=$(id+"o");if(o)o.textContent=v;return v};
+
+function draw(){const b=val("b"),n=val("n"),ga=1/Math.sqrt(1-b*b);
+ g.fillStyle="#000";g.fillRect(0,0,800,420);
+ const cx=200,cy=210;g.strokeStyle="#6cf";g.lineWidth=1.4;
+ for(let i=0;i<n;i++){const t=2*Math.PI*(i+.5)/n,a=Math.atan2(ga*Math.sin(t),Math.cos(t));
+  g.beginPath();g.moveTo(cx,cy);g.lineTo(cx+185*Math.cos(a),cy+185*Math.sin(a));g.stroke()}
+ g.fillStyle="#f55";g.beginPath();g.arc(cx,cy,8,0,7);g.fill();
+ g.fillStyle="#fff";g.font="14px system-ui";g.fillText("lignes de champ (droites issues de la position actuelle)",20,20);
+ /* profils à rho=1, unités q/4πε0 */
+ const X=xi=>600+xi*45,D=xi=>Math.pow(ga*ga*xi*xi+1,1.5),M=Math.max(ga,1);
+ const courbe=(f,col,y0,h)=>{g.strokeStyle=col;g.beginPath();for(let k=0;k<=400;k++){const xi=-4+k/50,y=y0-h*f(xi);k?g.lineTo(X(xi),y):g.moveTo(X(xi),y)}g.stroke()};
+ g.strokeStyle="#555";[190,330].forEach(y=>{g.beginPath();g.moveTo(420,y);g.lineTo(780,y);g.stroke()});
+ courbe(xi=>ga/D(xi),"#ffd27f",190,150/M);courbe(xi=>ga*xi/D(xi),"#7f7",330,150);
+ g.fillStyle="#ffd27f";g.fillText(`E_y(ξ) à ρ=1 (échelle 0 à ${M.toFixed(2)})`,430,40);
+ g.fillStyle="#7f7";g.fillText("E_x(ξ) : les extrema ne dépendent pas de β",430,400);
+ $("info").textContent=`γ = ${ga.toFixed(2)} ; max E_y = ${ga.toFixed(2)} ; largeur ~ 1/γ = ${(1/ga).toFixed(2)} ; max E_x = ${(2/(3*Math.sqrt(3))).toFixed(3)}`}
+document.oninput=draw;draw();
+
+</script></body></html>

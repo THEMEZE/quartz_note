@@ -15,6 +15,28 @@ tags: [labo, python, tikz]
 ## Corde et potentiel de Higgs
 <iframe src="../static/labs/lab-corde-higgs.html" width="100%" height="640" style="border:0" title="Laboratoire corde et Higgs"></iframe>
 
+## Laboratoires des TD
+
+### Charge en mouvement uniforme
+Voir [[td-1-relativite]].
+
+<iframe src="../static/labs/lab-charge.html" width="100%" height="640" style="border:0" title="Charge en mouvement uniforme"></iframe>
+
+### Électron lié
+Voir [[td-4-electron-lie]].
+
+<iframe src="../static/labs/lab-diffuseur.html" width="100%" height="580" style="border:0" title="Électron lié"></iframe>
+
+### Effet Casimir
+Voir [[td-8-corde-casimir]].
+
+<iframe src="../static/labs/lab-casimir.html" width="100%" height="640" style="border:0" title="Effet Casimir"></iframe>
+
+### Diffusion et force sur une barrière
+Voir [[td-6-tenseur]].
+
+<iframe src="../static/labs/lab-diffusion1d.html" width="100%" height="660" style="border:0" title="Diffusion et force sur une barrière"></iframe>
+
 ## Animations
 ![[modes_corde.gif]]
 ![[anim_dipole.gif]]
@@ -29,6 +51,8 @@ tags: [labo, python, tikz]
 | `python/verif.py` | contrôles numériques, dont Klein-Nishina par traces |
 | `python/figures.py` | figures PNG et animations GIF |
 | `python/build_labs.py` | génère les laboratoires HTML |
+| `python/verif_td.py` | contrôles numériques des TD |
+| `python/build_labs_td.py` | génère les quatre laboratoires des TD |
 | `tikz/*.tex`, `tikz/compiler.sh` | schémas SVG et animations TikZ |
 
 Dépendances : `numpy`, `scipy`, `matplotlib`, `pillow` ; LaTeX, `pdftocairo`, `pdftoppm`, ImageMagick.
