@@ -31,14 +31,30 @@ tags:
 
 - [[Unified Science Fondamentale/Corpus/QFT 01 Mecanique analytique et relativiste|QFT 01 Mecanique analytique et relativiste]]
 
-$S[q]=\int_{t_0}^{t_1}L(q,\dot q,t)\,dt$, extrémités fixées, $L$ de classe $C^2$, $q$ de classe $C^2$.
-$$\delta S=\int\Big(\partial_qL-\tfrac d{dt}\partial_{\dot q}L\Big)\delta q\,dt.$$
->[!tip]+ Lemme fondamental. Si $g$ est continue et $\int g\,h=0$ pour tout $h\in C_c^\infty$, alors $g=0$.
->*Démonstration.* Si $g(t_*)>0$, $g>0$ près de $t_*$ ; une bosse positive $h$ donne $\int gh>0$. $\square$
+$S[q]=\int_{a}^{b}L(t,q,\dot q)\,dt$, extrémités fixées, $L$ et $q$ de classe $C^2$.
 
-D'où les équations d'Euler–Lagrange. Une extrémale n'est pas forcément un minimum.
-## Liens
-[[Principe de moindre action]] · [[Descente de gradient]] · [[Réseaux informés par la physique (PINN)]]
+## 1. Lemme fondamental
+>[!tip]+ Si $g$ est continue et $\int g\,h=0$ pour tout $h\in C_c^\infty(]a,b[)$, alors $g=0$.
+>*Démonstration.* Si $g(t_0)>0$, alors $g>0$ près de $t_0$ ; une fonction plateau positive $h$ donne $\int gh>0$. $\square$
+
+## 2. Euler–Lagrange
+$\frac d{d\varepsilon}S[q+\varepsilon h]\big|_0=\int\big(L_qh+L_{\dot q}\dot h\big)=\int\Big(L_q-\frac d{dt}L_{\dot q}\Big)h.$ Donc $S$ est stationnaire ssi $\frac d{dt}L_{\dot q}=L_q$.
+
+## 3. Intégrale de Beltrami
+>[!tip]+ Si $L$ ne dépend pas de $t$, alors $H=\dot qL_{\dot q}-L$ est constante.
+>*Démonstration.* $\dot H=\ddot qL_{\dot q}+\dot q\frac d{dt}L_{\dot q}-L_q\dot q-L_{\dot q}\ddot q=0$. $\square$
+
+## 4. Exemple : la brachistochrone
+Avec $y$ vers le bas, départ au repos en $y=0$ : temps $\int\sqrt{(1+y'^2)/2gy}\,dx$. Beltrami donne $y(1+y'^2)=2R$, résolu par la **cycloïde**
+$$x=R(\varphi-\sin\varphi),\qquad y=R(1-\cos\varphi).$$
+
+## 5. Stationnaire n'est pas minimal
+Pour $L=\frac12(\dot q^2-\omega^2q^2)$ sur $[0,T]$ : $S[q+h]=S[q]+\frac12\int(\dot h^2-\omega^2h^2)$. L'inégalité de Wirtinger, $\int\dot h^2\ge(\pi/T)^2\int h^2$, montre que l'extrémale est un minimum si $T<\pi/\omega$, et ne l'est plus si $T>\pi/\omega$.
+
+## 6. Contraintes
+Pour $\int G\,dt$ fixée, on applique Euler–Lagrange à $L-\lambda G$ (multiplicateur de Lagrange, sous condition de qualification).
+
+[[Principe de moindre action]] · suite : [[Descente de gradient]]
 
 ## Pour continuer
 

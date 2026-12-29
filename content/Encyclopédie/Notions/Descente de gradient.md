@@ -33,13 +33,27 @@ tags:
 
 - [[Unified Science Fondamentale/Corpus/IA 02 Optimisation et regression|IA 02 Optimisation et regression]]
 
-$\theta_{k+1}=\theta_k-\eta\nabla L(\theta_k)$ : schéma d'Euler du flot $\dot\theta=-\nabla L$.
->[!tip]+ Si $\nabla L$ est $M$-lipschitzien et $0<\eta\le1/M$, alors $L(\theta_{k+1})\le L(\theta_k)-\frac\eta2\|\nabla L(\theta_k)\|^2$.
->*Démonstration.* La borne quadratique $L(y)\le L(x)+\nabla L(x)\cdot(y-x)+\frac M2|y-x|^2$, avec $y=x-\eta\nabla L(x)$, donne une décroissance $\eta(1-M\eta/2)|\nabla L|^2\ge\frac\eta2|\nabla L|^2$. $\square$
-## Cas quadratique
-$L=\frac12\theta^TH\theta$, $H>0$ : convergence ssi $0<\eta<2/\lambda_{max}$.
-## Liens
-[[Stabilité des équilibres]] · [[Rétropropagation]] · [[Labo — Descente de gradient]]
+Références : [[IA 02 Optimisation et regression]]. $\theta_{k+1}=\theta_k-\eta\nabla f(\theta_k)$. $f$ est **$L$-lisse** si $\nabla f$ est $L$-lipschitzienne, **$\mu$-fortement convexe** si $f(y)\ge f(x)+\nabla f(x)^\top(y-x)+\frac\mu2\|y-x\|^2$.
+
+## 1. Lemme de descente
+>[!tip]+ $f(y)\le f(x)+\nabla f(x)^\top(y-x)+\frac L2\|y-x\|^2$. Donc, pour $\eta\le1/L$ : $f(\theta_{k+1})\le f(\theta_k)-\frac\eta2\|g_k\|^2$.
+>*Démonstration.* Intégrer $\nabla f(x+t(y-x))-\nabla f(x)$, de norme au plus $Lt\|y-x\|$. $\square$
+
+## 2. Cas convexe
+>[!tip]+ $f(\theta_k)-f^\star\le\dfrac{\|\theta_0-\theta^\star\|^2}{2\eta k}$.
+>*Démonstration.* Lemme et convexité : $f(\theta_{i+1})-f^\star\le\frac1{2\eta}\big(\|\theta_i-\theta^\star\|^2-\|\theta_{i+1}-\theta^\star\|^2\big)$. Sommer, et utiliser la décroissance de $f(\theta_i)$. $\square$
+
+## 3. Cas fortement convexe, $\eta=1/L$
+>[!tip]+ $\|\theta_k-\theta^\star\|^2\le(1-\mu/L)^k\|\theta_0-\theta^\star\|^2$.
+>*Démonstration.* Développer $\|\theta_i-\eta g_i-\theta^\star\|^2$, minorer $g_i^\top(\theta_i-\theta^\star)$ par la forte convexité, puis utiliser $f(\theta_i)-f^\star\ge\|g_i\|^2/2L$. $\square$
+
+## 4. Quadratique : analyse exacte
+$f=\frac12\theta^\top H\theta$, $H$ de valeurs propres dans $[\mu,L]$ : chaque mode est multiplié par $1-\eta\lambda$. Convergence ssi $\eta<2/L$ ; pas optimal $2/(\mu+L)$, facteur $\frac{\kappa-1}{\kappa+1}$ avec $\kappa=L/\mu$.
+
+## 5. Lien avec les EDO
+C'est le schéma d'Euler de $\dot\theta=-\nabla f$, et la condition $\eta<2/L$ est sa stabilité ([[Schémas numériques pour les EDO]], [[Stabilité des équilibres]]).
+
+[[Labo — Descente de gradient]] · suite : [[Rétropropagation]]
 
 ## Pour continuer
 

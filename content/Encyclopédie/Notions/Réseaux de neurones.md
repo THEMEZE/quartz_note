@@ -33,11 +33,31 @@ tags:
 
 - [[Unified Science Fondamentale/Corpus/IA 04 Theorie de l apprentissage|IA 04 Theorie de l apprentissage]]
 
-$f_\theta=\varphi_N\circ A_N\circ\dots\circ\varphi_1\circ A_1$, $A_l(a)=W_la+b_l$. Sans non-linéarité, la composée reste affine.
-## Approximation
-Une couche cachée de largeur libre, avec activation continue non polynomiale, approche uniformément toute fonction continue sur un compact (Leshno et al., 1993). Ce résultat ne dit rien de l'apprentissage ni de la généralisation.
-## Liens
-[[Softmax et distribution de Boltzmann]] · [[Convolution]] · [[Réseaux informés par la physique (PINN)]]
+$f_\theta=A_N\circ\varphi\circ A_{N-1}\circ\dots\circ\varphi\circ A_1$, avec $A_l$ affine.
+
+## 1. Approximation : preuve en dimension 1
+>[!tip]+ Toute $f$ continue sur $[0,1]$ est approchée uniformément par un réseau ReLU à une couche cachée.
+>*Démonstration.* Soit $g$ l'interpolation affine par morceaux de $f$ aux points $x_k=k/n$, de pentes $s_k$. Alors, sur $[0,1]$,
+>$$g(x)=f(0)+s_0\,\mathrm{ReLU}(x)+\sum_{k=1}^{n-1}(s_k-s_{k-1})\,\mathrm{ReLU}(x-x_k).$$
+>Par continuité uniforme, $\|f-g\|_\infty\to0$. $\square$
+
+En dimension supérieure : théorème d'approximation universelle (admis ; Leshno et al., 1993). Il ne dit **rien** sur la largeur nécessaire en pratique, l'apprentissage ou la généralisation.
+
+## 2. Initialisation (He)
+Poids centrés indépendants de variance $\sigma^2$, biais nuls, entrées symétriques : $\mathbb E[z_l^2]=n\sigma^2\,\mathbb E[\mathrm{ReLU}(z_{l-1})^2]=\tfrac{n\sigma^2}2\mathbb E[z_{l-1}^2]$. La variance est conservée ssi $\sigma^2=2/n$.
+
+## 3. Sortie et perte
+| Tâche | Sortie | Perte |
+|---|---|---|
+| régression | identité | quadratique |
+| classification | [[Softmax et distribution de Boltzmann]] | entropie croisée |
+
+Avec softmax $p$ et cible $y$ : $\partial\ell/\partial z=p-y$. *Preuve :* $\ell=-\sum y_iz_i+\ln\sum e^{z_j}$.
+
+## 4. Structure
+Imposer une symétrie (translation : [[Convolution]]) réduit le nombre de paramètres ([[Symétrie et invariance]]).
+
+Suite : [[Réseaux informés par la physique (PINN)]]
 
 ## Pour continuer
 
