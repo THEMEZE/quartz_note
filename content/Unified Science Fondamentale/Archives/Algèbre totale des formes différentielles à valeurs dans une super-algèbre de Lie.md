@@ -20,7 +20,7 @@ Une **super-connexion** s’écrit :
 $$
 \mathcal A = \omega + e + \psi \in \Omega^1(U)\otimes \mathfrak g  
 $$
-(voir [[content/Unified Science Fondamentale/Supergravité]])
+(voir [[Unified Science Fondamentale/Supergravité]])
 # 2. Formes différentielles
 
 ## Définition

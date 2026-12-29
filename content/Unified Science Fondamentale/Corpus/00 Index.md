@@ -16,7 +16,7 @@ tags: [index]
 
 ## Mathématiques pour la physique
 
-Espaces de Hilbert, théorie spectrale, Fourier (L¹, L², distributions), MQ, relativité, Lie, stat. La note [[content/Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] est le fil rouge Fourier/EDP.
+Espaces de Hilbert, théorie spectrale, Fourier (L¹, L², distributions), MQ, relativité, Lie, stat. La note [[Unified Science Fondamentale/Corpus/Corde de Melde etude complete]] est le fil rouge Fourier/EDP.
 
 - [[Maths 01 Algebre lineaire et Hilbert]]
 - [[Maths 02 Operateurs et theorie spectrale]]
