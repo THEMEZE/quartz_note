@@ -15,24 +15,24 @@ tags:
 
 ## Étapes
 
-- [ ] 1. [[Trajectoires, chemins et champs]] · n1 · *partiel*
-- [ ] 2. [[Mécanique du point]] · n1 · *partiel*
+- [ ] 1. [[Trajectoires, chemins et champs]] · n1 · *rédigé (à relire)*
+- [ ] 2. [[Mécanique du point]] · n1 · *rédigé (à relire)*
 - [ ] 3. [[Principe de moindre action]] · n3 · *rédigé (à relire)*
-- [ ] 4. [[Métrique]] · n2 · *partiel*
+- [ ] 4. [[Métrique]] · n2 · *rédigé (à relire)*
 - [ ] 5. [[Mécanique lagrangienne]] · n3 · *rédigé (à relire)*
 - [ ] 6. [[Théorème de Noether]] · n3 · *rédigé (à relire)*
 - [ ] 7. [[Transformée de Legendre]] · n3 · *rédigé (à relire)*
 - [ ] 8. [[Mécanique hamiltonienne]] · n3 · *rédigé (à relire)*
 - [ ] 9. [[Crochet de Poisson]] · n3 · *rédigé (à relire)*
 - [ ] 10. [[Théorème de Liouville]] · n3 · *rédigé (à relire)*
-- [ ] 11. [[Géométrie symplectique]] · n4 · *à rédiger*
-- [ ] 12. [[Relativité restreinte]] · n2 · *partiel*
-- [ ] 13. [[Champs classiques]] · n3 · *partiel*
-- [ ] 14. [[Théorie lagrangienne des champs]] · n4 · *à rédiger*
+- [ ] 11. [[Géométrie symplectique]] · n4 · *rédigé (à relire)*
+- [ ] 12. [[Relativité restreinte]] · n2 · *rédigé (à relire)*
+- [ ] 13. [[Champs classiques]] · n3 · *rédigé (à relire)*
+- [ ] 14. [[Théorie lagrangienne des champs]] · n4 · *rédigé (à relire)*
 - [ ] 15. [[Théorème de Noether pour les champs]] · n4 · *rédigé (à relire)*
 - [ ] 16. [[Tenseur énergie-impulsion]] · n4 · *rédigé (à relire)*
-- [ ] 17. [[Champs électromagnétiques]] · n4 · *à rédiger*
-- [ ] 18. [[Théorie quantique des champs]] · n5 · *à rédiger*
+- [ ] 17. [[Champs électromagnétiques]] · n4 · *rédigé (à relire)*
+- [ ] 18. [[Théorie quantique des champs]] · n5 · *rédigé (à relire)*
 
 > [!warning]- Prérequis supposés (hors parcours)
 > [[Analyse]] · [[Algèbre linéaire (fiche)|Algèbre linéaire]] · [[Équations différentielles]] · [[Forme différentielle]] · [[Électromagnétisme]] · [[Électrodynamique relativiste]] · [[Seconde quantification]]

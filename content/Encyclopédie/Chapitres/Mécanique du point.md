@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Mécanique classique"
 niveau: 1
 niveau_label: "Fondations (L1)"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Trajectoires, chemins et champs]]"
@@ -26,7 +26,7 @@ tags:
 # Mécanique du point
 
 > [!abstract] Cinématique, lois de Newton, Frenet
-> **Mécanique classique** · niveau 1 (Fondations (L1)) · statut : partiel
+> **Mécanique classique** · niveau 1 (Fondations (L1)) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -38,16 +38,16 @@ tags:
 - [[Physique/IPSA/ipsa-mecanique-point/index|index]]
 - [[Physique/Mécanique du Solide/III - Mécanique du point au solide (nD)|III - Mécanique du point au solide (nD)]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Cinématique
+$\vec v=\dot{\vec r}$, $\vec a=\dot{\vec v}$. Frenet : $\vec a=\dot v\,\vec T+\frac{v^2}{\rho}\vec N$.
+## Lois de Newton
+En référentiel galiléen : $\dot{\vec p}=\vec F$, $\vec p=m\vec v$ ; actions réciproques opposées.
+## Théorèmes
+$\dot E_c=\vec F\cdot\vec v$ ; si $\vec F=-\nabla V(\vec r)$, $E=\tfrac12mv^2+V$ est conservée. $\dot{\vec L}_O=\vec r\times\vec F$.
+>[!example]- Chute avec frottement linéaire
+>$m\dot v=mg-\gamma v$, $v(t)=\frac{mg}{\gamma}(1-e^{-\gamma t/m})$ pour $v(0)=0$.
+## Liens
+[[Équations différentielles]] · [[Systèmes de points]] · [[Mécanique lagrangienne]]
 
 ## Pour continuer
 
@@ -56,6 +56,7 @@ tags:
 - [[Gravitation classique]]
 - [[Mécanique lagrangienne]]
 - [[Mécanique des fluides]]
+- [[Rotation en mécanique classique]]
 - [[Fondements de la mécanique quantique]]
 - [[Relativité restreinte]]
 

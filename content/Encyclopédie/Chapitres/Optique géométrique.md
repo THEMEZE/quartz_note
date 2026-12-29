@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Ondes, optique et électromagnétisme"
 niveau: 1
 niveau_label: "Fondations (L1)"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Analyse]]"
@@ -21,7 +21,7 @@ tags:
 # Optique géométrique
 
 > [!abstract] Rayons, Fermat, instruments
-> **Ondes, optique et électromagnétisme** · niveau 1 (Fondations (L1)) · statut : partiel
+> **Ondes, optique et électromagnétisme** · niveau 1 (Fondations (L1)) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -31,16 +31,16 @@ tags:
 
 - [[Physique/IPSA/ipsa-tp/index|index]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Principe de Fermat
+Le chemin optique $\int n\,ds$ est stationnaire.
+>[!tip]+ Snell–Descartes. $n_1\sin i_1=n_2\sin i_2$.
+>*Démonstration.* Annuler la dérivée de $n_1\sqrt{a^2+x^2}+n_2\sqrt{b^2+(d-x)^2}$. $\square$
+## Lentille mince (conditions de Gauss)
+$\frac1{\overline{OA'}}-\frac1{\overline{OA}}=\frac1{f'}$, grandissement $\gamma=\overline{OA'}/\overline{OA}$.
+## Analogie
+Fermat ↔ Maupertuis : l'optique géométrique est la limite courte longueur d'onde, comme la mécanique classique pour la quantique.
+## Liens
+[[Calcul des variations]] · [[Optique ondulatoire]]
 
 ## Pour continuer
 

@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Théories des champs"
 niveau: 4
 niveau_label: "Master 2"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Théorie lagrangienne des champs]]"
@@ -23,23 +23,22 @@ tags:
 # Champs électromagnétiques
 
 > [!abstract] À rédiger
-> **Théories des champs** · niveau 4 (Master 2) · statut : à rédiger
+> **Théories des champs** · niveau 4 (Master 2) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Théorie lagrangienne des champs]] (n4)
 - [[Électrodynamique relativiste]] (n3)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Formes
+$A=A_\mu dx^\mu$, $F=dA$, donc $dF=0$ (Maxwell homogènes). Jauge : $A\to A+d\chi$ laisse $F$.
+## Action (unités de Heaviside–Lorentz, $c=1$, $-+++$)
+$$S=\int\Big(-\tfrac14F_{\mu\nu}F^{\mu\nu}+A_\mu J^\mu\Big)d^4x.$$
+Euler–Lagrange : $\partial_\mu F^{\mu\nu}=-J^\nu$. Invariance de jauge (au bord près) ssi $\partial_\mu J^\mu=0$.
+## Géométrie
+$A$ est une [[Connexion]] $U(1)$ (à un facteur $iq$ près), $F$ sa [[Courbure]].
+## Liens
+[[Électrodynamique relativiste]] · [[Théories de jauge]]
 
 ## Pour continuer
 

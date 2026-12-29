@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Thermodynamique et physique statistique"
 niveau: 4
 niveau_label: "Master 2"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Entropie]]"
@@ -21,23 +21,23 @@ tags:
 # Thermodynamique de l'information
 
 > [!abstract] Entropie de Shannon, Landauer
-> **Thermodynamique et physique statistique** · niveau 4 (Master 2) · statut : à rédiger
+> **Thermodynamique et physique statistique** · niveau 4 (Master 2) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Entropie]] (n2)
 - [[Probabilités]] (n2)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Shannon
+$H=-\sum p\log_2p$ bits : longueur moyenne minimale de codage (à moins d'un bit par symbole près).
+## Landauer
+Effacer un bit dissipe au moins $k_BT\ln2$ (environnement à $T$, bits initialement équiprobables).
+## Maxwell et Szilard
+Le démon extrait au plus $k_BT\ln2$ par bit mesuré ; l'effacement de sa mémoire paie la dette.
+## IA
+Entropie croisée $H(p,q)=H(p)+D(p\|q)$ : perte de classification.
+## Liens
+[[Entropie]] · [[Information quantique]] · [[Softmax et distribution de Boltzmann]]
 
 ## Pour continuer
 

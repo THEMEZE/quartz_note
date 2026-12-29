@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Fondements mathématiques"
 niveau: 3
 niveau_label: "Master 1"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Analyse]]"
@@ -22,22 +22,20 @@ tags:
 # Topologie
 
 > [!abstract] Continuité, connexité, homotopie
-> **Fondements mathématiques** · niveau 3 (Master 1) · statut : à rédiger
+> **Fondements mathématiques** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Analyse]] (n1)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Définitions
+Topologie : famille d'ouverts stable par réunions quelconques et intersections finies. $f$ **continue** si $f^{-1}$(ouvert) est ouvert. **Compact** : de tout recouvrement ouvert on extrait un fini. **Connexe** : non réunion de deux ouverts disjoints non vides.
+>[!tip]+ L'image continue d'un compact est compacte.
+>*Démonstration.* Tirer en arrière un recouvrement ouvert de l'image, extraire, repousser. $\square$
+## Homotopie
+$\pi_1(X)$ : lacets à déformation près. $\pi_1(S^1)=\mathbb Z$, $\pi_1(SO(3))=\mathbb Z/2$ (voir [[SU(2) et SO(3)]]).
+## Liens
+[[Cohomologie]] · [[Variété différentielle]] · [[Théories topologiques des champs]]
 
 ## Pour continuer
 

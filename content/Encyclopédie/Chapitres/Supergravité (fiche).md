@@ -1,10 +1,10 @@
 ---
-title: Supergravité
+title: "Supergravité"
 type: chapitre
-domaine: Physique théorique avancée
+domaine: "Physique théorique avancée"
 niveau: 5
-niveau_label: Doctorat
-status: partiel
+niveau_label: "Doctorat"
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Supersymétrie]]"
@@ -13,8 +13,8 @@ prerequisites:
 related:
   - "[[Super-algèbre de Lie (fiche)|Super-algèbre de Lie]]"
 sources:
-  - "[[content/Unified Science Fondamentale/Supergravité|Supergravité]]"
-  - "[[content/Unified Science Fondamentale/ChatGPT-Super-connexion en supergravité|ChatGPT-Super-connexion en supergravité]]"
+  - "[[Unified Science Fondamentale/Supergravité|Supergravité]]"
+  - "[[Unified Science Fondamentale/The Theory of Everything/sources/Unified Science Fondamentale/ChatGPT-Super-connexion en supergravité|ChatGPT-Super-connexion en supergravité]]"
 paths:
   - "[[Parcours F]]"
   - "[[Parcours G]]"
@@ -26,7 +26,7 @@ tags:
 # Supergravité
 
 > [!abstract] Super-connexion, MacDowell–Mansouri, 11D
-> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : partiel
+> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -36,21 +36,21 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[content/Unified Science Fondamentale/Supergravité|Supergravité]]
-- [[content/Unified Science Fondamentale/ChatGPT-Super-connexion en supergravité|ChatGPT-Super-connexion en supergravité]]
+- [[Unified Science Fondamentale/Supergravité|Supergravité]]
+- [[Unified Science Fondamentale/The Theory of Everything/sources/Unified Science Fondamentale/ChatGPT-Super-connexion en supergravité|ChatGPT-Super-connexion en supergravité]]
 
-> [!note] Note de référence existante : [[content/Unified Science Fondamentale/Supergravité]]
+> [!note] Note de référence existante : [[Supergravité]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Idée
+Supersymétrie locale : deux transformations composées donnent une translation locale, donc la gravité.
+## Champs ($\mathcal N=1$, 4D)
+Vierbein $e^a$, connexion $\omega^{ab}$, gravitino $\psi$ (spin 3/2).
+## Super-connexion
+$\mathbb A=\tfrac12\omega^{ab}J_{ab}+e^aP_a+\bar\psi Q$ ; sa courbure contient courbure, torsion (avec terme $\bar\psi\gamma\psi$) et champ de Rarita–Schwinger.
+## 11D
+Métrique, 3-forme, gravitino : $128+128$ degrés sur couche.
+## Liens
+[[Courbure]] · [[Théorie M]] · [[Super-algèbre de Lie (fiche)|Super-algèbre de Lie]]
 
 ## Pour continuer
 

@@ -1,10 +1,10 @@
 ---
-title: Problème de Kepler
+title: "Problème de Kepler"
 type: chapitre
-domaine: Mécanique classique
+domaine: "Mécanique classique"
 niveau: 3
-niveau_label: Master 1
-status: partiel
+niveau_label: "Master 1"
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Lois de conservation en dynamique]]"
@@ -12,7 +12,7 @@ prerequisites:
 related:
   - "[[Vecteur de Runge–Lenz–Laplace]]"
 sources:
-  - "[[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]"
+  - "[[Physique/Mécanique du Solide/V - Théorème de Varignon généralisé et théorie des moments (nD)|V - Théorème de Varignon généralisé et théorie des mome]]"
 paths:
   - "[[Parcours G]]"
   - "[[Parcours H]]"
@@ -24,7 +24,7 @@ tags:
 # Problème de Kepler
 
 > [!abstract] Coniques, hodographe
-> **Mécanique classique** · niveau 3 (Master 1) · statut : partiel
+> **Mécanique classique** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -33,18 +33,18 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]
+- [[Physique/Mécanique du Solide/V - Théorème de Varignon généralisé et théorie des moments (nD)|V - Théorème de Varignon généralisé et théorie des mome]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Réduction
+Deux corps → particule de masse $\mu$ dans $V=-k/r$. $\vec L$ constant : mouvement plan, $r^2\dot\theta=L/\mu$.
+## Binet
+Avec $u=1/r$ : $u''+u=\mu k/L^2$, d'où
+$$r=\frac{p}{1+e\cos\theta},\quad p=\frac{L^2}{\mu k},\quad e=\sqrt{1+\frac{2EL^2}{\mu k^2}}.$$
+$E<0$ ellipse, $E=0$ parabole, $E>0$ hyperbole.
+## Lois de Kepler
+Aires : $\dot{\mathcal A}=L/2\mu$. Périodes : $T^2=4\pi^2\mu a^3/k$.
+## Liens
+[[Vecteur de Runge–Lenz–Laplace]] · [[Précession de Mercure]]
 
 ## Pour continuer
 

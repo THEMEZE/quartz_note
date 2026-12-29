@@ -4,7 +4,7 @@ type: notion
 domaine: "Relativité et gravitation"
 niveau: 3
 niveau_label: "Master 1"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Métrique]]"
@@ -22,7 +22,7 @@ tags:
 # Géodésique
 
 > [!abstract] Extremum de longueur, autoparallèle
-> **Relativité et gravitation** · niveau 3 (Master 1) · statut : à rédiger
+> **Relativité et gravitation** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -30,10 +30,13 @@ tags:
 - [[Principe de moindre action]] (n3)
 
 ## Définition
-
-## Propriétés
-
+Courbe autoparallèle : $\ddot x^\lambda+\Gamma^\lambda_{\mu\nu}\dot x^\mu\dot x^\nu=0$.
+>[!tip]+ Ce sont les extrémales de $\int\tfrac12g_{\mu\nu}\dot x^\mu\dot x^\nu d\lambda$.
+>*Démonstration.* Euler–Lagrange : $\frac d{d\lambda}(g_{\sigma\nu}\dot x^\nu)=\tfrac12\partial_\sigma g_{\mu\nu}\dot x^\mu\dot x^\nu$ ; symétriser donne les Christoffel. $\square$
 ## Exemples
+Droites du plan ; grands cercles de la sphère ; chute libre en [[Relativité générale]] (temps propre localement maximal).
+## Liens
+[[Connexion]] · [[Mécanique lagrangienne]]
 
 ## Pour continuer
 

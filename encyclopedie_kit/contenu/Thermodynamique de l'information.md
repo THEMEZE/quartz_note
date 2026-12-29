@@ -1,0 +1,10 @@
+## Shannon
+$H=-\sum p\log_2p$ bits : longueur moyenne minimale de codage (à moins d'un bit par symbole près).
+## Landauer
+Effacer un bit dissipe au moins $k_BT\ln2$ (environnement à $T$, bits initialement équiprobables).
+## Maxwell et Szilard
+Le démon extrait au plus $k_BT\ln2$ par bit mesuré ; l'effacement de sa mémoire paie la dette.
+## IA
+Entropie croisée $H(p,q)=H(p)+D(p\|q)$ : perte de classification.
+## Liens
+[[Entropie]] · [[Information quantique]] · [[Softmax et distribution de Boltzmann]]

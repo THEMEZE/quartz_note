@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Mécanique classique"
 niveau: 2
 niveau_label: "Licence (L2–L3)"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Mécanique du point]]"
@@ -24,7 +24,7 @@ tags:
 # Systèmes de points
 
 > [!abstract] Centre d'inertie, Koenig, forces intérieures
-> **Mécanique classique** · niveau 2 (Licence (L2–L3)) · statut : partiel
+> **Mécanique classique** · niveau 2 (Licence (L2–L3)) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -35,16 +35,16 @@ tags:
 - [[Physique/Mécanique du Solide/III - Mécanique du point au solide (nD)|III - Mécanique du point au solide (nD)]]
 - [[Physique/Mécanique du Solide/IV - Dynamique des systèmes matériels — formulation tensorielle et métrique (nD , torseur)|IV - Dynamique des systèmes matériels — formulation ten]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Centre d'inertie
+$M\vec r_G=\sum m_i\vec r_i$, $\vec P=M\vec v_G$.
+## Théorèmes généraux (référentiel galiléen)
+$\dot{\vec P}=\vec F^{ext}$ ; $\dot{\vec L}_O=\vec M_O^{ext}$ ($O$ fixe, forces internes réciproques et centrales).
+>[!tip]+ Kœnig. $E_c=\tfrac12Mv_G^2+E_c^*$, $\vec L_O=\vec{OG}\times M\vec v_G+\vec L^*$.
+>*Démonstration.* Poser $\vec v_i=\vec v_G+\vec v_i^*$ ; les termes croisés contiennent $\sum m_i\vec v_i^*=0$ (et $\sum m_i\vec r_i^*=0$). $\square$
+## Énergie
+Les forces internes peuvent travailler (ressort, explosion).
+## Liens
+[[Lois de conservation en dynamique]] · [[Mécanique du solide]]
 
 ## Pour continuer
 

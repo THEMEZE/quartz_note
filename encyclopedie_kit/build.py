@@ -91,6 +91,12 @@ for t, n in nodes.items():
 def L(t):
     if t not in nodes: return f'[[{t}]]'
     n = nodes[t]; return f"[[{n['file']}|{t}]]" if n['file'] != t else f"[[{t}]]"
+def fixlinks(txt):
+    """[[Titre]] -> [[Titre (fiche)|Titre]] quand la fiche a été renommée (échappe | dans les tableaux)."""
+    def line(l):
+        bar = '\\|' if l.startswith('|') else '|'
+        return re.sub(r'(?<!!)\[\[([^\]|#\\]+)\]\]', lambda m: f"[[{nodes[m[1]]['file']}{bar}{m[1]}]]" if m[1] in nodes and nodes[m[1]]['file'] != m[1] else m[0], l)
+    return '\n'.join(line(l) for l in txt.split('\n'))
 q = lambda x: '"' + x.replace('"', '\\"') + '"'
 dname = dict(doms)
 
@@ -117,7 +123,7 @@ for t in order:
     if n['file'] != t and t in stems:
         b += [f'> [!note] Note de référence existante : [[{t}]]', '']
     if st == 2:
-        b += [open(cf, encoding='utf-8').read().strip(), '']
+        b += [fixlinks(open(cf, encoding='utf-8').read().strip()), '']
     elif n['ty'] == 'C':
         b += ['## Plan type (à adapter)', '',
               '1. **Cadre et conventions** : espaces, métrique, notations, signes.',
@@ -169,7 +175,7 @@ write('Rapport de cohérence.md', '\n'.join(rp) + '\n')
 
 # ---------- explorateur interactif ----------
 slug = lambda s: re.sub(r'[?#]', '', s.replace('&', '-and-').replace(' ', '-'))
-SH = dict(M='Maths', C='Méca. classique', O='Ondes & EM', T='Thermo & stat', Q='Quantique', R='Relativité', F='Champs', A='Avancée')
+SH = dict(M='Maths', C='Méca. classique', O='Ondes & EM', T='Thermo & stat', Q='Quantique', R='Relativité', F='Champs', A='Avancée', K='Chimie', I='Info & IA')
 data = dict(dom=[dict(k=k, n=v, s=SH.get(k, k)) for k, v in doms], niv=NIV,
             nodes=[dict(t=t, ty=n['ty'], d=n['d'], n=n['n'], p=n['p'], r=n['r'], s=n['s'], st=n['st'], u=slug(f'Encyclopédie/{n["dir"]}/{n["file"]}')) for t, n in ((t, nodes[t]) for t in order)],
             par=[dict(k=p['k'], n=p['n'], o=p['o'], s=p['s'], u=slug(f'Encyclopédie/Parcours/{p["fname"]}')) for p in paths])

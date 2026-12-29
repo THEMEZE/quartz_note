@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Mécanique quantique"
 niveau: 2
 niveau_label: "Licence (L2–L3)"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Physique des ondes]]"
@@ -23,23 +23,23 @@ tags:
 # Fondements de la mécanique quantique
 
 > [!abstract] Expériences fondatrices, dualité
-> **Mécanique quantique** · niveau 2 (Licence (L2–L3)) · statut : à rédiger
+> **Mécanique quantique** · niveau 2 (Licence (L2–L3)) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Physique des ondes]] (n2)
 - [[Mécanique du point]] (n1)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Faits fondateurs
+Corps noir (Planck, $E=h\nu$), effet photoélectrique ($E_c=h\nu-W$), spectres discrets, diffraction d'électrons ($\lambda=h/p$), Stern–Gerlach (spin).
+## Schrödinger libre
+L'onde $e^{i(px-Et)/\hbar}$ avec $E=p^2/2m$ suggère $i\hbar\partial_t\psi=-\frac{\hbar^2}{2m}\Delta\psi$ (heuristique, pas une démonstration).
+## Born
+$|\psi|^2$ densité de probabilité.
+>[!example]- Puits infini de largeur $L$
+>$\psi_n=\sqrt{2/L}\sin\frac{n\pi x}L$, $E_n=\frac{n^2\pi^2\hbar^2}{2mL^2}$.
+## Liens
+[[Formalisme quantique]] · [[Physique des ondes]]
 
 ## Pour continuer
 

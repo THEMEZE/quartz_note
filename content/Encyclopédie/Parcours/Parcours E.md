@@ -15,23 +15,23 @@ tags:
 
 ## Étapes
 
-- [ ] 1. [[Algèbre linéaire (fiche)|Algèbre linéaire]] · n1 · *partiel*
-- [ ] 2. [[Analyse]] · n1 · *partiel*
-- [ ] 3. [[Topologie]] · n3 · *à rédiger*
-- [ ] 4. [[Géométrie différentielle]] · n3 · *partiel*
-- [ ] 5. [[Variété différentielle]] · n3 · *à rédiger*
-- [ ] 6. [[Métrique]] · n2 · *partiel*
-- [ ] 7. [[Tenseur]] · n3 · *partiel*
-- [ ] 8. [[Calcul tensoriel]] · n3 · *partiel*
-- [ ] 9. [[Connexion]] · n4 · *partiel*
-- [ ] 10. [[Courbure]] · n4 · *partiel*
+- [ ] 1. [[Algèbre linéaire (fiche)|Algèbre linéaire]] · n1 · *rédigé (à relire)*
+- [ ] 2. [[Analyse]] · n1 · *rédigé (à relire)*
+- [ ] 3. [[Topologie]] · n3 · *rédigé (à relire)*
+- [ ] 4. [[Géométrie différentielle]] · n3 · *rédigé (à relire)*
+- [ ] 5. [[Variété différentielle]] · n3 · *rédigé (à relire)*
+- [ ] 6. [[Métrique]] · n2 · *rédigé (à relire)*
+- [ ] 7. [[Tenseur]] · n3 · *rédigé (à relire)*
+- [ ] 8. [[Calcul tensoriel]] · n3 · *rédigé (à relire)*
+- [ ] 9. [[Connexion]] · n4 · *rédigé (à relire)*
+- [ ] 10. [[Courbure]] · n4 · *rédigé (à relire)*
 - [ ] 11. [[Principe de moindre action]] · n3 · *rédigé (à relire)*
-- [ ] 12. [[Géodésique]] · n3 · *à rédiger*
-- [ ] 13. [[Relativité restreinte]] · n2 · *partiel*
-- [ ] 14. [[Relativité générale]] · n4 · *à rédiger*
-- [ ] 15. [[Équations d'Einstein]] · n4 · *partiel*
-- [ ] 16. [[Précession de Mercure]] · n4 · *partiel*
-- [ ] 17. [[Gravitation quantique]] · n5 · *à rédiger*
+- [ ] 12. [[Géodésique]] · n3 · *rédigé (à relire)*
+- [ ] 13. [[Relativité restreinte]] · n2 · *rédigé (à relire)*
+- [ ] 14. [[Relativité générale]] · n4 · *rédigé (à relire)*
+- [ ] 15. [[Équations d'Einstein]] · n4 · *rédigé (à relire)*
+- [ ] 16. [[Précession de Mercure]] · n4 · *rédigé (à relire)*
+- [ ] 17. [[Gravitation quantique]] · n5 · *rédigé (à relire)*
 
 > [!warning]- Prérequis supposés (hors parcours)
 > [[Trajectoires, chemins et champs]] · [[Mécanique du point]] · [[Problème de Kepler]] · [[Théorie quantique des champs]]

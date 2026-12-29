@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Fondements mathématiques"
 niveau: 1
 niveau_label: "Fondations (L1)"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites: []
 related:
@@ -23,7 +23,7 @@ tags:
 # Algèbre linéaire
 
 > [!abstract] Espaces vectoriels, bases, dualité
-> **Fondements mathématiques** · niveau 1 (Fondations (L1)) · statut : partiel
+> **Fondements mathématiques** · niveau 1 (Fondations (L1)) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -35,16 +35,16 @@ tags:
 
 > [!note] Note de référence existante : [[Algèbre linéaire]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Cadre
+Espace vectoriel $E$ sur $\mathbb K$, dual $E^*$, base $(e_i)$, base duale $e^i(e_j)=\delta^i_j$.
+>[!tip]+ Théorème du rang. $\dim E=\dim\ker u+\mathrm{rg}\,u$.
+>*Démonstration.* Compléter une base de $\ker u$ ; les images des vecteurs ajoutés forment une base de $\mathrm{Im}\,u$. $\square$
+## Changement de base
+$e'_j=P^i{}_je_i$ : les composantes varient en $v'=P^{-1}v$, les formes en $\omega'=\omega P$, les endomorphismes en $A'=P^{-1}AP$.
+## Spectral
+Une matrice hermitienne est diagonalisable dans une base orthonormée à valeurs propres réelles.
+## Liens
+[[Espace de Hilbert]] · [[Tenseur]] · [[Exponentielle de matrice]]
 
 ## Pour continuer
 
@@ -55,8 +55,11 @@ tags:
 - [[Métrique]]
 - [[Tenseur]]
 - [[Groupe de Lie]]
+- [[Exponentielle de matrice]]
+- [[Groupe spécial orthogonal]]
 - [[Électrostatique]]
 - [[Relativité restreinte]]
+- [[Descente de gradient]]
 
 ## Notions liées
 

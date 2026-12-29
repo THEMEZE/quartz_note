@@ -6,3 +6,7 @@
    Une fiche avec un fichier `contenu/` passe en statut « rédigé (à relire) ».
 5. Pour éditer une fiche directement dans Obsidian à la place, supprimer `generated: true` dans son en-tête : le script ne l'écrasera plus.
 6. `Rapport de cohérence.md` signale cycles, niveaux incohérents et sources introuvables.
+
+## Labos, GIF, Python
+- Pages interactives : `quartz/static/labo/`.
+- GIF et programmes : `content/Encyclopédie/Labo/`.

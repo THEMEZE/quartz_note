@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Théories des champs"
 niveau: 4
 niveau_label: "Master 2"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Champs classiques]]"
@@ -22,23 +22,22 @@ tags:
 # Théorie lagrangienne des champs
 
 > [!abstract] Densité lagrangienne, Euler–Lagrange des champs
-> **Théories des champs** · niveau 4 (Master 2) · statut : à rédiger
+> **Théories des champs** · niveau 4 (Master 2) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Champs classiques]] (n3)
 - [[Mécanique lagrangienne]] (n3)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Action
+$S=\int\mathcal L(\phi,\partial\phi,x)\,d^4x$.
+## Euler–Lagrange
+$$\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\phi)}-\frac{\partial\mathcal L}{\partial\phi}=0.$$
+*Démonstration :* $\delta S=0$, intégration par parties, variations nulles au bord ([[Calcul des variations]]).
+>[!example]- Scalaire ($-+++$)
+>$\mathcal L=-\tfrac12\partial_\mu\phi\,\partial^\mu\phi-\tfrac12m^2\phi^2$ donne $(\Box-m^2)\phi=0$.
+## Liens
+[[Théorème de Noether pour les champs]]
 
 ## Pour continuer
 

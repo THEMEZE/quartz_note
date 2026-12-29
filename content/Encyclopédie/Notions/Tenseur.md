@@ -1,17 +1,17 @@
 ---
-title: Tenseur
+title: "Tenseur"
 type: notion
-domaine: Fondements mathématiques
+domaine: "Fondements mathématiques"
 niveau: 3
-niveau_label: Master 1
-status: partiel
+niveau_label: "Master 1"
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Algèbre linéaire (fiche)|Algèbre linéaire]]"
   - "[[Métrique]]"
 related: []
 sources:
-  - "[[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]"
+  - "[[Physique/Mécanique du Solide/VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace,]]"
 paths:
   - "[[Parcours E]]"
 tags:
@@ -22,7 +22,7 @@ tags:
 # Tenseur
 
 > [!abstract] Objet multilinéaire, loi de transformation
-> **Fondements mathématiques** · niveau 3 (Master 1) · statut : partiel
+> **Fondements mathématiques** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -31,13 +31,18 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]
+- [[Physique/Mécanique du Solide/VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace,]]
 
 ## Définition
-
-## Propriétés
-
-## Exemples
+Application multilinéaire $T:(E^*)^p\times E^q\to\mathbb K$ ; composantes $T^{i_1\dots i_p}{}_{j_1\dots j_q}$.
+## Loi de transformation
+Chaque indice haut se transforme avec $\partial x'/\partial x$, chaque indice bas avec $\partial x/\partial x'$. Une égalité tensorielle vraie dans une carte l'est dans toutes.
+## Opérations
+Produit $\otimes$, contraction (un haut et un bas), symétrisation $T_{(\mu\nu)}$, antisymétrisation $T_{[\mu\nu]}$.
+>[!example]- Exemples physiques
+>Inertie $I_{ij}$, contraintes $\sigma_{ij}$, métrique $g_{\mu\nu}$, Faraday $F_{\mu\nu}$.
+## Attention
+$\Gamma^\lambda{}_{\mu\nu}$ n'est **pas** un tenseur ([[Connexion]]). En IA, « tenseur » désigne souvent un simple tableau multidimensionnel.
 
 ## Pour continuer
 

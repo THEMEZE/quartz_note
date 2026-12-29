@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Physique théorique avancée"
 niveau: 5
 niveau_label: "Doctorat"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Relativité générale]]"
@@ -21,23 +21,21 @@ tags:
 # Gravitation quantique
 
 > [!abstract] Canonique, boucles, cordes
-> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : à rédiger
+> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Relativité générale]] (n4)
 - [[Théorie quantique des champs]] (n5)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Problème
+$[G_N]=\text{masse}^{-2}$ ($\hbar=c=1$) : la théorie perturbative d'Einstein n'est pas renormalisable ; elle reste une théorie effective valable sous $M_{Pl}\approx1{,}22\times10^{19}$ GeV.
+## Approches
+Canonique (Wheeler–DeWitt), boucles, cordes et holographie, sécurité asymptotique. Aucune n'est confirmée.
+## Indice semi-classique
+$S_{BH}=\frac{k_Bc^3A}{4G\hbar}$, $T_H=\frac{\hbar c^3}{8\pi GMk_B}$.
+## Liens
+[[Équations d'Einstein]] · [[Entropie]] · [[Théorie des cordes]]
 
 ## Pour continuer
 

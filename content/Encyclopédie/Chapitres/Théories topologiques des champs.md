@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Physique théorique avancée"
 niveau: 5
 niveau_label: "Doctorat"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Cohomologie]]"
@@ -20,23 +20,23 @@ tags:
 # Théories topologiques des champs
 
 > [!abstract] Chern–Simons, invariants
-> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : à rédiger
+> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Cohomologie]] (n4)
 - [[Théories de jauge]] (n4)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Définition
+Observables indépendantes de la métrique.
+## Chern–Simons (3D)
+$S=\frac{k}{4\pi}\int\mathrm{tr}\big(A\wedge dA+\tfrac23A\wedge A\wedge A\big)$ ; équations : $F=0$. $k\in\mathbb Z$ pour l'invariance par grandes transformations de jauge (groupe compact, normalisation adaptée).
+## Invariants
+Les boucles de Wilson donnent des invariants de nœuds (Witten : polynôme de Jones pour $SU(2)$, argument physique).
+## Atiyah
+Foncteur des cobordismes vers les espaces vectoriels.
+## Liens
+[[Cohomologie]] · [[Courbure]]
 
 ## Pour continuer
 

@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Physique théorique avancée"
 niveau: 5
 niveau_label: "Doctorat"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Théorie quantique des champs]]"
@@ -22,23 +22,25 @@ tags:
 # Théorie des cordes
 
 > [!abstract] À rédiger
-> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : à rédiger
+> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Théorie quantique des champs]] (n5)
 - [[Relativité générale]] (n4)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Action de Polyakov
+$S=-\frac{1}{4\pi\alpha'}\int d^2\sigma\sqrt{-h}\,h^{ab}\partial_aX^\mu\partial_bX_\mu$.
+## Dimension critique
+Annulation de l'anomalie conforme : 26 (bosonique, avec tachyon), 10 (supercordes).
+## Spectre
+La corde fermée contient un état sans masse de spin 2 : le graviton.
+## Dualité T
+$R\leftrightarrow\alpha'/R$ échange impulsion et enroulement.
+## Statut
+Pas de vérification expérimentale à ce jour, à ma connaissance.
+## Liens
+[[Séries de Fourier]] (modes) · [[Théorie M]]
 
 ## Pour continuer
 

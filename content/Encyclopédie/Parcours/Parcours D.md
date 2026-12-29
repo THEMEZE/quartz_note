@@ -15,22 +15,22 @@ tags:
 
 ## Étapes
 
-- [ ] 1. [[Thermodynamique]] · n1 · *partiel*
-- [ ] 2. [[Probabilités]] · n2 · *à rédiger*
-- [ ] 3. [[Entropie]] · n2 · *à rédiger*
-- [ ] 4. [[Physique statistique classique]] · n3 · *partiel*
-- [ ] 5. [[Ensembles statistiques]] · n3 · *à rédiger*
-- [ ] 6. [[Transitions de phase]] · n3 · *partiel*
-- [ ] 7. [[Phénomènes de transport]] · n3 · *partiel*
-- [ ] 8. [[Fondements de la mécanique quantique]] · n2 · *à rédiger*
-- [ ] 9. [[Espace de Hilbert]] · n3 · *à rédiger*
-- [ ] 10. [[Observable et état]] · n3 · *à rédiger*
-- [ ] 11. [[Formalisme quantique]] · n3 · *à rédiger*
-- [ ] 12. [[Dynamique quantique]] · n3 · *partiel*
-- [ ] 13. [[Statistique quantique]] · n4 · *à rédiger*
-- [ ] 14. [[Quantification]] · n4 · *à rédiger*
-- [ ] 15. [[Seconde quantification]] · n4 · *à rédiger*
-- [ ] 16. [[Fluides quantiques de lumière]] · n5 · *partiel*
+- [ ] 1. [[Thermodynamique]] · n1 · *rédigé (à relire)*
+- [ ] 2. [[Probabilités]] · n2 · *rédigé (à relire)*
+- [ ] 3. [[Entropie]] · n2 · *rédigé (à relire)*
+- [ ] 4. [[Physique statistique classique]] · n3 · *rédigé (à relire)*
+- [ ] 5. [[Ensembles statistiques]] · n3 · *rédigé (à relire)*
+- [ ] 6. [[Transitions de phase]] · n3 · *rédigé (à relire)*
+- [ ] 7. [[Phénomènes de transport]] · n3 · *rédigé (à relire)*
+- [ ] 8. [[Fondements de la mécanique quantique]] · n2 · *rédigé (à relire)*
+- [ ] 9. [[Espace de Hilbert]] · n3 · *rédigé (à relire)*
+- [ ] 10. [[Observable et état]] · n3 · *rédigé (à relire)*
+- [ ] 11. [[Formalisme quantique]] · n3 · *rédigé (à relire)*
+- [ ] 12. [[Dynamique quantique]] · n3 · *rédigé (à relire)*
+- [ ] 13. [[Statistique quantique]] · n4 · *rédigé (à relire)*
+- [ ] 14. [[Quantification]] · n4 · *rédigé (à relire)*
+- [ ] 15. [[Seconde quantification]] · n4 · *rédigé (à relire)*
+- [ ] 16. [[Fluides quantiques de lumière]] · n5 · *rédigé (à relire)*
 
 > [!warning]- Prérequis supposés (hors parcours)
 > [[Analyse]] · [[Théorème de Liouville]] · [[Physique des ondes]] · [[Mécanique du point]] · [[Algèbre linéaire (fiche)|Algèbre linéaire]] · [[Équations différentielles]] · [[Mécanique hamiltonienne]] · [[Optique non linéaire et solitons]]

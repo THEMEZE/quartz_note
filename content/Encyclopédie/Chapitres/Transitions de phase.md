@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Thermodynamique et physique statistique"
 niveau: 3
 niveau_label: "Master 1"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Ensembles statistiques]]"
@@ -21,7 +21,7 @@ tags:
 # Transitions de phase
 
 > [!abstract] Paramètre d'ordre, criticalité
-> **Thermodynamique et physique statistique** · niveau 3 (Master 1) · statut : partiel
+> **Thermodynamique et physique statistique** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -31,16 +31,16 @@ tags:
 
 - [[Aggregation Physique-Chimie/LP/L.P. 15 - T2 - Transitions de phase|L.P. 15 - T2 - Transitions de phase]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Ehrenfest et au-delà
+Premier ordre : saut d'une dérivée première de $G$ (chaleur latente). Continu : paramètre d'ordre continu, susceptibilité divergente.
+## Clapeyron
+$\frac{dP}{dT}=\frac{L}{T\Delta v}$.
+## Landau (champ moyen)
+$F=a(T-T_c)m^2+bm^4$, $a,b>0$ : $m=\pm\sqrt{a(T_c-T)/2b}$, exposant $\beta=\tfrac12$. Les exposants réels diffèrent en basse dimension (Ising 2D : $1/8$).
+## Brisure de symétrie
+Le minimum choisit un signe que $F$ ne privilégie pas : même mécanisme que Higgs ([[Modèle standard]]).
+## Liens
+[[Renormalisation]]
 
 ## Pour continuer
 

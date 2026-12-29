@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Thermodynamique et physique statistique"
 niveau: 1
 niveau_label: "Fondations (L1)"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Analyse]]"
@@ -26,7 +26,7 @@ tags:
 # Thermodynamique
 
 > [!abstract] Variables d'état, principes, gaz réels, machines
-> **Thermodynamique et physique statistique** · niveau 1 (Fondations (L1)) · statut : partiel
+> **Thermodynamique et physique statistique** · niveau 1 (Fondations (L1)) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -39,16 +39,19 @@ tags:
 - [[Aggregation Physique-Chimie/LP/L.P. 13 - T0 - Évolution et condition d’équilibre d’un système thermodynamique fermé|L.P. 13 - T0 - Évolution et condition d’équilibre d’un ]]
 - [[Aggregation Physique-Chimie/LP/L.P. 14 -T0 - Machines thermiques réelles|L.P. 14 -T0 - Machines thermiques réelles]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Principes
+0. L'équilibre thermique définit la température.
+1. $\Delta U=W+Q$.
+2. $\Delta S\ge\int\delta Q/T_{ext}$.
+3. $S\to$ constante quand $T\to0$ (nulle pour un cristal parfait à fondamental non dégénéré).
+## Potentiels
+$dU=TdS-PdV+\mu dN$ ; $F=U-TS$, $H=U+PV$, $G=H-TS$. Maxwell : $(\partial S/\partial V)_T=(\partial P/\partial T)_V$.
+## Carnot
+Rendement maximal $1-T_f/T_c$.
+## Gaz
+Parfait : $PV=nRT$. Van der Waals (modèle) : $(P+an^2/V^2)(V-nb)=nRT$.
+## Liens
+[[Transformée de Legendre]] · [[Entropie]]
 
 ## Pour continuer
 

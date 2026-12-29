@@ -8,16 +8,16 @@ generated: true
 
 ## Niveau 2 — Licence (L2–L3)
 
-- [[Relativité restreinte]] *(chapitre, partiel)*
-- [[Mécanique relativiste]] *(chapitre, à rédiger)*
+- [[Relativité restreinte]] *(chapitre, rédigé (à relire))*
+- [[Mécanique relativiste]] *(chapitre, rédigé (à relire))*
 
 ## Niveau 3 — Master 1
 
-- [[Électrodynamique relativiste]] *(chapitre, à rédiger)*
-- [[Géodésique]] *(notion, à rédiger)*
+- [[Électrodynamique relativiste]] *(chapitre, rédigé (à relire))*
+- [[Géodésique]] *(notion, rédigé (à relire))*
 
 ## Niveau 4 — Master 2
 
-- [[Relativité générale]] *(chapitre, à rédiger)*
-- [[Équations d'Einstein]] *(chapitre, partiel)*
-- [[Précession de Mercure]] *(notion, partiel)*
+- [[Relativité générale]] *(chapitre, rédigé (à relire))*
+- [[Équations d'Einstein]] *(chapitre, rédigé (à relire))*
+- [[Précession de Mercure]] *(notion, rédigé (à relire))*

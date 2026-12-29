@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Ondes, optique et électromagnétisme"
 niveau: 3
 niveau_label: "Master 1"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Magnétostatique]]"
@@ -24,23 +24,22 @@ tags:
 # Électromagnétisme
 
 > [!abstract] Maxwell, énergie, rayonnement
-> **Ondes, optique et électromagnétisme** · niveau 3 (Master 1) · statut : à rédiger
+> **Ondes, optique et électromagnétisme** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Magnétostatique]] (n2)
 - [[Physique des ondes]] (n2)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Maxwell (vide avec sources)
+$$\nabla\cdot E=\tfrac{\rho}{\varepsilon_0},\ \nabla\cdot B=0,\ \nabla\times E=-\partial_tB,\ \nabla\times B=\mu_0j+\mu_0\varepsilon_0\partial_tE.$$
+La divergence de la dernière donne $\partial_t\rho+\nabla\cdot j=0$.
+## Ondes
+Dans le vide : $\Delta E=\mu_0\varepsilon_0\partial_t^2E$, $c=1/\sqrt{\mu_0\varepsilon_0}$.
+## Poynting
+$\partial_tu+\nabla\cdot S=-j\cdot E$, $u=\frac{\varepsilon_0E^2}2+\frac{B^2}{2\mu_0}$, $S=E\times B/\mu_0$.
+## Liens
+[[Électrodynamique relativiste]] · [[Champs électromagnétiques]] · [[Physique des ondes]]
 
 ## Pour continuer
 

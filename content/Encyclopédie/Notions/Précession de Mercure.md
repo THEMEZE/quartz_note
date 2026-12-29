@@ -1,10 +1,10 @@
 ---
-title: Précession de Mercure
+title: "Précession de Mercure"
 type: notion
-domaine: Relativité et gravitation
+domaine: "Relativité et gravitation"
 niveau: 4
-niveau_label: Master 2
-status: partiel
+niveau_label: "Master 2"
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Problème de Kepler]]"
@@ -12,7 +12,7 @@ prerequisites:
 related:
   - "[[Vecteur de Runge–Lenz–Laplace]]"
 sources:
-  - "[[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]"
+  - "[[Physique/Mécanique du Solide/V - Théorème de Varignon généralisé et théorie des moments (nD)|V - Théorème de Varignon généralisé et théorie des mome]]"
 paths:
   - "[[Parcours E]]"
 tags:
@@ -23,7 +23,7 @@ tags:
 # Précession de Mercure
 
 > [!abstract] Perturbation 1/r³ de Kepler
-> **Relativité et gravitation** · niveau 4 (Master 2) · statut : partiel
+> **Relativité et gravitation** · niveau 4 (Master 2) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -32,13 +32,16 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]
+- [[Physique/Mécanique du Solide/V - Théorème de Varignon généralisé et théorie des moments (nD)|V - Théorème de Varignon généralisé et théorie des mome]]
 
-## Définition
-
-## Propriétés
-
-## Exemples
+## Équation de l'orbite dans Schwarzschild
+Avec $u=1/r$ et $h=r^2d\phi/d\tau$ :
+$$u''+u=\frac{GM}{h^2}+\frac{3GM}{c^2}u^2.$$
+## Résultat perturbatif (premier ordre)
+$$\Delta\phi=\frac{6\pi GM}{c^2a(1-e^2)}\ \text{par orbite}.$$
+Pour Mercure : environ $43''$ par siècle, en plus des perturbations planétaires newtoniennes.
+## Lien
+Le terme en $u^2$ brise la [[Symétrie cachée SO(n+1)]] : le [[Vecteur de Runge–Lenz–Laplace]] tourne.
 
 ## Pour continuer
 

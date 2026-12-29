@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Mécanique quantique"
 niveau: 3
 niveau_label: "Master 1"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Fondements de la mécanique quantique]]"
@@ -24,7 +24,7 @@ tags:
 # Formalisme quantique
 
 > [!abstract] Postulats, commutateurs, spectres
-> **Mécanique quantique** · niveau 3 (Master 1) · statut : à rédiger
+> **Mécanique quantique** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -32,16 +32,18 @@ tags:
 - [[Espace de Hilbert]] (n3)
 - [[Observable et état]] (n3)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Postulats
+1. États : [[Observable et état]] sur un Hilbert.
+2. Observables auto-adjointes ; règle de Born.
+3. Évolution unitaire ([[Dynamique quantique]]).
+4. Composition : produit tensoriel.
+5. Particules identiques : états symétriques (bosons) ou antisymétriques (fermions).
+## Commutateurs
+$[x,p]=i\hbar$. Observables compatibles (spectre discret) : commutent, base propre commune.
+## Oscillateur
+$a=\sqrt{\frac{m\omega}{2\hbar}}(x+\frac{ip}{m\omega})$, $[a,a^\dagger]=1$, $H=\hbar\omega(a^\dagger a+\tfrac12)$.
+## Liens
+[[Quantification]] · [[Algèbre de Lie]]
 
 ## Pour continuer
 

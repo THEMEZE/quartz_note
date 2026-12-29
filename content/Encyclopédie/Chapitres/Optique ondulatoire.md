@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Ondes, optique et électromagnétisme"
 niveau: 2
 niveau_label: "Licence (L2–L3)"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Physique des ondes]]"
@@ -21,23 +21,23 @@ tags:
 # Optique ondulatoire
 
 > [!abstract] Diffraction, interférences, polarisation
-> **Ondes, optique et électromagnétisme** · niveau 2 (Licence (L2–L3)) · statut : à rédiger
+> **Ondes, optique et électromagnétisme** · niveau 2 (Licence (L2–L3)) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Physique des ondes]] (n2)
 - [[Optique géométrique]] (n1)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Interférences
+Deux ondes cohérentes : $I=I_1+I_2+2\sqrt{I_1I_2}\cos\Delta\varphi$. Young : interfrange $\lambda D/a$.
+## Diffraction de Fraunhofer
+L'amplitude lointaine est la [[Transformée de Fourier (fiche)|Transformée de Fourier]] de la transmittance. Fente $a$ : $I\propto\mathrm{sinc}^2(\pi a\sin\theta/\lambda)$ ($\mathrm{sinc}\,x=\sin x/x$). Critère de Rayleigh (ouverture circulaire) : $1{,}22\,\lambda/D$.
+## Réseau
+$a(\sin\theta-\sin i)=m\lambda$.
+## Polarisation
+Malus : $I=I_0\cos^2\alpha$.
+## Liens
+[[Spectroscopie infrarouge FTIR]] · [[Inégalité de Heisenberg]]
 
 ## Pour continuer
 

@@ -1,10 +1,10 @@
 ---
-title: Calcul tensoriel
+title: "Calcul tensoriel"
 type: chapitre
-domaine: Fondements mathématiques
+domaine: "Fondements mathématiques"
 niveau: 3
-niveau_label: Master 1
-status: partiel
+niveau_label: "Master 1"
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Tenseur]]"
@@ -12,9 +12,9 @@ prerequisites:
 related:
   - "[[Mécanique du solide]]"
 sources:
-  - "[[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]"
-  - "[[VIII - Opérateurs différentiels métriques|VIII - Opérateurs différentiels métriques]]"
-  - "[[IX - Opérateurs différentiels et métrique en coordonnées curvilignes|VIII - Opérateurs différentiels et métrique en coordonn]]"
+  - "[[Physique/Mécanique du Solide/VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace,]]"
+  - "[[Physique/Mécanique du Solide/VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VII - Cinématique et géométrie différentielle des référ]]"
+  - "[[Physique/Mécanique du Solide/VIII - Opérateurs différentiels métriques|VIII - Opérateurs différentiels métriques]]"
 paths:
   - "[[Parcours E]]"
   - "[[Parcours H]]"
@@ -26,7 +26,7 @@ tags:
 # Calcul tensoriel
 
 > [!abstract] Opérateurs différentiels métriques, coordonnées curvilignes
-> **Fondements mathématiques** · niveau 3 (Master 1) · statut : partiel
+> **Fondements mathématiques** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -35,20 +35,18 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VI - Cinématique et géométrie différentielle des référe]]
-- [[VIII - Opérateurs différentiels métriques|VIII - Opérateurs différentiels métriques]]
-- [[IX - Opérateurs différentiels et métrique en coordonnées curvilignes|VIII - Opérateurs différentiels et métrique en coordonn]]
+- [[Physique/Mécanique du Solide/VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace,]]
+- [[Physique/Mécanique du Solide/VII - Cinématique et géométrie différentielle des référentiels — formulation tensorielle|VII - Cinématique et géométrie différentielle des référ]]
+- [[Physique/Mécanique du Solide/VIII - Opérateurs différentiels métriques|VIII - Opérateurs différentiels métriques]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Dérivée covariante
+$\nabla_\mu V^\nu=\partial_\mu V^\nu+\Gamma^\nu_{\mu\lambda}V^\lambda$, $\nabla_\mu\omega_\nu=\partial_\mu\omega_\nu-\Gamma^\lambda_{\mu\nu}\omega_\lambda$.
+## Opérateurs en coordonnées curvilignes
+$$\mathrm{div}\,V=\frac1{\sqrt{|g|}}\partial_\mu(\sqrt{|g|}V^\mu),\qquad\Delta f=\frac1{\sqrt{|g|}}\partial_\mu\big(\sqrt{|g|}g^{\mu\nu}\partial_\nu f\big).$$
+>[!example]- Sphériques
+>$\sqrt g=r^2\sin\theta$ : $\Delta f=\frac1{r^2}\partial_r(r^2\partial_rf)+\frac1{r^2\sin\theta}\partial_\theta(\sin\theta\,\partial_\theta f)+\frac1{r^2\sin^2\theta}\partial_\phi^2f$.
+## Liens
+[[Connexion]] · [[Métrique]]
 
 ## Pour continuer
 

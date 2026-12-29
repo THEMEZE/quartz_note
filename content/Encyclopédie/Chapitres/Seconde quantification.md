@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Mécanique quantique"
 niveau: 4
 niveau_label: "Master 2"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Quantification]]"
@@ -21,22 +21,22 @@ tags:
 # Seconde quantification
 
 > [!abstract] Fock, opérateurs a, a†
-> **Mécanique quantique** · niveau 4 (Master 2) · statut : à rédiger
+> **Mécanique quantique** · niveau 4 (Master 2) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Quantification]] (n4)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Espace de Fock
+$\mathcal F=\bigoplus_{N\ge0}\mathcal H_N^{sym\ ou\ anti}$.
+## Relations
+Bosons : $[a_i,a_j^\dagger]=\delta_{ij}$. Fermions : $\{c_i,c_j^\dagger\}=\delta_{ij}$, d'où $(c_i^\dagger)^2=0$ (Pauli).
+## Opérateurs à un corps
+$\hat O=\sum_{ij}\langle i|o|j\rangle a_i^\dagger a_j$.
+## Champ
+$\hat\psi(x)=\sum\phi_i(x)a_i$ ; nombre $\hat N=\int\hat\psi^\dagger\hat\psi$.
+## Liens
+[[Théorie quantique des champs]] · [[Super-algèbre de Lie (fiche)|Super-algèbre de Lie]]
 
 ## Pour continuer
 

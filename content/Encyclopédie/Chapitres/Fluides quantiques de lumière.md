@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Ondes, optique et électromagnétisme"
 niveau: 5
 niveau_label: "Doctorat"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Optique non linéaire et solitons]]"
@@ -22,7 +22,7 @@ tags:
 # Fluides quantiques de lumière
 
 > [!abstract] Hydrodynamique de Madelung, polaritons
-> **Ondes, optique et électromagnétisme** · niveau 5 (Doctorat) · statut : partiel
+> **Ondes, optique et électromagnétisme** · niveau 5 (Doctorat) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -33,16 +33,17 @@ tags:
 
 - [[Physique/Quantum fluids of light|Quantum fluids of light]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Modèle (champ moyen)
+$$i\hbar\partial_t\psi=\Big(-\frac{\hbar^2}{2m}\Delta+V+g|\psi|^2\Big)\psi.$$
+## Madelung
+$\psi=\sqrt n\,e^{i\theta}$, $v=\hbar\nabla\theta/m$ : $\partial_tn+\nabla\cdot(nv)=0$ et
+$$m\,\partial_tv=-\nabla\Big(\tfrac12mv^2+V+gn-\frac{\hbar^2}{2m}\frac{\Delta\sqrt n}{\sqrt n}\Big).$$
+## Bogoliubov
+$\hbar\omega=\sqrt{\varepsilon_k(\varepsilon_k+2gn)}$, $\varepsilon_k=\hbar^2k^2/2m$ ($g>0$) : sonore aux grandes longueurs d'onde, $c=\sqrt{gn/m}$.
+## Réalisations
+Polaritons en microcavité (système pompé et dissipatif : ajouter ces termes), lumière en milieu Kerr.
+## Liens
+[[Optique non linéaire et solitons]] · [[Mécanique des fluides]]
 
 ## Pour continuer
 

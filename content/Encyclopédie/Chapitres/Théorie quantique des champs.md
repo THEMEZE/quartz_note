@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Théories des champs"
 niveau: 5
 niveau_label: "Doctorat"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Théorie lagrangienne des champs]]"
@@ -22,7 +22,7 @@ tags:
 # Théorie quantique des champs
 
 > [!abstract] Propagateurs, Feynman
-> **Théories des champs** · niveau 5 (Doctorat) · statut : à rédiger
+> **Théories des champs** · niveau 5 (Doctorat) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -30,16 +30,16 @@ tags:
 - [[Seconde quantification]] (n4)
 - [[Relativité restreinte]] (n2)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Champ libre scalaire
+$\hat\phi(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2\omega_p}}\big(a_pe^{ip\cdot x}+a_p^\dagger e^{-ip\cdot x}\big)$, $\omega_p=\sqrt{p^2+m^2}$.
+## Propagateur de Feynman ($-+++$)
+$\tilde D_F=\frac{-i}{p^2+m^2-i\epsilon}$.
+## Perturbation
+Dyson + Wick → diagrammes de Feynman ; la série est en général asymptotique.
+## Statut
+Construction rigoureuse connue en basse dimension ; les théories réalistes en 4D sont traitées perturbativement ou sur réseau.
+## Liens
+[[Seconde quantification]] · [[Renormalisation]] · [[Intégrale de chemin]]
 
 ## Pour continuer
 

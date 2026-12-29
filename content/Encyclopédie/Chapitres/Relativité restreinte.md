@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Relativité et gravitation"
 niveau: 2
 niveau_label: "Licence (L2–L3)"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Mécanique du point]]"
@@ -26,7 +26,7 @@ tags:
 # Relativité restreinte
 
 > [!abstract] Lorentz, espace-temps, quadrivecteurs
-> **Relativité et gravitation** · niveau 2 (Licence (L2–L3)) · statut : partiel
+> **Relativité et gravitation** · niveau 2 (Licence (L2–L3)) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -38,16 +38,16 @@ tags:
 - [[Aggregation Physique-Chimie/LP/L.P. 06 - M3 - Cinématique relativiste & expérience de Michelson-Morle|L.P. 06 - M3 - Cinématique relativiste & expérience de ]]
 - [[Aggregation Physique-Chimie/LP/L.P. 07 - M0 - Dynamique relativiste|L.P. 07 - M0 - Dynamique relativiste]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Postulats
+Principe de relativité ; $c$ invariante.
+## Lorentz (boost selon $x$)
+$ct'=\gamma(ct-\beta x)$, $x'=\gamma(x-\beta ct)$, $\gamma=(1-\beta^2)^{-1/2}$.
+## Intervalle (signature $-+++$)
+$ds^2=-c^2dt^2+dx^2+dy^2+dz^2$, invariant. Temps propre $d\tau=dt/\gamma$.
+## Conséquences
+Dilatation des durées, contraction des longueurs, relativité de la simultanéité ; rapidités additives ($\beta=\tanh\varphi$).
+## Liens
+[[Métrique]] · [[Mécanique relativiste]] · [[Groupe de Lie]]
 
 ## Pour continuer
 

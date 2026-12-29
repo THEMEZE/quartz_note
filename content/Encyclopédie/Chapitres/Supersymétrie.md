@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Physique théorique avancée"
 niveau: 5
 niveau_label: "Doctorat"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Super-algèbre de Lie (fiche)|Super-algèbre de Lie]]"
@@ -22,7 +22,7 @@ tags:
 # Supersymétrie
 
 > [!abstract] Supermultiplets
-> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : partiel
+> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -33,16 +33,15 @@ tags:
 
 - [[Mathématique/Algèbre/Algèbre graduée|Algèbre graduée]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Algèbre ($\mathcal N=1$, 4D)
+$\{Q_\alpha,\bar Q_{\dot\beta}\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu$ ([[Super-algèbre de Lie (fiche)|Super-algèbre de Lie]], signature $+---$).
+>[!tip]+ Énergie positive. $\sum_\alpha\{Q_\alpha,Q_\alpha^\dagger\}=4P^0$, donc $\langle H\rangle\ge0$, nul ssi le vide est invariant.
+## Multiplets
+Même masse, spins différant de ½ ; autant de degrés bosoniques que fermioniques. Chiral : scalaire complexe + fermion de Weyl.
+## Statut
+Aucun superpartenaire observé à ce jour, à ma connaissance.
+## Liens
+[[Supergravité (fiche)|Supergravité]]
 
 ## Pour continuer
 

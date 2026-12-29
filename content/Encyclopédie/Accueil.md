@@ -20,6 +20,11 @@ generated: true
 - [[Parcours F|F — Mathématiques et physique théorique avancée]] (22 étapes)
 - [[Parcours G|G — Le fil de Noether]] (17 étapes)
 - [[Parcours H|H — Déjà rédigé : Mécanique du Solide I → VIII]] (12 étapes)
+- [[Parcours I|I — Les rotations, de la géométrie au spin]] (11 étapes)
+- [[Parcours J|J — Les équations différentielles, langage des sciences]] (10 étapes)
+- [[Parcours K|K — Fourier, de la corde à la molécule]] (10 étapes)
+- [[Parcours L|L — De la variation à l'intelligence artificielle]] (9 étapes)
+- [[Parcours M|M — Mathématiques et chimie]] (8 étapes)
 
 ## Par domaine
 
@@ -31,6 +36,8 @@ generated: true
 - [[Relativité et gravitation]]
 - [[Théories des champs]]
 - [[Physique théorique avancée]]
+- [[Chimie et molécules]]
+- [[Informatique et IA]]
 
 ## Niveaux
 

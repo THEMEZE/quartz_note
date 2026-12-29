@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Fondements mathématiques"
 niveau: 3
 niveau_label: "Master 1"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Topologie]]"
@@ -12,7 +12,7 @@ prerequisites:
 related:
   - "[[Calcul tensoriel]]"
 sources:
-  - "[[Mathématique/Algèbre/Calcul-differentiel-exterieur-geometrie|Calcul-differentiel-exterieur-geometrie]]"
+  - "[[Unified Science Fondamentale/The Theory of Everything/sources/Calcul-differentiel-exterieur-geometrie|Calcul-differentiel-exterieur-geometrie]]"
 paths:
   - "[[Parcours E]]"
   - "[[Parcours F]]"
@@ -24,7 +24,7 @@ tags:
 # Géométrie différentielle
 
 > [!abstract] Variétés, champs, formes, intégration
-> **Fondements mathématiques** · niveau 3 (Master 1) · statut : partiel
+> **Fondements mathématiques** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -33,18 +33,17 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Mathématique/Algèbre/Calcul-differentiel-exterieur-geometrie|Calcul-differentiel-exterieur-geometrie]]
+- [[Unified Science Fondamentale/The Theory of Everything/sources/Calcul-differentiel-exterieur-geometrie|Calcul-differentiel-exterieur-geometrie]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Programme
+[[Variété différentielle]] → [[Tenseur]] → [[Forme différentielle]] → [[Dérivée extérieure]] → [[Connexion]] → [[Courbure]] → [[Fibré principal]].
+## Outils
+- Tiré en arrière $\phi^*$ (formes), poussé $\phi_*$ (vecteurs).
+- Dérivée de Lie $\mathcal L_X$ le long du flot de $X$.
+- **Formule de Cartan** : $\mathcal L_X=d\,\iota_X+\iota_X d$ sur les formes.
+- **Stokes** : $\int_Md\omega=\int_{\partial M}\omega$ ($M$ orientée, $\omega$ à support compact, orientation induite).
+## Où
+[[Relativité générale]] · [[Théories de jauge]] · [[Géométrie symplectique]]
 
 ## Pour continuer
 

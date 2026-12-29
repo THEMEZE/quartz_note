@@ -1,0 +1,13 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font:15px system-ui;margin:12px;background:#fff;color:#111}canvas{max-width:100%;border:1px solid #ccc;border-radius:6px}label{display:inline-block;margin:4px 14px 4px 0}input[type=range]{vertical-align:middle}pre{background:#f4f4f4;padding:8px}@media(prefers-color-scheme:dark){body{background:#161618;color:#eee}pre{background:#222}canvas{background:#fff}}</style>
+<title>Labo — Gradient</title><h3>L(x,y) = (x² + λy²)/2</h3>
+<label>η <input id="e" type="range" min="1" max="250" value="15"> <b id="ev"></b></label><label>λ <input id="l" type="range" min="1" max="20" value="10"> <b id="lv"></b></label><br>
+<canvas id="c" width="560" height="360"></canvas><pre id="o"></pre>
+<script>
+const $=i=>document.getElementById(i),g=$('c').getContext('2d');
+function draw(){const e=+$('e').value/100,l=+$('l').value;$('ev').textContent=e;$('lv').textContent=l;const X=x=>280+50*x,Y=y=>180-50*y;g.clearRect(0,0,560,360);g.strokeStyle='#ccc';
+for(const c of[.5,2,5,10,18]){g.beginPath();g.ellipse(280,180,50*Math.sqrt(2*c),50*Math.sqrt(2*c/l),0,0,7);g.stroke()}
+let x=-5,y=2.5;g.strokeStyle='#1565c0';g.beginPath();g.moveTo(X(x),Y(y));for(let k=0;k<60;k++){x-=e*x;y-=e*l*y;g.lineTo(X(x),Y(y));g.fillRect(X(x)-2,Y(y)-2,4,4)}g.stroke();
+const lim=2/Math.max(1,l);$('o').textContent='seuil 2/λmax = '+lim.toFixed(3)+'  →  '+(e<lim?'converge':'ne converge pas')+'\nL après 60 pas = '+((x*x+l*y*y)/2).toExponential(2)}
+document.querySelectorAll('input').forEach(e=>e.oninput=draw);draw();
+</script></html>

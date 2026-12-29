@@ -15,22 +15,22 @@ tags:
 
 ## Étapes
 
-- [ ] 1. [[Oscillateurs]] · n1 · *à rédiger*
-- [ ] 2. [[Physique des ondes]] · n2 · *partiel*
-- [ ] 3. [[Optique géométrique]] · n1 · *partiel*
-- [ ] 4. [[Optique ondulatoire]] · n2 · *à rédiger*
-- [ ] 5. [[Électrostatique]] · n2 · *à rédiger*
-- [ ] 6. [[Magnétostatique]] · n2 · *à rédiger*
-- [ ] 7. [[Électromagnétisme]] · n3 · *à rédiger*
-- [ ] 8. [[Fondements de la mécanique quantique]] · n2 · *à rédiger*
-- [ ] 9. [[Espace de Hilbert]] · n3 · *à rédiger*
-- [ ] 10. [[Observable et état]] · n3 · *à rédiger*
-- [ ] 11. [[Formalisme quantique]] · n3 · *à rédiger*
-- [ ] 12. [[Dynamique quantique]] · n3 · *partiel*
-- [ ] 13. [[Quantification]] · n4 · *à rédiger*
-- [ ] 14. [[Seconde quantification]] · n4 · *à rédiger*
-- [ ] 15. [[Optique quantique]] · n4 · *à rédiger*
-- [ ] 16. [[Information quantique]] · n4 · *à rédiger*
+- [ ] 1. [[Oscillateurs]] · n1 · *rédigé (à relire)*
+- [ ] 2. [[Physique des ondes]] · n2 · *rédigé (à relire)*
+- [ ] 3. [[Optique géométrique]] · n1 · *rédigé (à relire)*
+- [ ] 4. [[Optique ondulatoire]] · n2 · *rédigé (à relire)*
+- [ ] 5. [[Électrostatique]] · n2 · *rédigé (à relire)*
+- [ ] 6. [[Magnétostatique]] · n2 · *rédigé (à relire)*
+- [ ] 7. [[Électromagnétisme]] · n3 · *rédigé (à relire)*
+- [ ] 8. [[Fondements de la mécanique quantique]] · n2 · *rédigé (à relire)*
+- [ ] 9. [[Espace de Hilbert]] · n3 · *rédigé (à relire)*
+- [ ] 10. [[Observable et état]] · n3 · *rédigé (à relire)*
+- [ ] 11. [[Formalisme quantique]] · n3 · *rédigé (à relire)*
+- [ ] 12. [[Dynamique quantique]] · n3 · *rédigé (à relire)*
+- [ ] 13. [[Quantification]] · n4 · *rédigé (à relire)*
+- [ ] 14. [[Seconde quantification]] · n4 · *rédigé (à relire)*
+- [ ] 15. [[Optique quantique]] · n4 · *rédigé (à relire)*
+- [ ] 16. [[Information quantique]] · n4 · *rédigé (à relire)*
 
 > [!warning]- Prérequis supposés (hors parcours)
 > [[Équations différentielles]] · [[Analyse de Fourier]] · [[Analyse]] · [[Algèbre linéaire (fiche)|Algèbre linéaire]] · [[Mécanique du point]] · [[Mécanique hamiltonienne]]

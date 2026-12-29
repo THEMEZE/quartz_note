@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Ondes, optique et électromagnétisme"
 niveau: 2
 niveau_label: "Licence (L2–L3)"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Analyse]]"
@@ -22,23 +22,22 @@ tags:
 # Électrostatique
 
 > [!abstract] Gauss, potentiel, Poisson
-> **Ondes, optique et électromagnétisme** · niveau 2 (Licence (L2–L3)) · statut : à rédiger
+> **Ondes, optique et électromagnétisme** · niveau 2 (Licence (L2–L3)) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Analyse]] (n1)
 - [[Algèbre linéaire (fiche)|Algèbre linéaire]] (n1)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Équations
+$\nabla\cdot\vec E=\rho/\varepsilon_0$, $\nabla\times\vec E=0$, $\vec E=-\nabla V$, $\Delta V=-\rho/\varepsilon_0$.
+## Gauss
+$\oint\vec E\cdot d\vec S=Q_{int}/\varepsilon_0$. Plan infini : $E=\sigma/2\varepsilon_0$.
+>[!tip]+ Unicité (Dirichlet). *Démonstration.* La différence $w$ de deux solutions est harmonique et nulle au bord : $\int|\nabla w|^2=\oint w\,\partial_nw=0$. $\square$
+## Énergie
+$U=\frac{\varepsilon_0}2\int E^2$ ; condensateur plan $C=\varepsilon_0S/e$.
+## Liens
+[[Magnétostatique]] · [[Gravitation classique]]
 
 ## Pour continuer
 

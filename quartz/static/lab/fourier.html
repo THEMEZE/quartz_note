@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font:15px system-ui;margin:12px;background:#fff;color:#111}canvas{max-width:100%;border:1px solid #ccc;border-radius:6px}label{display:inline-block;margin:4px 14px 4px 0}input[type=range]{vertical-align:middle}pre{background:#f4f4f4;padding:8px}@media(prefers-color-scheme:dark){body{background:#161618;color:#eee}pre{background:#222}canvas{background:#fff}}</style>
+<title>Labo — Fourier</title><h3>Sommes partielles de Fourier</h3>
+<label>Signal <select id="s"><option value="sq">carré</option><option value="saw">dent de scie</option><option value="tri">triangle</option></select></label>
+<label>N <input id="N" type="range" min="1" max="99" value="7"> <b id="nv"></b></label><br>
+<canvas id="c" width="760" height="360"></canvas><pre id="o"></pre>
+<script>
+const $=i=>document.getElementById(i),g=$('c').getContext('2d'),P=Math.PI;
+const coef=(s,n)=>s=='sq'?(n%2?4/(P*n):0):s=='saw'?2*(n%2?1:-1)/(P*n):(n%2?8/(P*P*n*n)*((n-1)/2%2?-1:1):0);
+const exact=(s,x)=>{const y=Math.atan2(Math.sin(x),Math.cos(x));return s=='sq'?Math.sign(Math.sin(x)):s=='saw'?y/P:2/P*Math.asin(Math.sin(x))};
+function draw(){const s=$('s').value,N=+$('N').value;$('nv').textContent=N;g.clearRect(0,0,760,360);let mx=0;
+for(const[f,c]of[[x=>exact(s,x),'#999'],[x=>{let v=0;for(let n=1;n<=N;n++)v+=coef(s,n)*Math.sin(n*x);return v},'#1565c0']]){g.strokeStyle=c;g.lineWidth=2;g.beginPath();
+for(let i=0;i<=1520;i++){const x=-P+3*P*i/1520,v=f(x);if(c!='#999')mx=Math.max(mx,v);i?g.lineTo(i/2,180-120*v):g.moveTo(0,180-120*v)}g.stroke()}
+$('o').textContent='maximum de la somme partielle = '+mx.toFixed(4)+'  (maximum du signal : 1)'}
+$('s').onchange=$('N').oninput=draw;draw();
+</script></html>

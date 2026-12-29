@@ -1,0 +1,20 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font:15px system-ui;margin:12px;background:#fff;color:#111}canvas{max-width:100%;border:1px solid #ccc;border-radius:6px}label{display:inline-block;margin:4px 14px 4px 0}input[type=range]{vertical-align:middle}pre{background:#f4f4f4;padding:8px}@media(prefers-color-scheme:dark){body{background:#161618;color:#eee}pre{background:#222}canvas{background:#fff}}</style>
+<title>Labo — EDO</title><h3>Espace des phases : Euler, Verlet, RK4</h3>
+<label>Système <select id="s"><option value="o">oscillateur</option><option value="p">pendule</option></select></label>
+<label>h <input id="h" type="range" min="1" max="50" value="15"> <b id="hv"></b></label>
+<label>q₀ <input id="q" type="range" min="1" max="31" value="15"> <b id="qv"></b></label><br>
+<canvas id="c" width="460" height="460"></canvas><pre id="o"></pre>
+<script>
+const $=i=>document.getElementById(i),g=$('c').getContext('2d');
+function run(){const h=+$('h').value/100,q0=+$('q').value/10,pend=$('s').value=='p';$('hv').textContent=h;$('qv').textContent=q0;
+const a=q=>pend?-Math.sin(q):-q,E=(q,p)=>p*p/2+(pend?1-Math.cos(q):q*q/2);
+const S={Euler:['#c62828',(q,p)=>[q+h*p,p+h*a(q)]],Verlet:['#2e7d32',(q,p)=>{const m=p+h/2*a(q),Q=q+h*m;return[Q,m+h/2*a(Q)]}],
+RK4:['#1565c0',(q,p)=>{const k1=p,l1=a(q),k2=p+h/2*l1,l2=a(q+h/2*k1),k3=p+h/2*l2,l3=a(q+h/2*k2),k4=p+h*l3,l4=a(q+h*k3);return[q+h/6*(k1+2*k2+2*k3+k4),p+h/6*(l1+2*l2+2*l3+l4)]}]};
+g.clearRect(0,0,460,460);g.strokeStyle='#ddd';g.beginPath();g.moveTo(0,230);g.lineTo(460,230);g.moveTo(230,0);g.lineTo(230,460);g.stroke();
+let out='temps final t = 60 ; erreur relative sur l\'énergie :\n';
+for(const[k,[c,f]]of Object.entries(S)){let q=q0,p=0;g.strokeStyle=c;g.beginPath();g.moveTo(230+55*q,230);
+for(let i=0;i<60/h;i++){[q,p]=f(q,p);g.lineTo(230+55*q,230-55*p)}g.stroke();out+=k.padEnd(7)+((E(q,p)-E(q0,0))/E(q0,0)).toExponential(2)+'\n'}
+$('o').textContent=out+'rouge Euler, vert Verlet, bleu RK4'}
+document.querySelectorAll('input,select').forEach(e=>e.oninput=run);run();
+</script></html>

@@ -18,6 +18,7 @@ paths:
   - "[[Parcours B]]"
   - "[[Parcours E]]"
   - "[[Parcours G]]"
+  - "[[Parcours L]]"
 tags:
   - encyclopedie
   - notion
@@ -97,3 +98,4 @@ Une **symétrie** est une transformation qui laisse $S$ invariante (à un terme 
 - [[Parcours B]] — De la mécanique classique à la théorie des champs
 - [[Parcours E]] — De la géométrie à la relativité générale
 - [[Parcours G]] — Le fil de Noether
+- [[Parcours L]] — De la variation à l'intelligence artificielle

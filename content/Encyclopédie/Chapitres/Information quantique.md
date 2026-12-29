@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Mécanique quantique"
 niveau: 4
 niveau_label: "Master 2"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Formalisme quantique]]"
@@ -20,22 +20,21 @@ tags:
 # Information quantique
 
 > [!abstract] Qubits, intrication, canaux
-> **Mécanique quantique** · niveau 4 (Master 2) · statut : à rédiger
+> **Mécanique quantique** · niveau 4 (Master 2) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Formalisme quantique]] (n3)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Qubit
+$\alpha|0\rangle+\beta|1\rangle$ ; sphère de Bloch ; les portes à un qubit sont des rotations $SU(2)$.
+## Intrication
+Pur non factorisable ; Bell $(|00\rangle+|11\rangle)/\sqrt2$. CHSH : $|S|\le2$ (local), $\le2\sqrt2$ (quantique).
+>[!tip]+ Non-clonage. *Démonstration.* Une unitaire clonant $\psi$ et $\phi$ donne $\langle\psi|\phi\rangle=\langle\psi|\phi\rangle^2$ : les états sont égaux ou orthogonaux. $\square$
+## Canaux
+$\rho\to\sum K_i\rho K_i^\dagger$, $\sum K_i^\dagger K_i=I$.
+## Liens
+[[SU(2) et SO(3)]] · [[Transformée de Fourier discrète et FFT]]
 
 ## Pour continuer
 

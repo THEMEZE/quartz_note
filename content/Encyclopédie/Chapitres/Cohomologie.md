@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Fondements mathématiques"
 niveau: 4
 niveau_label: "Master 2"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Topologie]]"
@@ -22,23 +22,23 @@ tags:
 # Cohomologie
 
 > [!abstract] De Rham, classes caractéristiques
-> **Fondements mathématiques** · niveau 4 (Master 2) · statut : à rédiger
+> **Fondements mathématiques** · niveau 4 (Master 2) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Topologie]] (n3)
 - [[Forme différentielle]] (n3)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## De Rham
+$H^k(M)=\ker d_k/\mathrm{Im}\,d_{k-1}$ : formes fermées modulo exactes.
+>[!tip]+ Lemme de Poincaré. Sur un ouvert étoilé, toute forme fermée de degré $\ge1$ est exacte.
+>*Idée.* L'homotopie radiale fournit $h$ avec $dh+hd=\mathrm{id}$.
+## Exemple
+Sur $\mathbb R^2\setminus\{0\}$, $d\theta=\frac{x\,dy-y\,dx}{x^2+y^2}$ est fermée, d'intégrale $2\pi$ sur le cercle, donc non exacte.
+## Physique
+Aharonov–Bohm (holonomie avec $F=0$ localement) ; charges topologiques $\int\mathrm{tr}(F\wedge F)$.
+## Liens
+[[Topologie]] · [[Théories topologiques des champs]]
 
 ## Pour continuer
 

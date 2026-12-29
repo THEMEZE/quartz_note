@@ -16,3 +16,4 @@ Most of the content consists of notes I took for the International Baccalaureate
 - [[Unified Science Fondamentale/index|Unified Science Fondamentale]]
 - [[Aggregation Physique-Chimie]]
 -  [[Quartz 4  Introduction]]
+- [[Encyclopédie/Accueil|Encyclopédie]]

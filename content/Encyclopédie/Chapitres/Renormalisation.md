@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Théories des champs"
 niveau: 5
 niveau_label: "Doctorat"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Théorie quantique des champs]]"
@@ -19,22 +19,22 @@ tags:
 # Renormalisation
 
 > [!abstract] Groupe de renormalisation, théories effectives
-> **Théories des champs** · niveau 5 (Doctorat) · statut : à rédiger
+> **Théories des champs** · niveau 5 (Doctorat) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Théorie quantique des champs]] (n5)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Idée
+Les paramètres dépendent de l'échelle $\mu$ : $\beta(g)=\mu\,dg/d\mu$.
+## Exemples à une boucle
+QED (un électron) : $\beta=e^3/12\pi^2>0$. QCD : $\beta=-\frac{g^3}{16\pi^2}\big(11-\tfrac23n_f\big)$, liberté asymptotique pour $n_f\le16$.
+## Théories effectives
+Les opérateurs de dimension $>4$ sont supprimés par $(E/\Lambda)^{d-4}$.
+## Critique
+Les points fixes du groupe de renormalisation expliquent l'universalité des [[Transitions de phase]].
+## Liens
+[[Théorie quantique des champs]] · [[Équations différentielles]] (flot)
 
 ## Pour continuer
 

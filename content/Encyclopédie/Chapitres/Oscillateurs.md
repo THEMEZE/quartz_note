@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Ondes, optique et électromagnétisme"
 niveau: 1
 niveau_label: "Fondations (L1)"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Équations différentielles]]"
@@ -21,22 +21,22 @@ tags:
 # Oscillateurs
 
 > [!abstract] Harmonique, amortissement, résonance
-> **Ondes, optique et électromagnétisme** · niveau 1 (Fondations (L1)) · statut : à rédiger
+> **Ondes, optique et électromagnétisme** · niveau 1 (Fondations (L1)) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Équations différentielles]] (n1)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Modèle
+$\ddot x+\frac{\omega_0}{Q}\dot x+\omega_0^2x=f(t)$. Voir la notion [[Oscillateur harmonique]].
+## Régimes libres
+$Q>\tfrac12$ pseudo-périodique, $Q=\tfrac12$ critique, $Q<\tfrac12$ apériodique.
+## Résonance
+En amplitude pour $Q>1/\sqrt2$, à $\omega_r=\omega_0\sqrt{1-1/2Q^2}$. La résonance en vitesse est à $\omega_0$.
+## Couplage
+Deux oscillateurs identiques couplés : modes en phase et en opposition ; $N$ oscillateurs : chaîne, puis corde ([[Physique des ondes]]).
+## Liens
+[[Équations différentielles]] · [[Vibrations moléculaires]]
 
 ## Pour continuer
 

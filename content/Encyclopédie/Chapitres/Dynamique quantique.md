@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Mécanique quantique"
 niveau: 3
 niveau_label: "Master 1"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Formalisme quantique]]"
@@ -24,7 +24,7 @@ tags:
 # Dynamique quantique
 
 > [!abstract] Équation de Schrödinger, évolution unitaire
-> **Mécanique quantique** · niveau 3 (Master 1) · statut : partiel
+> **Mécanique quantique** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -35,16 +35,16 @@ tags:
 
 - [[Physique/Mécanique du Solide/III - Mécanique du point au solide (nD)#9. Noether pour les champs : Schrödinger, électrodynamique quantique|III - Mécanique du point au solide (nD)#9. Noether pour les champs : S]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Schrödinger
+$i\hbar\partial_t|\psi\rangle=H|\psi\rangle$, $U(t)=e^{-iHt/\hbar}$ ($H$ indépendant de $t$).
+## Heisenberg
+$\dot A_H=\frac i\hbar[H,A_H]+(\partial_tA)_H$ ; analogue de $\dot f=\{f,H\}+\partial_tf$.
+## Ehrenfest
+$m\,d\langle x\rangle/dt=\langle p\rangle$, $d\langle p\rangle/dt=-\langle V'(x)\rangle$.
+## Courant
+$\partial_t|\psi|^2+\nabla\cdot j=0$, $j=\frac{\hbar}{m}\mathrm{Im}(\bar\psi\nabla\psi)$.
+## Liens
+[[Exponentielle de matrice]] · [[Intégrale de chemin]]
 
 ## Pour continuer
 

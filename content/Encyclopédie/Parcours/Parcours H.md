@@ -15,18 +15,18 @@ tags:
 
 ## Étapes
 
-- [ ] 1. [[Mécanique du point]] · n1 · *partiel*
-- [ ] 2. [[Référentiels et forces d'inertie]] · n2 · *partiel*
-- [ ] 3. [[Systèmes de points]] · n2 · *partiel*
-- [ ] 4. [[Mécanique du solide]] · n2 · *partiel*
-- [ ] 5. [[Lois de conservation en dynamique]] · n2 · *partiel*
+- [ ] 1. [[Mécanique du point]] · n1 · *rédigé (à relire)*
+- [ ] 2. [[Référentiels et forces d'inertie]] · n2 · *rédigé (à relire)*
+- [ ] 3. [[Systèmes de points]] · n2 · *rédigé (à relire)*
+- [ ] 4. [[Mécanique du solide]] · n2 · *rédigé (à relire)*
+- [ ] 5. [[Lois de conservation en dynamique]] · n2 · *rédigé (à relire)*
 - [ ] 6. [[Mécanique lagrangienne]] · n3 · *rédigé (à relire)*
 - [ ] 7. [[Mécanique hamiltonienne]] · n3 · *rédigé (à relire)*
 - [ ] 8. [[Théorème de Noether]] · n3 · *rédigé (à relire)*
-- [ ] 9. [[Problème de Kepler]] · n3 · *partiel*
+- [ ] 9. [[Problème de Kepler]] · n3 · *rédigé (à relire)*
 - [ ] 10. [[Symétrie cachée SO(n+1)]] · n4 · *rédigé (à relire)*
 - [ ] 11. [[Théorème de Noether pour les champs]] · n4 · *rédigé (à relire)*
-- [ ] 12. [[Calcul tensoriel]] · n3 · *partiel*
+- [ ] 12. [[Calcul tensoriel]] · n3 · *rédigé (à relire)*
 
 > [!warning]- Prérequis supposés (hors parcours)
 > [[Trajectoires, chemins et champs]] · [[Équations différentielles]] · [[Principe de moindre action]] · [[Métrique]] · [[Transformée de Legendre]] · [[Gravitation classique]] · [[Vecteur de Runge–Lenz–Laplace]] · [[Crochet de Poisson]] · [[Algèbre de Lie]] · [[Théorie lagrangienne des champs]] · [[Tenseur]] · [[Géométrie différentielle]]

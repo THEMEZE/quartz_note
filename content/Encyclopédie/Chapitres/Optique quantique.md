@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Mécanique quantique"
 niveau: 4
 niveau_label: "Master 2"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Seconde quantification]]"
@@ -21,23 +21,21 @@ tags:
 # Optique quantique
 
 > [!abstract] Photons, états cohérents
-> **Mécanique quantique** · niveau 4 (Master 2) · statut : à rédiger
+> **Mécanique quantique** · niveau 4 (Master 2) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Seconde quantification]] (n4)
 - [[Électromagnétisme]] (n3)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Champ
+Chaque mode est un oscillateur : $H=\sum\hbar\omega_k(a_k^\dagger a_k+\tfrac12)$.
+## État cohérent
+$a|\alpha\rangle=\alpha|\alpha\rangle$, $|\alpha\rangle=e^{-|\alpha|^2/2}\sum\frac{\alpha^n}{\sqrt{n!}}|n\rangle$ : nombre de photons poissonien.
+## Corrélation
+$g^{(2)}(0)=\frac{\langle a^\dagger a^\dagger aa\rangle}{\langle a^\dagger a\rangle^2}$ : cohérent 1, thermique 2, Fock $|n\rangle$ : $1-1/n$. $g^{(2)}<1$ n'a pas d'analogue classique.
+## Liens
+[[Seconde quantification]] · [[Oscillateur harmonique]]
 
 ## Pour continuer
 

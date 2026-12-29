@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Fondements mathématiques"
 niveau: 1
 niveau_label: "Fondations (L1)"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Analyse]]"
@@ -26,7 +26,7 @@ tags:
 # Trajectoires, chemins et champs
 
 > [!abstract] Courbe, configuration, phases, action, ligne de champ
-> **Fondements mathématiques** · niveau 1 (Fondations (L1)) · statut : partiel
+> **Fondements mathématiques** · niveau 1 (Fondations (L1)) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -37,16 +37,17 @@ tags:
 
 - [[Physique/IPSA/ipsa-mecanique-point/index|index]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Trois objets
+| Objet | Application | Exemple |
+|---|---|---|
+| chemin | $\gamma:[t_0,t_1]\to M$ | trajectoire $q(t)$ |
+| champ | $\phi:M\to V$ (ou section d'un fibré) | température, $A_\mu$ |
+| champ de vecteurs | $X:M\to TM$ | vitesse d'un fluide |
+Une **ligne de champ** vérifie $\dot\gamma=X(\gamma)$ ([[Théorème de Cauchy–Lipschitz]]).
+## Espaces
+Configuration $Q\ni q$ ; états $TQ\ni(q,\dot q)$ ; phases $T^*Q\ni(q,p)$.
+## Action
+$S[\gamma]=\int L(\gamma,\dot\gamma,t)\,dt$, fonction d'un chemin. Un chemin est un champ sur une « variété de dimension 1 » : la [[Théorie lagrangienne des champs]] généralise en remplaçant $t$ par $x^\mu$.
 
 ## Pour continuer
 

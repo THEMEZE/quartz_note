@@ -4,15 +4,15 @@ type: chapitre
 domaine: "Mécanique classique"
 niveau: 2
 niveau_label: "Licence (L2–L3)"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Systèmes de points]]"
 related:
   - "[[Calcul tensoriel]]"
 sources:
-  - "[[Physique/Mécanique du Solide/I - Mécanique du point au solide (3D)|I - Mécanique du point au solide (3D)]]"
-  - "[[Physique/Mécanique du Solide/II - Dynamique des systèmes matériels fermés (3D - torseur)|II - Dynamique des systèmes matériels fermés (3D - tors]]"
+  - "[[Mathématique/Algèbre/I - Arithmétique, Groupes et Anneaux|I - Arithmétique, Groupes et Anneaux]]"
+  - "[[Mathématique/Algèbre/II - Groupes (suite de 2.1)|II - Groupes (suite de 2.1)]]"
   - "[[Physique/Mécanique du Solide/IV - Dynamique des systèmes matériels — formulation tensorielle et métrique (nD , torseur)|IV - Dynamique des systèmes matériels — formulation ten]]"
 paths:
   - "[[Parcours A]]"
@@ -25,7 +25,7 @@ tags:
 # Mécanique du solide
 
 > [!abstract] Torseurs, tenseur d'inertie, rotation
-> **Mécanique classique** · niveau 2 (Licence (L2–L3)) · statut : partiel
+> **Mécanique classique** · niveau 2 (Licence (L2–L3)) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -33,20 +33,20 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Physique/Mécanique du Solide/I - Mécanique du point au solide (3D)|I - Mécanique du point au solide (3D)]]
-- [[Physique/Mécanique du Solide/II - Dynamique des systèmes matériels fermés (3D - torseur)|II - Dynamique des systèmes matériels fermés (3D - tors]]
+- [[Mathématique/Algèbre/I - Arithmétique, Groupes et Anneaux|I - Arithmétique, Groupes et Anneaux]]
+- [[Mathématique/Algèbre/II - Groupes (suite de 2.1)|II - Groupes (suite de 2.1)]]
 - [[Physique/Mécanique du Solide/IV - Dynamique des systèmes matériels — formulation tensorielle et métrique (nD , torseur)|IV - Dynamique des systèmes matériels — formulation ten]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Champ des vitesses
+$\vec v_B=\vec v_A+\vec\omega\times\vec{AB}$ (torseur cinématique).
+## Inertie
+$I_O=\sum m(|r|^2\mathbf 1-rr^T)$, symétrique positive, donc axes principaux. **Huygens** : $I_\Delta=I_{\Delta_G}+Md^2$.
+## Énergie
+$E_c=\tfrac12Mv_G^2+\tfrac12\vec\omega^TI_G\vec\omega$.
+>[!example]- Cylindre plein roulant sans glisser
+>$I=\tfrac12MR^2$, $v=R\omega$ ; sur une pente $\alpha$ : $a=\tfrac23g\sin\alpha$.
+## Liens
+[[Rotation en mécanique classique]] · [[Tenseur]]
 
 ## Pour continuer
 

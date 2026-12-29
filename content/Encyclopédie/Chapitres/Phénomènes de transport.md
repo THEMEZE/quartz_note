@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Thermodynamique et physique statistique"
 niveau: 3
 niveau_label: "Master 1"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Physique statistique classique]]"
@@ -22,7 +22,7 @@ tags:
 # Phénomènes de transport
 
 > [!abstract] Diffusion, conduction, rayonnement
-> **Thermodynamique et physique statistique** · niveau 3 (Master 1) · statut : partiel
+> **Thermodynamique et physique statistique** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -33,16 +33,19 @@ tags:
 - [[Aggregation Physique-Chimie/LP/L.P. 18 - T3 - Phénomène de transport|L.P. 18 - T3 - Phénomène de transport]]
 - [[Aggregation Physique-Chimie/LP/L.P. 19 - T0 - Bilans thermiques ; flux conductifs, convectifs et radiatifs|L.P. 19 - T0 - Bilans thermiques ; flux conductifs, con]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Lois linéaires (empiriques)
+| Flux | Loi |
+|---|---|
+| chaleur | Fourier $j=-\lambda\nabla T$ |
+| particules | Fick $j=-D\nabla n$ |
+| charge | Ohm $j=\sigma E$ |
+Avec la conservation : diffusion $\partial_tn=D\Delta n$, portée $\sim\sqrt{Dt}$.
+## Einstein
+$D=\mu_{mob}k_BT$.
+## Rayonnement
+Stefan : $\sigma T^4$ (corps noir) ; Wien : $\lambda_{max}T\approx2{,}898\times10^{-3}$ m·K.
+## Liens
+[[Équation de la chaleur]] · [[Statistique quantique]]
 
 ## Pour continuer
 

@@ -15,28 +15,28 @@ tags:
 
 ## Étapes
 
-- [ ] 1. [[Algèbre linéaire (fiche)|Algèbre linéaire]] · n1 · *partiel*
-- [ ] 2. [[Analyse]] · n1 · *partiel*
-- [ ] 3. [[Espace de Hilbert]] · n3 · *à rédiger*
-- [ ] 4. [[Topologie]] · n3 · *à rédiger*
-- [ ] 5. [[Géométrie différentielle]] · n3 · *partiel*
-- [ ] 6. [[Variété différentielle]] · n3 · *à rédiger*
-- [ ] 7. [[Forme différentielle]] · n3 · *partiel*
-- [ ] 8. [[Dérivée extérieure]] · n3 · *partiel*
-- [ ] 9. [[Cohomologie]] · n4 · *à rédiger*
-- [ ] 10. [[Groupe de Lie]] · n3 · *à rédiger*
-- [ ] 11. [[Algèbre de Lie]] · n3 · *à rédiger*
-- [ ] 12. [[Fibré principal]] · n4 · *partiel*
-- [ ] 13. [[Connexion]] · n4 · *partiel*
-- [ ] 14. [[Courbure]] · n4 · *partiel*
-- [ ] 15. [[Algèbre graduée (fiche)|Algèbre graduée]] · n4 · *partiel*
-- [ ] 16. [[Super-algèbre de Lie (fiche)|Super-algèbre de Lie]] · n5 · *partiel*
-- [ ] 17. [[Théories de jauge]] · n4 · *partiel*
-- [ ] 18. [[Yang–Mills]] · n5 · *à rédiger*
-- [ ] 19. [[Supersymétrie]] · n5 · *partiel*
-- [ ] 20. [[Supergravité (fiche)|Supergravité]] · n5 · *partiel*
-- [ ] 21. [[Théorie des cordes]] · n5 · *à rédiger*
-- [ ] 22. [[Théorie M]] · n5 · *partiel*
+- [ ] 1. [[Algèbre linéaire (fiche)|Algèbre linéaire]] · n1 · *rédigé (à relire)*
+- [ ] 2. [[Analyse]] · n1 · *rédigé (à relire)*
+- [ ] 3. [[Espace de Hilbert]] · n3 · *rédigé (à relire)*
+- [ ] 4. [[Topologie]] · n3 · *rédigé (à relire)*
+- [ ] 5. [[Géométrie différentielle]] · n3 · *rédigé (à relire)*
+- [ ] 6. [[Variété différentielle]] · n3 · *rédigé (à relire)*
+- [ ] 7. [[Forme différentielle]] · n3 · *rédigé (à relire)*
+- [ ] 8. [[Dérivée extérieure]] · n3 · *rédigé (à relire)*
+- [ ] 9. [[Cohomologie]] · n4 · *rédigé (à relire)*
+- [ ] 10. [[Groupe de Lie]] · n3 · *rédigé (à relire)*
+- [ ] 11. [[Algèbre de Lie]] · n3 · *rédigé (à relire)*
+- [ ] 12. [[Fibré principal]] · n4 · *rédigé (à relire)*
+- [ ] 13. [[Connexion]] · n4 · *rédigé (à relire)*
+- [ ] 14. [[Courbure]] · n4 · *rédigé (à relire)*
+- [ ] 15. [[Algèbre graduée (fiche)|Algèbre graduée]] · n4 · *rédigé (à relire)*
+- [ ] 16. [[Super-algèbre de Lie (fiche)|Super-algèbre de Lie]] · n5 · *rédigé (à relire)*
+- [ ] 17. [[Théories de jauge]] · n4 · *rédigé (à relire)*
+- [ ] 18. [[Yang–Mills]] · n5 · *rédigé (à relire)*
+- [ ] 19. [[Supersymétrie]] · n5 · *rédigé (à relire)*
+- [ ] 20. [[Supergravité (fiche)|Supergravité]] · n5 · *rédigé (à relire)*
+- [ ] 21. [[Théorie des cordes]] · n5 · *rédigé (à relire)*
+- [ ] 22. [[Théorie M]] · n5 · *rédigé (à relire)*
 
 > [!warning]- Prérequis supposés (hors parcours)
 > [[Tenseur]] · [[Champs électromagnétiques]] · [[Théorie quantique des champs]] · [[Relativité générale]]

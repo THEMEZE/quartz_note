@@ -1,0 +1,24 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font:15px system-ui;margin:12px;background:#fff;color:#111}canvas{max-width:100%;border:1px solid #ccc;border-radius:6px}label{display:inline-block;margin:4px 14px 4px 0}input[type=range]{vertical-align:middle}pre{background:#f4f4f4;padding:8px}@media(prefers-color-scheme:dark){body{background:#161618;color:#eee}pre{background:#222}canvas{background:#fff}}</style>
+<title>Labo — Rotations</title><h3>Rotation d'axe n et d'angle θ (Rodrigues)</h3>
+<label>θ <input id="t" type="range" min="0" max="360" value="40"> <b id="tv"></b></label><br>
+<label>n_x <input id="x" type="range" min="-10" max="10" value="3"></label><label>n_y <input id="y" type="range" min="-10" max="10" value="4"></label><label>n_z <input id="z" type="range" min="-10" max="10" value="10"></label><br>
+<canvas id="c" width="460" height="340"></canvas><pre id="o"></pre>
+<script>
+const $=i=>document.getElementById(i),g=$('c').getContext('2d');
+function rod(n,t){const[a,b,c]=n,s=Math.sin(t),C=1-Math.cos(t),K=[[0,-c,b],[c,0,-a],[-b,a,0]];
+return K.map((r,i)=>r.map((v,j)=>(i==j)+s*v+C*K[i].reduce((S,w,k)=>S+w*K[k][j],0)))}
+const ap=(M,v)=>M.map(r=>r[0]*v[0]+r[1]*v[1]+r[2]*v[2]);
+function pr(v){const a=.6,b=.45,x=v[0]*Math.cos(a)-v[1]*Math.sin(a),d=v[0]*Math.sin(a)+v[1]*Math.cos(a);return[230+90*x,170-90*(v[2]*Math.cos(b)-d*Math.sin(b))]}
+function line(p,q,col,w){g.strokeStyle=col;g.lineWidth=w;g.beginPath();g.moveTo(...pr(p));g.lineTo(...pr(q));g.stroke()}
+function draw(){const t=+$('t').value*Math.PI/180;let n=['x','y','z'].map(i=>+$(i).value);let l=Math.hypot(...n);if(!l){n=[0,0,1];l=1}n=n.map(v=>v/l);
+const R=rod(n,t),V=[];for(let i=0;i<8;i++)V.push([i&1?.7:-.7,i&2?.7:-.7,i&4?.7:-.7]);
+g.clearRect(0,0,460,340);
+for(let i=0;i<8;i++)for(const k of[1,2,4])if(!(i&k)){line(V[i],V[i|k],'#ccc',1);line(ap(R,V[i]),ap(R,V[i|k]),'#1565c0',2)}
+[['#c62828',[1.5,0,0]],['#2e7d32',[0,1.5,0]],['#6a1b9a',[0,0,1.5]]].forEach(([c,e])=>line([0,0,0],ap(R,e),c,3));
+line(n.map(v=>-1.8*v),n.map(v=>1.8*v),'#ef6c00',1.5);
+$('tv').textContent=$('t').value+'°';
+const f=v=>(v>=0?' ':'')+v.toFixed(3),q=[Math.cos(t/2),...n.map(v=>v*Math.sin(t/2))];
+$('o').textContent='R =\n'+R.map(r=>'  '+r.map(f).join('  ')).join('\n')+'\ntr R = '+(R[0][0]+R[1][1]+R[2][2]).toFixed(3)+'   1+2cosθ = '+(1+2*Math.cos(t)).toFixed(3)+'\nq (w,x,y,z) = '+q.map(f).join(' ')}
+document.querySelectorAll('input').forEach(e=>e.oninput=draw);draw();
+</script></html>

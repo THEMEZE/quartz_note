@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Relativité et gravitation"
 niveau: 3
 niveau_label: "Master 1"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Relativité restreinte]]"
@@ -21,7 +21,7 @@ tags:
 # Électrodynamique relativiste
 
 > [!abstract] Tenseur de Faraday, covariance de Maxwell
-> **Relativité et gravitation** · niveau 3 (Master 1) · statut : à rédiger
+> **Relativité et gravitation** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -29,16 +29,16 @@ tags:
 - [[Électromagnétisme]] (n3)
 - [[Tenseur]] (n3)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Faraday
+$A^\mu=(\phi/c,\vec A)$, $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$, $F_{0i}=-E_i/c$, $F_{ij}=\varepsilon_{ijk}B_k$.
+## Maxwell ($-+++$)
+$\partial_\mu F^{\mu\nu}=-\mu_0J^\nu$, $\partial_{[\lambda}F_{\mu\nu]}=0$, $J^\mu=(c\rho,\vec j)$. La première implique $\partial_\nu J^\nu=0$.
+## Force
+$dp^\mu/d\tau=qF^\mu{}_\nu u^\nu$.
+## Invariants
+$E^2-c^2B^2$ et $\vec E\cdot\vec B$.
+## Liens
+[[Champs électromagnétiques]] · [[Forme différentielle]]
 
 ## Pour continuer
 

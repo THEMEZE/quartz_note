@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Mécanique quantique"
 niveau: 4
 niveau_label: "Master 2"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Dynamique quantique]]"
@@ -23,23 +23,23 @@ tags:
 # Quantification
 
 > [!abstract] Canonique, correspondance classique–quantique
-> **Mécanique quantique** · niveau 4 (Master 2) · statut : à rédiger
+> **Mécanique quantique** · niveau 4 (Master 2) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Dynamique quantique]] (n3)
 - [[Mécanique hamiltonienne]] (n3)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Correspondance canonique
+$\{f,g\}\to\frac1{i\hbar}[\hat f,\hat g]$, avec $\hat x\psi=x\psi$, $\hat p=-i\hbar\partial_x$.
+## Obstruction
+**Groenewold–Van Hove** : aucune correspondance ne respecte exactement tous les crochets des polynômes ; l'ordre des opérateurs est un choix (Weyl, normal).
+## WKB
+$\oint p\,dq=2\pi\hbar(n+\tfrac12)$ (semi-classique, deux points tournants simples).
+## Autres voies
+[[Intégrale de chemin]], quantification géométrique ([[Géométrie symplectique]]).
+## Liens
+[[Seconde quantification]]
 
 ## Pour continuer
 

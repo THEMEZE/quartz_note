@@ -1,9 +1,9 @@
 ---
-title: Symétrie cachée SO(n+1)
+title: "Symétrie cachée SO(n+1)"
 type: notion
-domaine: Mécanique classique
+domaine: "Mécanique classique"
 niveau: 4
-niveau_label: Master 2
+niveau_label: "Master 2"
 status: rédigé (à relire)
 generated: true
 prerequisites:
@@ -14,7 +14,7 @@ prerequisites:
 related:
   - "[[Moment cinétique et spin]]"
 sources:
-  - "[[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]"
+  - "[[Physique/Mécanique du Solide/V - Théorème de Varignon généralisé et théorie des moments (nD)|V - Théorème de Varignon généralisé et théorie des mome]]"
 paths:
   - "[[Parcours G]]"
   - "[[Parcours H]]"
@@ -37,7 +37,7 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|V - Problème de Kepler, vecteur de Runge–Lenz–Laplace, ]]
+- [[Physique/Mécanique du Solide/V - Théorème de Varignon généralisé et théorie des moments (nD)|V - Théorème de Varignon généralisé et théorie des mome]]
 
 ## 1. Algèbre de Poisson de Kepler
 

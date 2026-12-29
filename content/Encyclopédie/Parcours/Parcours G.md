@@ -15,12 +15,12 @@ tags:
 
 ## Étapes
 
-- [ ] 1. [[Trajectoires, chemins et champs]] · n1 · *partiel*
+- [ ] 1. [[Trajectoires, chemins et champs]] · n1 · *rédigé (à relire)*
 - [ ] 2. [[Principe de moindre action]] · n3 · *rédigé (à relire)*
 - [ ] 3. [[Mécanique lagrangienne]] · n3 · *rédigé (à relire)*
-- [ ] 4. [[Lois de conservation en dynamique]] · n2 · *partiel*
+- [ ] 4. [[Lois de conservation en dynamique]] · n2 · *rédigé (à relire)*
 - [ ] 5. [[Théorème de Noether]] · n3 · *rédigé (à relire)*
-- [ ] 6. [[Problème de Kepler]] · n3 · *partiel*
+- [ ] 6. [[Problème de Kepler]] · n3 · *rédigé (à relire)*
 - [ ] 7. [[Vecteur de Runge–Lenz–Laplace]] · n3 · *rédigé (à relire)*
 - [ ] 8. [[Transformée de Legendre]] · n3 · *rédigé (à relire)*
 - [ ] 9. [[Mécanique hamiltonienne]] · n3 · *rédigé (à relire)*
@@ -28,10 +28,10 @@ tags:
 - [ ] 11. [[Symétrie cachée SO(n+1)]] · n4 · *rédigé (à relire)*
 - [ ] 12. [[Théorème de Noether pour les champs]] · n4 · *rédigé (à relire)*
 - [ ] 13. [[Tenseur énergie-impulsion]] · n4 · *rédigé (à relire)*
-- [ ] 14. [[Champs électromagnétiques]] · n4 · *à rédiger*
-- [ ] 15. [[Théories de jauge]] · n4 · *partiel*
+- [ ] 14. [[Champs électromagnétiques]] · n4 · *rédigé (à relire)*
+- [ ] 15. [[Théories de jauge]] · n4 · *rédigé (à relire)*
 - [ ] 16. [[Deuxième théorème de Noether]] · n5 · *rédigé (à relire)*
-- [ ] 17. [[Supergravité (fiche)|Supergravité]] · n5 · *partiel*
+- [ ] 17. [[Supergravité (fiche)|Supergravité]] · n5 · *rédigé (à relire)*
 
 > [!warning]- Prérequis supposés (hors parcours)
 > [[Analyse]] · [[Algèbre linéaire (fiche)|Algèbre linéaire]] · [[Mécanique du point]] · [[Métrique]] · [[Systèmes de points]] · [[Gravitation classique]] · [[Algèbre de Lie]] · [[Théorie lagrangienne des champs]] · [[Électrodynamique relativiste]] · [[Connexion]] · [[Groupe de Lie]] · [[Supersymétrie]] · [[Relativité générale]]

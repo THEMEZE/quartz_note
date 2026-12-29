@@ -27,6 +27,24 @@ N|Algèbre graduée|4|Algèbre de Lie|Super-algèbre de Lie|Algèbre graduée|Si
 N|Super-algèbre de Lie|5|Algèbre graduée;Algèbre de Lie|Supersymétrie|Super-algèbre de Lie;Algèbres graduées|Crochet gradué, supercommutateur
 C|Cohomologie|4|Topologie;Forme différentielle|Théories topologiques des champs||De Rham, classes caractéristiques
 C|Calcul tensoriel|3|Tenseur;Géométrie différentielle|Mécanique du solide|VI - ;VII - ;VIII - |Opérateurs différentiels métriques, coordonnées curvilignes
+N|Exponentielle de matrice|2|Algèbre linéaire;Analyse||07_Groupes_de_Lie|Le pont entre générateurs infinitésimaux et transformations finies
+N|Groupe spécial orthogonal|2|Algèbre linéaire||07_Groupes_de_Lie|Les isométries linéaires directes
+N|Matrice de rotation|2|Groupe spécial orthogonal;Exponentielle de matrice||III - Mécanique du point au solide (nD)|Formule de Rodrigues
+N|SU(2) et SO(3)|3|Groupe de Lie;Groupe spécial orthogonal||Maths 08 Groupes et algebres de Lie|Le revêtement double qui autorise le spin
+N|Quaternions et rotations|2|Matrice de rotation|||Composer des rotations en robotique et en 3D
+N|Symétrie et invariance|2|Groupe spécial orthogonal|||Une même idée en physique, chimie et IA
+N|Théorème de Cauchy–Lipschitz|2|Analyse|||Existence et unicité locales
+N|Système différentiel linéaire|2|Exponentielle de matrice|||Résolution par exponentielle et modes propres
+N|Stabilité des équilibres|2|Système différentiel linéaire|||Linéarisation et fonction de Lyapunov
+N|Séries de Fourier|2|Analyse||Maths 03 Transformee de Fourier L1 L2;Épicycles et séries de Fourier;Corde de Melde etude complete|Base orthonormée des fonctions périodiques
+N|Transformée de Fourier|2|Analyse;Séries de Fourier||Maths 03 Transformee de Fourier L1 L2;Maths 04 Distributions peigne et Poisson|Diagonaliser les translations et la dérivation
+N|Convolution|2|Analyse|||Filtres linéaires invariants
+N|Inégalité de Heisenberg|3|Transformée de Fourier;Espace de Hilbert||Maths 05 Fourier et mecanique quantique|Un signal ne peut être concentré en temps et en fréquence
+N|Calcul des variations|2|Analyse||QFT 01 Mecanique analytique et relativiste|Dériver une fonctionnelle
+N|Labo — Rotations|2|Matrice de rotation|||Manipuler axe, angle, matrice et quaternion
+N|Labo — Fourier|2|Séries de Fourier|||Harmoniques et phénomène de Gibbs
+N|Labo — Équations différentielles|2|Schémas numériques pour les EDO|||Euler, RK4 et Verlet dans l'espace des phases
+N|Distributions tempérées|3|Transformée de Fourier|Espace de Hilbert|Maths 04 Distributions peigne et Poisson|Dirac, dérivées faibles, peigne et formule de Poisson
 @ C|Mécanique classique
 C|Mécanique du point|1|Trajectoires, chemins et champs;Équations différentielles|Lois de conservation en dynamique|/ipsa-mecanique-point;III - Mécanique du point au solide (nD)|Cinématique, lois de Newton, Frenet
 C|Référentiels et forces d'inertie|2|Mécanique du point|Tenseur|L.P. 03;VI - |Théorème de transport, forces d'inertie
@@ -46,6 +64,8 @@ C|Géométrie symplectique|4|Mécanique hamiltonienne;Forme différentielle|Quan
 N|Théorème de Noether|3|Mécanique lagrangienne|Groupe de Lie;Lois de conservation en dynamique|III - Mécanique du point au solide (nD)#8. Théorème de Noether en mécanique|Symétrie continue ⇒ grandeur conservée
 N|Symétrie cachée SO(n+1)|4|Vecteur de Runge–Lenz–Laplace;Théorème de Noether;Crochet de Poisson;Algèbre de Lie|Moment cinétique et spin|V - |Kepler : symétrie SO(n+1), spectre de l'hydrogène
 C|Mécanique des fluides|3|Mécanique du point;Calcul tensoriel|Physique des ondes|L.P. 08;L.P. 09;L.P. 10|Euler, Navier–Stokes, viscosité, interfaces
+N|Rotation en mécanique classique|2|Matrice de rotation;Mécanique du point||04_Solide_rigide_inertie|Vecteur rotation, moment cinétique, inertie
+N|Oscillateur harmonique|1|Équations différentielles||QFT 02 Oscillateur et phonons|Le modèle universel près d'un équilibre stable
 @ O|Ondes, optique et électromagnétisme
 C|Oscillateurs|1|Équations différentielles|||Harmonique, amortissement, résonance
 C|Physique des ondes|2|Oscillateurs;Analyse de Fourier|Mécanique des fluides|/ipsa-physique-ondes|Corde, acoustique, interfaces, impédance
@@ -66,6 +86,7 @@ C|Transitions de phase|3|Ensembles statistiques||L.P. 15|Paramètre d'ordre, cri
 C|Phénomènes de transport|3|Physique statistique classique||L.P. 18;L.P. 19|Diffusion, conduction, rayonnement
 C|Statistique quantique|4|Ensembles statistiques;Formalisme quantique|||Bose–Einstein, Fermi–Dirac
 C|Thermodynamique de l'information|4|Entropie;Probabilités|Information quantique||Entropie de Shannon, Landauer
+N|Équation de la chaleur|2|Équations différentielles;Séries de Fourier||Calcul 02 Equation de la chaleur et schemas|Diffusion résolue par Fourier
 @ Q|Mécanique quantique
 C|Fondements de la mécanique quantique|2|Physique des ondes;Mécanique du point|||Expériences fondatrices, dualité
 N|Observable et état|3|Espace de Hilbert|||États purs/mixtes, observables autoadjointes, mesure
@@ -77,6 +98,7 @@ C|Quantification|4|Dynamique quantique;Mécanique hamiltonienne|Géométrie symp
 C|Seconde quantification|4|Quantification|||Fock, opérateurs a, a†
 C|Optique quantique|4|Seconde quantification;Électromagnétisme|||Photons, états cohérents
 C|Information quantique|4|Formalisme quantique|||Qubits, intrication, canaux
+N|Rotation en mécanique quantique|3|SU(2) et SO(3);Espace de Hilbert||Maths 08 Groupes et algebres de Lie|Moment cinétique et spin comme représentations
 @ R|Relativité et gravitation
 C|Relativité restreinte|2|Mécanique du point;Algèbre linéaire|Mécanique relativiste|L.P. 06;L.P. 07|Lorentz, espace-temps, quadrivecteurs
 C|Mécanique relativiste|2|Relativité restreinte|||Énergie, impulsion, dynamique
@@ -104,6 +126,23 @@ C|Supergravité|5|Supersymétrie;Relativité générale;Théories de jauge|Super
 C|Théorie des cordes|5|Théorie quantique des champs;Relativité générale|Supersymétrie|||Cordes bosoniques, supercordes
 C|Théorie M|5|Théorie des cordes;Supergravité||ChatGPT-Supersymétrie et théorie M|Dualités, 11D
 C|Gravitation quantique|5|Relativité générale;Théorie quantique des champs|||Canonique, boucles, cordes
+@ K|Chimie et molécules
+N|Groupe ponctuel|3|Groupe spécial orthogonal|||La symétrie des molécules
+N|Cinétique chimique|2|Équations différentielles|||Des lois de vitesse à un système d'EDO
+N|Vibrations moléculaires|3|Oscillateur harmonique;Groupe ponctuel||QFT 02 Oscillateur et phonons|Modes normaux d'une molécule
+N|Spectroscopie infrarouge FTIR|3|Transformée de Fourier;Vibrations moléculaires|||La transformée de Fourier dans l'instrument
+N|Orbitales moléculaires (Hückel)|3|Espace de Hilbert;Groupe ponctuel|||La liaison π comme problème aux valeurs propres
+@ I|Informatique et IA
+N|Schémas numériques pour les EDO|2|Équations différentielles||Calcul 01 Flottants et Python scientifique|Euler, RK4, Verlet : ordre et structure
+N|Transformée de Fourier discrète et FFT|2|Transformée de Fourier|||L'algorithme en N log N
+N|Descente de gradient|2|Analyse;Algèbre linéaire||IA 02 Optimisation et regression|Minimiser en suivant un flot
+N|Rétropropagation|3|Descente de gradient|||La règle de la chaîne parcourue à l'envers
+N|Réseaux de neurones|3|Rétropropagation;Probabilités||IA 04 Theorie de l apprentissage|Composition d'applications affines et non linéaires
+N|Réseaux informés par la physique (PINN)|4|Réseaux de neurones;Équations différentielles|||Mettre l'équation dans la fonction de perte
+N|Softmax et distribution de Boltzmann|2|Probabilités||IA 01 Algebre et probabilites;Maths 09 Physique statistique et dictionnaire|Une même formule : maximum d'entropie
+N|Méthode de Monte-Carlo|2|Probabilités||IA 01 Algebre et probabilites|Intégrer en tirant au hasard
+N|Labo — Descente de gradient|2|Descente de gradient|||Le seuil de stabilité en direct
+N|Python — Atlas scientifique|2|Équations différentielles|||Cinq programmes testés
 P|A|Physique générale|Culture solide, des bases aux grandes théories|Analyse;Algèbre linéaire;Équations différentielles;Probabilités;Trajectoires, chemins et champs;Mécanique du point;Systèmes de points;Mécanique du solide;Oscillateurs;Analyse de Fourier;Physique des ondes;Thermodynamique;Entropie;Électrostatique;Magnétostatique;Électromagnétisme;Principe de moindre action;Métrique;Mécanique lagrangienne;Relativité restreinte;Fondements de la mécanique quantique;Espace de Hilbert;Observable et état;Formalisme quantique;Physique statistique classique;Ensembles statistiques;Champs classiques;Théorie lagrangienne des champs
 P|B|De la mécanique classique à la théorie des champs|Voir comment les principes variationnels mènent aux champs|Trajectoires, chemins et champs;Mécanique du point;Principe de moindre action;Métrique;Mécanique lagrangienne;Théorème de Noether;Transformée de Legendre;Mécanique hamiltonienne;Crochet de Poisson;Théorème de Liouville;Géométrie symplectique;Relativité restreinte;Champs classiques;Théorie lagrangienne des champs;Théorème de Noether pour les champs;Tenseur énergie-impulsion;Champs électromagnétiques;Théorie quantique des champs
 P|C|De l'optique à l'optique quantique|Relier propagation classique et description quantique de la lumière|Oscillateurs;Physique des ondes;Optique géométrique;Optique ondulatoire;Électrostatique;Magnétostatique;Électromagnétisme;Fondements de la mécanique quantique;Espace de Hilbert;Observable et état;Formalisme quantique;Dynamique quantique;Quantification;Seconde quantification;Optique quantique;Information quantique
@@ -112,3 +151,8 @@ P|E|De la géométrie à la relativité générale|Formulation géométrique de 
 P|F|Mathématiques et physique théorique avancée|Outils mathématiques des théories avancées|Algèbre linéaire;Analyse;Espace de Hilbert;Topologie;Géométrie différentielle;Variété différentielle;Forme différentielle;Dérivée extérieure;Cohomologie;Groupe de Lie;Algèbre de Lie;Fibré principal;Connexion;Courbure;Algèbre graduée;Super-algèbre de Lie;Théories de jauge;Yang–Mills;Supersymétrie;Supergravité;Théorie des cordes;Théorie M
 P|G|Le fil de Noether|Une seule idée (symétrie ⇒ conservation) de la trajectoire à la supergravité|Trajectoires, chemins et champs;Principe de moindre action;Mécanique lagrangienne;Lois de conservation en dynamique;Théorème de Noether;Problème de Kepler;Vecteur de Runge–Lenz–Laplace;Transformée de Legendre;Mécanique hamiltonienne;Crochet de Poisson;Symétrie cachée SO(n+1);Théorème de Noether pour les champs;Tenseur énergie-impulsion;Champs électromagnétiques;Théories de jauge;Deuxième théorème de Noether;Supergravité
 P|H|Déjà rédigé : Mécanique du Solide I → VIII|Relire dans l'ordre ce que ton vault contient déjà|Mécanique du point;Référentiels et forces d'inertie;Systèmes de points;Mécanique du solide;Lois de conservation en dynamique;Mécanique lagrangienne;Mécanique hamiltonienne;Théorème de Noether;Problème de Kepler;Symétrie cachée SO(n+1);Théorème de Noether pour les champs;Calcul tensoriel
+P|I|Les rotations, de la géométrie au spin|Fil transversal entre disciplines|Groupe spécial orthogonal;Exponentielle de matrice;Matrice de rotation;Labo — Rotations;Quaternions et rotations;Rotation en mécanique classique;Groupe de Lie;Algèbre de Lie;SU(2) et SO(3);Rotation en mécanique quantique;Groupe ponctuel
+P|J|Les équations différentielles, langage des sciences|Fil transversal entre disciplines|Équations différentielles;Théorème de Cauchy–Lipschitz;Système différentiel linéaire;Stabilité des équilibres;Oscillateur harmonique;Cinétique chimique;Équation de la chaleur;Schémas numériques pour les EDO;Labo — Équations différentielles;Réseaux informés par la physique (PINN)
+P|K|Fourier, de la corde à la molécule|Fil transversal entre disciplines|Séries de Fourier;Labo — Fourier;Transformée de Fourier;Convolution;Distributions tempérées;Inégalité de Heisenberg;Transformée de Fourier discrète et FFT;Équation de la chaleur;Vibrations moléculaires;Spectroscopie infrarouge FTIR
+P|L|De la variation à l'intelligence artificielle|Fil transversal entre disciplines|Calcul des variations;Principe de moindre action;Descente de gradient;Labo — Descente de gradient;Rétropropagation;Réseaux de neurones;Softmax et distribution de Boltzmann;Méthode de Monte-Carlo;Réseaux informés par la physique (PINN)
+P|M|Mathématiques et chimie|Fil transversal entre disciplines|Groupe spécial orthogonal;Symétrie et invariance;Groupe ponctuel;Oscillateur harmonique;Vibrations moléculaires;Spectroscopie infrarouge FTIR;Orbitales moléculaires (Hückel);Cinétique chimique

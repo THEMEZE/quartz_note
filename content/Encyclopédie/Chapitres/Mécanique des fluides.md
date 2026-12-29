@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Mécanique classique"
 niveau: 3
 niveau_label: "Master 1"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Mécanique du point]]"
@@ -24,7 +24,7 @@ tags:
 # Mécanique des fluides
 
 > [!abstract] Euler, Navier–Stokes, viscosité, interfaces
-> **Mécanique classique** · niveau 3 (Master 1) · statut : partiel
+> **Mécanique classique** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -37,16 +37,19 @@ tags:
 - [[Aggregation Physique-Chimie/LP/L.P. 09 - F2 - Modèle de l'écoulement parfait d'un fluide|L.P. 09 - F2 - Modèle de l'écoulement parfait d'un flui]]
 - [[Aggregation Physique-Chimie/LP/L.P. 10 - F3 - Phénomènes interfaciaux impliquant des fuides|L.P. 10 - F3 - Phénomènes interfaciaux impliquant des f]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Conservation de la masse
+$\partial_t\rho+\nabla\cdot(\rho\vec v)=0$.
+## Navier–Stokes incompressible newtonien
+$$\rho(\partial_t\vec v+\vec v\cdot\nabla\vec v)=-\nabla P+\eta\Delta\vec v+\rho\vec g,\quad\nabla\cdot\vec v=0.$$
+$\eta=0$ : Euler.
+## Nombre de Reynolds
+$Re=\rho VL/\eta$.
+>[!example]- Poiseuille (tube de rayon $R$)
+>$v(r)=\frac{G}{4\eta}(R^2-r^2)$, débit $Q=\frac{\pi GR^4}{8\eta}$, $G=-dP/dz$.
+## Statut mathématique
+La régularité globale en 3D est un problème du millénaire ouvert à ma connaissance ; vos notes du Corpus rapportent des annonces marquées non vérifiées.
+## Liens
+[[Physique des ondes]] · [[Phénomènes de transport]]
 
 ## Pour continuer
 

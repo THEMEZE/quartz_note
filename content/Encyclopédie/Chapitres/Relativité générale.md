@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Relativité et gravitation"
 niveau: 4
 niveau_label: "Master 2"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Relativité restreinte]]"
@@ -22,7 +22,7 @@ tags:
 # Relativité générale
 
 > [!abstract] Principe d'équivalence, métrique dynamique
-> **Relativité et gravitation** · niveau 4 (Master 2) · statut : à rédiger
+> **Relativité et gravitation** · niveau 4 (Master 2) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -30,16 +30,18 @@ tags:
 - [[Courbure]] (n4)
 - [[Géodésique]] (n3)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Principes
+Équivalence (localement, la gravité s'efface en chute libre) ; covariance ; métrique lorentzienne dynamique.
+## Mouvement
+Particules libres : [[Géodésique]]s.
+## Limite newtonienne
+Champ faible, lent : $g_{00}\approx-(1+2\Phi/c^2)$.
+## Schwarzschild (vide, symétrie sphérique)
+$$ds^2=-\Big(1-\tfrac{r_s}r\Big)c^2dt^2+\frac{dr^2}{1-r_s/r}+r^2d\Omega^2,\quad r_s=\frac{2GM}{c^2}.$$
+## Tests
+Périhélie, déflexion $4GM/c^2b$, redshift, ondes gravitationnelles.
+## Liens
+[[Équations d'Einstein]] · [[Courbure]]
 
 ## Pour continuer
 

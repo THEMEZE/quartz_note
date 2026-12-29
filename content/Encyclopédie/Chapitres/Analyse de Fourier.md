@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Fondements mathématiques"
 niveau: 2
 niveau_label: "Licence (L2–L3)"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Analyse]]"
@@ -22,7 +22,7 @@ tags:
 # Analyse de Fourier
 
 > [!abstract] Séries, transformées, spectres, FFT
-> **Fondements mathématiques** · niveau 2 (Licence (L2–L3)) · statut : partiel
+> **Fondements mathématiques** · niveau 2 (Licence (L2–L3)) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -32,16 +32,20 @@ tags:
 
 - [[Physique/IOGS/iogs-onip/index|index]]
 
-## Plan type (à adapter)
+## Une idée
+Décomposer une fonction sur les exponentielles $e^{i\omega x}$, fonctions propres des translations et de la dérivation.
 
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+| Cadre | Outil |
+|---|---|
+| périodique | [[Séries de Fourier]] |
+| droite réelle | [[Transformée de Fourier (fiche)\|Transformée de Fourier]] |
+| échantillons finis | [[Transformée de Fourier discrète et FFT]] |
+## Trois conséquences
+[[Convolution]] changée en produit · [[Inégalité de Heisenberg]] · résolution de l'[[Équation de la chaleur]].
+## Applications
+[[Spectroscopie infrarouge FTIR]] · [[Optique ondulatoire]] · [[Orbitales moléculaires (Hückel)]]
+
+[[Labo — Fourier]]
 
 ## Pour continuer
 

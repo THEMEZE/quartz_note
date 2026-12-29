@@ -1,17 +1,17 @@
 ---
-title: Théorie M
+title: "Théorie M"
 type: chapitre
-domaine: Physique théorique avancée
+domaine: "Physique théorique avancée"
 niveau: 5
-niveau_label: Doctorat
-status: partiel
+niveau_label: "Doctorat"
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Théorie des cordes]]"
   - "[[Supergravité (fiche)|Supergravité]]"
 related: []
 sources:
-  - "[[content/Unified Science Fondamentale/ChatGPT-Supersymétrie et théorie M|ChatGPT-Supersymétrie et théorie M]]"
+  - "[[Unified Science Fondamentale/The Theory of Everything/sources/Unified Science Fondamentale/ChatGPT-Supersymétrie et théorie M|ChatGPT-Supersymétrie et théorie M]]"
 paths:
   - "[[Parcours F]]"
 tags:
@@ -22,7 +22,7 @@ tags:
 # Théorie M
 
 > [!abstract] Dualités, 11D
-> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : partiel
+> **Physique théorique avancée** · niveau 5 (Doctorat) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -31,18 +31,16 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[content/Unified Science Fondamentale/ChatGPT-Supersymétrie et théorie M|ChatGPT-Supersymétrie et théorie M]]
+- [[Unified Science Fondamentale/The Theory of Everything/sources/Unified Science Fondamentale/ChatGPT-Supersymétrie et théorie M|ChatGPT-Supersymétrie et théorie M]]
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Conjecture (1995)
+Une théorie en 11D dont les cinq supercordes et la [[Supergravité (fiche)|Supergravité]] 11D sont des limites, reliées par des dualités.
+## Indices
+Type IIA à fort couplage : une dimension circulaire apparaît, $R_{11}=g_s\sqrt{\alpha'}$. Objets : membranes M2 et M5.
+## Statut
+Aucune définition non perturbative complète générale (modèle de matrices et AdS/CFT en éclairent certains régimes). C'est une **conjecture**.
+## Liens
+[[Théorie des cordes]] · [[Gravitation quantique]]
 
 ## Pour continuer
 

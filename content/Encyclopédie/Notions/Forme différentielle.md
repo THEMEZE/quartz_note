@@ -4,15 +4,15 @@ type: notion
 domaine: "Fondements mathématiques"
 niveau: 3
 niveau_label: "Master 1"
-status: partiel
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Géométrie différentielle]]"
 related:
   - "[[Dérivée extérieure]]"
 sources:
-  - "[[Mathématique/Algèbre/Forme-différentielle|Forme-différentielle]]"
-  - "[[Mathématique/Algèbre/Calcul-differentiel-exterieur-geometrie|Calcul-differentiel-exterieur-geometrie]]"
+  - "[[Unified Science Fondamentale/The Theory of Everything/sources/Forme-différentielle|Forme-différentielle]]"
+  - "[[Unified Science Fondamentale/The Theory of Everything/sources/Calcul-differentiel-exterieur-geometrie|Calcul-differentiel-exterieur-geometrie]]"
 paths:
   - "[[Parcours F]]"
 tags:
@@ -23,7 +23,7 @@ tags:
 # Forme différentielle
 
 > [!abstract] Champ de formes alternées, objet d'intégration
-> **Fondements mathématiques** · niveau 3 (Master 1) · statut : partiel
+> **Fondements mathématiques** · niveau 3 (Master 1) · statut : rédigé (à relire)
 
 ## Prérequis
 
@@ -31,14 +31,19 @@ tags:
 
 ## Contenu déjà rédigé
 
-- [[Mathématique/Algèbre/Forme-différentielle|Forme-différentielle]]
-- [[Mathématique/Algèbre/Calcul-differentiel-exterieur-geometrie|Calcul-differentiel-exterieur-geometrie]]
+- [[Unified Science Fondamentale/The Theory of Everything/sources/Forme-différentielle|Forme-différentielle]]
+- [[Unified Science Fondamentale/The Theory of Everything/sources/Calcul-differentiel-exterieur-geometrie|Calcul-differentiel-exterieur-geometrie]]
 
 ## Définition
-
-## Propriétés
-
-## Exemples
+$\omega\in\Omega^k(M)$ : champ de formes $k$-linéaires alternées, $\omega=\frac1{k!}\omega_{\mu_1\dots\mu_k}dx^{\mu_1}\wedge\dots\wedge dx^{\mu_k}$.
+## Produit extérieur
+Associatif et gradué-commutatif : $\alpha\wedge\beta=(-1)^{kl}\beta\wedge\alpha$.
+## Intégration
+Une $k$-forme s'intègre sur une sous-variété orientée de dimension $k$, indépendamment du paramétrage (à orientation près).
+## Dictionnaire dans $\mathbb R^3$
+0-forme : potentiel ; 1-forme : travail ; 2-forme : flux ; 3-forme : densité.
+## Liens
+[[Dérivée extérieure]] · [[Champs électromagnétiques]] · [[Algèbre graduée (fiche)|Algèbre graduée]]
 
 ## Pour continuer
 

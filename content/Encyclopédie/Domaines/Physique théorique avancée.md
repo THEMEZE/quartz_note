@@ -8,9 +8,9 @@ generated: true
 
 ## Niveau 5 — Doctorat
 
-- [[Théories topologiques des champs]] *(chapitre, à rédiger)*
-- [[Supersymétrie]] *(chapitre, partiel)*
-- [[Supergravité (fiche)|Supergravité]] *(chapitre, partiel)*
-- [[Théorie des cordes]] *(chapitre, à rédiger)*
-- [[Théorie M]] *(chapitre, partiel)*
-- [[Gravitation quantique]] *(chapitre, à rédiger)*
+- [[Théories topologiques des champs]] *(chapitre, rédigé (à relire))*
+- [[Supersymétrie]] *(chapitre, rédigé (à relire))*
+- [[Supergravité (fiche)|Supergravité]] *(chapitre, rédigé (à relire))*
+- [[Théorie des cordes]] *(chapitre, rédigé (à relire))*
+- [[Théorie M]] *(chapitre, rédigé (à relire))*
+- [[Gravitation quantique]] *(chapitre, rédigé (à relire))*

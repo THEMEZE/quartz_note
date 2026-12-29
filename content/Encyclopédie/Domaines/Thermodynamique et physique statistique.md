@@ -8,20 +8,21 @@ generated: true
 
 ## Niveau 1 — Fondations (L1)
 
-- [[Thermodynamique]] *(chapitre, partiel)*
+- [[Thermodynamique]] *(chapitre, rédigé (à relire))*
 
 ## Niveau 2 — Licence (L2–L3)
 
-- [[Entropie]] *(chapitre, à rédiger)*
+- [[Entropie]] *(chapitre, rédigé (à relire))*
+- [[Équation de la chaleur]] *(notion, rédigé (à relire))*
 
 ## Niveau 3 — Master 1
 
-- [[Physique statistique classique]] *(chapitre, partiel)*
-- [[Ensembles statistiques]] *(chapitre, à rédiger)*
-- [[Transitions de phase]] *(chapitre, partiel)*
-- [[Phénomènes de transport]] *(chapitre, partiel)*
+- [[Physique statistique classique]] *(chapitre, rédigé (à relire))*
+- [[Ensembles statistiques]] *(chapitre, rédigé (à relire))*
+- [[Transitions de phase]] *(chapitre, rédigé (à relire))*
+- [[Phénomènes de transport]] *(chapitre, rédigé (à relire))*
 
 ## Niveau 4 — Master 2
 
-- [[Statistique quantique]] *(chapitre, à rédiger)*
-- [[Thermodynamique de l'information]] *(chapitre, à rédiger)*
+- [[Statistique quantique]] *(chapitre, rédigé (à relire))*
+- [[Thermodynamique de l'information]] *(chapitre, rédigé (à relire))*

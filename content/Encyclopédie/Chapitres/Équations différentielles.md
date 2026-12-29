@@ -4,7 +4,7 @@ type: chapitre
 domaine: "Fondements mathématiques"
 niveau: 1
 niveau_label: "Fondations (L1)"
-status: à rédiger
+status: rédigé (à relire)
 generated: true
 prerequisites:
   - "[[Analyse]]"
@@ -13,6 +13,7 @@ related: []
 sources: []
 paths:
   - "[[Parcours A]]"
+  - "[[Parcours J]]"
 tags:
   - encyclopedie
   - chapitre
@@ -21,31 +22,40 @@ tags:
 # Équations différentielles
 
 > [!abstract] Flots, stabilité, systèmes dynamiques
-> **Fondements mathématiques** · niveau 1 (Fondations (L1)) · statut : à rédiger
+> **Fondements mathématiques** · niveau 1 (Fondations (L1)) · statut : rédigé (à relire)
 
 ## Prérequis
 
 - [[Analyse]] (n1)
 - [[Algèbre linéaire (fiche)|Algèbre linéaire]] (n1)
 
-## Plan type (à adapter)
-
-1. **Cadre et conventions** : espaces, métrique, notations, signes.
-2. **Énoncés** : théorèmes en callouts `>[!tip]+`, hypothèses explicites.
-3. **Démonstrations** : complètes, repliées `>[!note]-`, terminées par $\square$.
-4. **Exemples** : calcul explicite, puis cas limite.
-5. **Symétries et conservation** : quelle symétrie, quel courant (fil de Noether).
-6. **Généralisations** : dimension $n$, variété, champs, quantique.
-7. **Contrôles de cohérence** : dimensions, limites, signes.
-8. **Formulaire** : tableau récapitulatif.
+## Cadre
+$\dot y=f(t,y)$, $y(t_0)=y_0$, $y\in\mathbb R^n$. Une équation d'ordre $k$ se ramène à l'ordre 1 en posant $Y=(y,\dot y,\dots,y^{(k-1)})$.
+## Carte du chapitre
+- Existence : [[Théorème de Cauchy–Lipschitz]]
+- Linéaire : [[Système différentiel linéaire]]
+- Qualitatif : [[Stabilité des équilibres]]
+- Numérique : [[Schémas numériques pour les EDO]]
+- Applications : [[Oscillateur harmonique]] · [[Cinétique chimique]] · [[Équation de la chaleur]]
+## Méthodes élémentaires
+Séparables $y'=a(t)g(y)$ ; linéaires d'ordre 1 par facteur intégrant $e^{-\int a}$.
+## Liens
+[[Labo — Équations différentielles]] · [[Descente de gradient]] (flot $\dot\theta=-\nabla L$)
 
 ## Pour continuer
 
 - [[Mécanique du point]]
+- [[Oscillateur harmonique]]
 - [[Oscillateurs]]
 - [[Optique non linéaire et solitons]]
+- [[Équation de la chaleur]]
 - [[Dynamique quantique]]
+- [[Cinétique chimique]]
+- [[Schémas numériques pour les EDO]]
+- [[Réseaux informés par la physique (PINN)]]
+- [[Python — Atlas scientifique]]
 
 ## Parcours
 
 - [[Parcours A]] — Physique générale
+- [[Parcours J]] — Les équations différentielles, langage des sciences
