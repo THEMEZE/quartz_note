@@ -1,10 +1,22 @@
-## Interférences
-Deux ondes cohérentes : $I=I_1+I_2+2\sqrt{I_1I_2}\cos\Delta\varphi$. Young : interfrange $\lambda D/a$.
-## Diffraction de Fraunhofer
-L'amplitude lointaine est la [[Transformée de Fourier]] de la transmittance. Fente $a$ : $I\propto\mathrm{sinc}^2(\pi a\sin\theta/\lambda)$ ($\mathrm{sinc}\,x=\sin x/x$). Critère de Rayleigh (ouverture circulaire) : $1{,}22\,\lambda/D$.
-## Réseau
-$a(\sin\theta-\sin i)=m\lambda$.
-## Polarisation
-Malus : $I=I_0\cos^2\alpha$.
-## Liens
-[[Spectroscopie infrarouge FTIR]] · [[Inégalité de Heisenberg]]
+## 1. Interférences
+Deux ondes cohérentes : $I=I_1+I_2+2\sqrt{I_1I_2}\cos\Delta\varphi$.
+>[!example]- Young
+>Fentes distantes de $a$, écran à $D\gg a$ : différence de marche $\simeq ax/D$, interfrange $\lambda D/a$.
+
+## 2. Réseau de $N$ traits
+$\varphi=\dfrac{2\pi a}{\lambda}(\sin\theta-\sin i)$. La somme géométrique $\sum_{n=0}^{N-1}e^{in\varphi}$ donne
+$$I=I_1\frac{\sin^2(N\varphi/2)}{\sin^2(\varphi/2)}.$$
+Maxima principaux en $a(\sin\theta-\sin i)=m\lambda$, d'intensité $N^2I_1$. Pouvoir de résolution : $\lambda/\Delta\lambda=|m|N$.
+
+## 3. Diffraction de Fraunhofer
+Loin de l'écran (ou au foyer d'une lentille), l'amplitude est la [[Transformée de Fourier]] de la transmittance. Fente de largeur $a$ :
+$$\int_{-a/2}^{a/2}e^{-2\pi i\nu x}dx=a\,\frac{\sin\pi\nu a}{\pi\nu a},\qquad\nu=\frac{\sin\theta}\lambda.$$
+Premier zéro : $\sin\theta=\lambda/a$. Plus la fente est étroite, plus la tache est large ([[Inégalité de Heisenberg]]).
+
+## 4. Résolution
+Ouverture circulaire : critère de Rayleigh $\theta\simeq1{,}22\,\lambda/D$ (zéro d'une fonction de Bessel, admis).
+
+## 5. Polarisation
+Malus : $I=I_0\cos^2\alpha$ (projection de l'amplitude).
+
+Suite : [[Optique électromagnétique]] · [[Spectroscopie infrarouge FTIR]]

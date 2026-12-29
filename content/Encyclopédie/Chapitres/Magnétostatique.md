@@ -27,18 +27,27 @@ tags:
 
 - [[Électrostatique]] (n2)
 
-## Équations
-$\nabla\cdot\vec B=0$, $\nabla\times\vec B=\mu_0\vec j$ (courants stationnaires).
-## Biot–Savart
-$\vec B=\frac{\mu_0}{4\pi}\int\frac{I\,d\vec l\times\vec u}{r^2}$.
-## Exemples (Ampère)
-Fil infini : $B=\mu_0I/2\pi r$ ; solénoïde long : $B=\mu_0nI$.
-## Potentiel vecteur
-$\vec B=\nabla\times\vec A$, jauge $\vec A\to\vec A+\nabla\chi$.
-## Induction
+## 1. Équations
+$\nabla\cdot\vec B=0$, $\nabla\times\vec B=\mu_0\vec j$ avec $\nabla\cdot\vec j=0$ (courants stationnaires).
+
+## 2. Potentiel vecteur et Biot–Savart
+$\vec B=\nabla\times\vec A$, $\vec A$ défini à $\nabla\chi$ près. En jauge de Coulomb $\nabla\cdot\vec A=0$ : $\Delta\vec A=-\mu_0\vec j$, donc
+$$\vec A=\frac{\mu_0}{4\pi}\int\frac{\vec j(\vec r')\,d^3r'}{|\vec r-\vec r'|},\qquad\vec B=\frac{\mu_0I}{4\pi}\oint\frac{d\vec l\times\vec u}{r^2}\ \text{(circuit filiforme)}.$$
+
+## 3. Exemples
+- Fil infini (Ampère) : $B=\mu_0I/2\pi r$.
+- Solénoïde long : $B=\mu_0nI$ à l'intérieur.
+- Spire de rayon $R$, sur l'axe : $B=\dfrac{\mu_0IR^2}{2(R^2+z^2)^{3/2}}$.
+>[!example]- Démonstration pour la spire
+>Chaque élément est à la distance $d=\sqrt{R^2+z^2}$ ; par symétrie seule la composante axiale survit, de facteur $R/d$ : $B=\dfrac{\mu_0I}{4\pi}\dfrac{2\pi R}{d^2}\dfrac Rd$.
+
+## 4. Loin des sources
+Dipôle $\vec m=I\vec S$ : $B$ décroît en $1/r^3$. Il n'y a pas de terme monopolaire.
+
+## 5. Induction (hors régime statique)
 Faraday : $e=-d\Phi/dt$.
-## Liens
-[[Électromagnétisme]] · [[Théories de jauge]]
+
+Suite : [[Électromagnétisme]] · [[Théories de jauge]]
 
 ## Pour continuer
 

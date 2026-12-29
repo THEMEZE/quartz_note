@@ -29,15 +29,28 @@ tags:
 - [[Analyse]] (n1)
 - [[Algèbre linéaire (fiche)|Algèbre linéaire]] (n1)
 
-## Équations
-$\nabla\cdot\vec E=\rho/\varepsilon_0$, $\nabla\times\vec E=0$, $\vec E=-\nabla V$, $\Delta V=-\rho/\varepsilon_0$.
-## Gauss
-$\oint\vec E\cdot d\vec S=Q_{int}/\varepsilon_0$. Plan infini : $E=\sigma/2\varepsilon_0$.
->[!tip]+ Unicité (Dirichlet). *Démonstration.* La différence $w$ de deux solutions est harmonique et nulle au bord : $\int|\nabla w|^2=\oint w\,\partial_nw=0$. $\square$
-## Énergie
-$U=\frac{\varepsilon_0}2\int E^2$ ; condensateur plan $C=\varepsilon_0S/e$.
-## Liens
-[[Magnétostatique]] · [[Gravitation classique]]
+## 1. Équations
+$\nabla\cdot\vec E=\rho/\varepsilon_0$, $\nabla\times\vec E=0$, donc $\vec E=-\nabla V$ (domaine simplement connexe) et $\Delta V=-\rho/\varepsilon_0$.
+
+## 2. Solution dans tout l'espace
+Pour $\rho$ à support borné : $V(\vec r)=\dfrac1{4\pi\varepsilon_0}\displaystyle\int\frac{\rho(\vec r')\,d^3r'}{|\vec r-\vec r'|}$, car $\Delta(1/r)=-4\pi\delta$ ([[Distributions tempérées]]).
+
+## 3. Gauss
+$\oint\vec E\cdot d\vec S=Q_{int}/\varepsilon_0$. Boule uniforme de rayon $R$ : $E\propto r$ dedans, $E=Q/4\pi\varepsilon_0r^2$ dehors. Plan infini : $E=\sigma/2\varepsilon_0$.
+
+## 4. Unicité
+>[!tip]+ Le problème de Dirichlet a au plus une solution.
+>*Démonstration.* La différence $w$ de deux solutions est harmonique et nulle au bord : $\int|\nabla w|^2=\oint w\,\partial_nw=0$. $\square$
+
+C'est ce qui justifie la méthode des images : charge devant un plan conducteur $\Rightarrow$ charge opposée symétrique.
+
+## 5. Développement multipolaire
+Pour $r$ grand : $V=\dfrac1{4\pi\varepsilon_0}\Big(\dfrac Qr+\dfrac{\vec p\cdot\hat r}{r^2}+O(r^{-3})\Big)$, $\vec p=\int\vec r'\rho\,d^3r'$.
+
+## 6. Énergie
+$U=\dfrac{\varepsilon_0}2\int E^2$. Condensateur plan : $C=\varepsilon_0S/e$ (effets de bord négligés).
+
+Suite : [[Magnétostatique]] · [[Gravitation classique]]
 
 ## Pour continuer
 

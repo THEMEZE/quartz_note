@@ -34,16 +34,32 @@ tags:
 
 - [[Aggregation Physique-Chimie/LP/L.P. 16 - T0 - Facteur de Boltzmann|L.P. 16 - T0 - Facteur de Boltzmann]]
 
-## Cadre
-Densité $\rho(q,p)$ sur l'espace des phases, mesure $\frac{dq\,dp}{h^{3N}N!}$ (particules identiques).
-## Canonique
-$\rho\propto e^{-\beta H}$, $Z=\int e^{-\beta H}$, $F=-k_BT\ln Z$, $\langle E\rangle=-\partial_\beta\ln Z$.
->[!tip]+ Équipartition. Chaque terme quadratique indépendant de $H$ contribue $\tfrac12k_BT$.
->*Démonstration.* $Z_x=\int e^{-\beta ax^2}dx\propto\beta^{-1/2}$. $\square$
-## Maxwell
-$f(v)=4\pi v^2\big(\frac{m}{2\pi k_BT}\big)^{3/2}e^{-mv^2/2k_BT}$.
-## Liens
-[[Ensembles statistiques]] · [[Méthode de Monte-Carlo]]
+Mesure sur l'espace des phases : $d\Gamma=\dfrac{d^{3N}q\,d^{3N}p}{h^{3N}N!}$.
+
+## 1. Du microcanonique au canonique
+Un système faiblement couplé à un grand réservoir : $P(E)\propto\Omega_R(E_{tot}-E)$. Or $\ln\Omega_R(E_{tot}-E)\approx\ln\Omega_R(E_{tot})-\beta E$, avec $\beta=\partial_E\ln\Omega_R=1/k_BT$. Donc $\rho\propto e^{-\beta H}$ (approximation valable à la limite du grand réservoir).
+
+## 2. Fonction de partition
+$Z=\int e^{-\beta H}d\Gamma$, $F=-k_BT\ln Z$.
+>[!tip]+ $\langle E\rangle=-\partial_\beta\ln Z$ et $\mathrm{Var}\,E=\partial_\beta^2\ln Z=k_BT^2C_V$.
+>*Démonstration.* Dériver $Z$ sous l'intégrale (supposée convergente), puis $\partial_T=-(k_BT^2)^{-1}\partial_\beta$. $\square$
+
+Fluctuation relative $\sim1/\sqrt N$ pour $C_V$ extensif.
+
+## 3. Équipartition généralisée
+>[!tip]+ $\langle x_i\,\partial_jH\rangle=\delta_{ij}k_BT$ si $e^{-\beta H}$ s'annule au bord.
+>*Démonstration.* $\int x_i\,\partial_jH\,e^{-\beta H}=-\beta^{-1}\int x_i\,\partial_je^{-\beta H}=\beta^{-1}\delta_{ij}\int e^{-\beta H}$. $\square$
+
+## 4. Gaz parfait monoatomique
+$Z=\dfrac1{N!}\Big(\dfrac V{\lambda^3}\Big)^N$, $\lambda=\dfrac h{\sqrt{2\pi mk_BT}}$. D'où $P=Nk_BT/V$ et (Sackur–Tetrode, $N$ grand)
+$$S=Nk_B\Big[\ln\frac V{N\lambda^3}+\frac52\Big].$$
+>[!example]- Argon, 298,15 K, 1 bar
+>La formule donne $S\approx154{,}8$ J·K⁻¹·mol⁻¹, en accord avec la valeur calorimétrique tabulée.
+
+## 5. Validité
+Il faut $N\lambda^3/V\ll1$ ; sinon [[Statistique quantique]].
+
+Suite : [[Transitions de phase]]
 
 ## Pour continuer
 
