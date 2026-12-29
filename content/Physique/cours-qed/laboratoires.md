@@ -4,38 +4,38 @@ tags: [labo, python, tikz]
 ---
 
 ## Ciel et coucher de Soleil
-<iframe src="../static/labs/lab-ciel.html" width="100%" height="640" style="border:0" title="Laboratoire du ciel"></iframe>
+<iframe src="/static/labs/lab-ciel.html" width="100%" height="640" style="border:0" title="Laboratoire du ciel"></iframe>
 
 ## Rayon vert
-<iframe src="../static/labs/lab-rayon-vert.html" width="100%" height="660" style="border:0" title="Laboratoire du rayon vert"></iframe>
+<iframe src="/static/labs/lab-rayon-vert.html" width="100%" height="660" style="border:0" title="Laboratoire du rayon vert"></iframe>
 
 ## Voile solaire
-<iframe src="../static/labs/lab-voile.html" width="100%" height="600" style="border:0" title="Laboratoire de la voile"></iframe>
+<iframe src="/static/labs/lab-voile.html" width="100%" height="600" style="border:0" title="Laboratoire de la voile"></iframe>
 
 ## Corde et potentiel de Higgs
-<iframe src="../static/labs/lab-corde-higgs.html" width="100%" height="640" style="border:0" title="Laboratoire corde et Higgs"></iframe>
+<iframe src="/static/labs/lab-corde-higgs.html" width="100%" height="640" style="border:0" title="Laboratoire corde et Higgs"></iframe>
 
 ## Laboratoires des TD
 
 ### Charge en mouvement uniforme
 Voir [[td-1-relativite]].
 
-<iframe src="../static/labs/lab-charge.html" width="100%" height="640" style="border:0" title="Charge en mouvement uniforme"></iframe>
+<iframe src="/static/labs/lab-charge.html" width="100%" height="640" style="border:0" title="Charge en mouvement uniforme"></iframe>
 
 ### Électron lié
 Voir [[td-4-electron-lie]].
 
-<iframe src="../static/labs/lab-diffuseur.html" width="100%" height="580" style="border:0" title="Électron lié"></iframe>
+<iframe src="/static/labs/lab-diffuseur.html" width="100%" height="580" style="border:0" title="Électron lié"></iframe>
 
 ### Effet Casimir
 Voir [[td-8-corde-casimir]].
 
-<iframe src="../static/labs/lab-casimir.html" width="100%" height="640" style="border:0" title="Effet Casimir"></iframe>
+<iframe src="/static/labs/lab-casimir.html" width="100%" height="640" style="border:0" title="Effet Casimir"></iframe>
 
 ### Diffusion et force sur une barrière
 Voir [[td-6-tenseur]].
 
-<iframe src="../static/labs/lab-diffusion1d.html" width="100%" height="660" style="border:0" title="Diffusion et force sur une barrière"></iframe>
+<iframe src="/static/labs/lab-diffusion1d.html" width="100%" height="660" style="border:0" title="Diffusion et force sur une barrière"></iframe>
 
 ## Animations
 ![[modes_corde.gif]]
