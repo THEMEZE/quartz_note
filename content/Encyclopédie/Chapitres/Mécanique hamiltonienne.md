@@ -38,7 +38,7 @@ tags:
 
 ## 1. Du lagrangien au hamiltonien
 
-Si $\mathrm{Hess}_{\dot q}L=m_{\alpha\beta}$ est inversible, la [[Transformée de Legendre]] définit
+Pour $L=\tfrac12m_{\alpha\beta}(q)\dot q^\alpha\dot q^\beta-V(q,t)$, avec $m_{\alpha\beta}$ inversible, la [[Transformée de Legendre]] définit
 $$
 \boxed{H(q,p,t)=p_\alpha\dot q^\alpha-L=\tfrac12\,m^{\alpha\beta}(q)\,p_\alpha p_\beta+V(q,t).}
 $$
@@ -68,7 +68,7 @@ Pour une fonction $f(q,p,t)$ : $\ \dfrac{df}{dt}=\{f,H\}+\dfrac{\partial f}{\par
 
 ## 4. Fil de Noether
 
-En version hamiltonienne, la réciproque devient vraie : $Q$ est conservée ssi son flot $\{\,\cdot\,,Q\}$ est une **symétrie** de $H$ (car $\{Q,H\}=0$ s'écrit aussi $\{H,Q\}=0$). **Symétries et intégrales premières sont en bijection** (à constante additive près).
+En version hamiltonienne, la réciproque devient vraie. Si $\partial_tQ=0$, $Q$ est conservée ssi son flot $\{\,\cdot\,,Q\}$ laisse $H$ invariant (car $\{Q,H\}=0$ s'écrit aussi $\{H,Q\}=0$) : **intégrales premières et symétries hamiltoniennes se correspondent** (à constante additive près). Si $Q$ dépend de $t$, la condition est $\partial_tQ+\{Q,H\}=0$.
 
 ## 5. Pont vers le quantique
 

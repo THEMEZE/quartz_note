@@ -30,7 +30,7 @@ tags:
 
 ## 1. Linéarisation
 >[!tip]+ Si toutes les valeurs propres de $A$ ont $\mathrm{Re}\,\lambda<0$, $y^*$ est asymptotiquement stable.
->*Démonstration.* $\|e^{tA}\|\le Ce^{-\alpha t}$. Avec $x=y-y^*$, $\dot x=Ax+g(x)$, $\|g(x)\|\le\varepsilon\|x\|$ près de $0$. La variation de la constante et Grönwall donnent $\|x(t)\|\le C\|x(0)\|e^{-(\alpha-C\varepsilon)t}$ ; on prend $C\varepsilon<\alpha$. $\square$
+>*Démonstration.* $\|e^{tA}\|\le Ce^{-\alpha t}$. Avec $x=y-y^*$, $\dot x=Ax+g(x)$, $\|g(x)\|\le\varepsilon\|x\|$ près de $0$. La variation de la constante et Grönwall donnent $\|x(t)\|\le C\|x(0)\|e^{-(\alpha-C\varepsilon)t}$ ; on prend $C\varepsilon<\alpha$. La borne sur $g$ vaut tant que $\|x\|<r$ ; si $C\ge1$ et $C\|x(0)\|<r$, la solution ne peut donc pas sortir de cette boule : elle est globale et tend vers $0$. $\square$
 
 S'il existe $\mathrm{Re}\,\lambda>0$, instabilité (admis). Si $\max\mathrm{Re}\,\lambda=0$, on ne conclut pas : $\dot x=\pm x^3$.
 

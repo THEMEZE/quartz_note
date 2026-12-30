@@ -43,7 +43,7 @@ $S_Nf$ est la projection orthogonale de $f\in L^2$ sur $\mathrm{Vect}(e_{-N},\do
 
 ## 2. Fejér
 >[!tip]+ Si $f$ est continue périodique, les moyennes $\sigma_N=\frac1N\sum_{k<N}S_kf$ convergent uniformément vers $f$.
->*Démonstration.* $\sigma_Nf=f*K_N$ avec $K_N(t)=\frac1N\Big(\frac{\sin Nt/2}{\sin t/2}\Big)^2\ge0$, de moyenne 1, et $K_N\to0$ uniformément hors de tout voisinage de $0$. Découper l'intégrale de $f(x-t)-f(x)$ et utiliser la continuité uniforme. $\square$
+>*Démonstration.* $\sigma_Nf(x)=\frac1{2\pi}\int_{-\pi}^{\pi}f(x-t)K_N(t)\,dt$ avec $K_N(t)=\frac1N\Big(\frac{\sin Nt/2}{\sin t/2}\Big)^2\ge0$, de moyenne 1, et $K_N\to0$ uniformément hors de tout voisinage de $0$. Découper l'intégrale de $f(x-t)-f(x)$ et utiliser la continuité uniforme. $\square$
 
 ## 3. Parseval
 >[!tip]+ $(e_n)$ est une base hilbertienne : $\|f\|^2=\sum|c_n|^2$.

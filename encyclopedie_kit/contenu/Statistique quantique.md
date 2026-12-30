@@ -4,10 +4,10 @@ $$n(\varepsilon)=\frac{1}{e^{\beta(\varepsilon-\mu)}\mp1}\quad(-\text{ bosons},\
 
 Limite $n(\varepsilon)\ll1$ : Boltzmann.
 
-## 2. Fermions à $T=0$
+## 2. Fermions de spin ½ à $T=0$
 Les états jusqu'à $k_F$ sont pleins : $n=2\cdot\dfrac{4\pi k_F^3/3}{(2\pi)^3}$, d'où $E_F=\dfrac{\hbar^2}{2m}(3\pi^2n)^{2/3}$.
 
-## 3. Bose–Einstein (gaz homogène 3D)
+## 3. Bose–Einstein (gaz homogène 3D, bosons sans spin)
 La densité des états excités est bornée par sa valeur en $\mu=0$ ; au-delà, le fondamental se peuple macroscopiquement : seuil $n\lambda_T^3=\zeta(3/2)\approx2{,}612$.
 
 ## 4. Photons

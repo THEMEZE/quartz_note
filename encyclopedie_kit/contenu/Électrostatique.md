@@ -8,10 +8,10 @@ Pour $\rho$ à support borné : $V(\vec r)=\dfrac1{4\pi\varepsilon_0}\displaysty
 $\oint\vec E\cdot d\vec S=Q_{int}/\varepsilon_0$. Boule uniforme de rayon $R$ : $E\propto r$ dedans, $E=Q/4\pi\varepsilon_0r^2$ dehors. Plan infini : $E=\sigma/2\varepsilon_0$.
 
 ## 4. Unicité
->[!tip]+ Le problème de Dirichlet a au plus une solution.
->*Démonstration.* La différence $w$ de deux solutions est harmonique et nulle au bord : $\int|\nabla w|^2=\oint w\,\partial_nw=0$. $\square$
+>[!tip]+ Sur un domaine **borné**, le problème de Dirichlet a au plus une solution. De même à l'extérieur d'un bord, si l'on impose $V\to0$ à l'infini.
+>*Démonstration.* La différence $w$ de deux solutions est harmonique, nulle au bord (et à l'infini) : par le principe du maximum, $w=0$. $\square$
 
-C'est ce qui justifie la méthode des images : charge devant un plan conducteur $\Rightarrow$ charge opposée symétrique.
+C'est ce qui justifie la méthode des images : charge devant un plan conducteur infini à la masse $\Rightarrow$ charge opposée symétrique.
 
 ## 5. Développement multipolaire
 Pour $r$ grand : $V=\dfrac1{4\pi\varepsilon_0}\Big(\dfrac Qr+\dfrac{\vec p\cdot\hat r}{r^2}+O(r^{-3})\Big)$, $\vec p=\int\vec r'\rho\,d^3r'$.

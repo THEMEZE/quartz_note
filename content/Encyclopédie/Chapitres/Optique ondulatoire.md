@@ -29,7 +29,7 @@ tags:
 - [[Optique géométrique]] (n1)
 
 ## 1. Interférences
-Deux ondes cohérentes : $I=I_1+I_2+2\sqrt{I_1I_2}\cos\Delta\varphi$.
+Deux ondes cohérentes de même polarisation : $I=I_1+I_2+2\sqrt{I_1I_2}\cos\Delta\varphi$.
 >[!example]- Young
 >Fentes distantes de $a$, écran à $D\gg a$ : différence de marche $\simeq ax/D$, interfrange $\lambda D/a$.
 

@@ -30,7 +30,7 @@ tags:
 
 ## 1. Définition
 
-Soit $f:\mathbb R^\ell\to\mathbb R$ de classe $C^2$ à hessienne **définie positive** (strictement convexe, avec croissance sur-linéaire). Sa **transformée de Legendre** est
+Soit $f:\mathbb R^\ell\to\mathbb R$ de classe $C^2$ à hessienne **définie positive** **et** à croissance sur-linéaire ($f(x)/|x|\to\infty$). Sa **transformée de Legendre** est
 $$
 f^\ast(p)=\sup_{x}\big(p\cdot x-f(x)\big)=p\cdot x(p)-f\big(x(p)\big),\qquad p=\nabla f\big(x(p)\big).
 $$
@@ -41,7 +41,7 @@ $$
 >3. **Involution** : $(f^\ast)^\ast=f$.
 >4. **Inégalité de Young** : $p\cdot x\leq f(x)+f^\ast(p)$, égalité ssi $p=\nabla f(x)$.
 >
->*Démonstration.* $x\mapsto p\cdot x-f(x)$ est strictement concave, son maximum est atteint en l'unique $x(p)$ tel que $\nabla f(x)=p$ (inversible car $\mathrm{Hess}\,f>0$). Alors $\nabla f^\ast=x(p)+p\,\partial_px-\nabla f\,\partial_px=x(p)$ (1). Dériver $x(p)$ donne $\mathrm{Hess}\,f^\ast=\partial x/\partial p=(\mathrm{Hess}\,f)^{-1}$ (2). (3) : appliquer (1) deux fois. (4) : définition du sup. $\square$
+>*Démonstration.* $x\mapsto p\cdot x-f(x)$ est strictement concave, son maximum est atteint en l'unique $x(p)$ tel que $\nabla f(x)=p$ ($\nabla f$ injectif car $\mathrm{Hess}\,f>0$, surjectif par sur-linéarité). Alors $\nabla f^\ast=x(p)+p\,\partial_px-\nabla f\,\partial_px=x(p)$ (1). Dériver $x(p)$ donne $\mathrm{Hess}\,f^\ast=\partial x/\partial p=(\mathrm{Hess}\,f)^{-1}$ (2). (3) : en $p=\nabla f(x)$, $f^{\ast\ast}(x)=x\cdot p-f^\ast(p)=f(x)$. (4) : définition du sup. $\square$
 
 ## 2. Avec paramètres
 

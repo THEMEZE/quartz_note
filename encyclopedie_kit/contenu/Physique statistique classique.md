@@ -1,7 +1,7 @@
 Mesure sur l'espace des phases : $d\Gamma=\dfrac{d^{3N}q\,d^{3N}p}{h^{3N}N!}$.
 
 ## 1. Du microcanonique au canonique
-Un système faiblement couplé à un grand réservoir : $P(E)\propto\Omega_R(E_{tot}-E)$. Or $\ln\Omega_R(E_{tot}-E)\approx\ln\Omega_R(E_{tot})-\beta E$, avec $\beta=\partial_E\ln\Omega_R=1/k_BT$. Donc $\rho\propto e^{-\beta H}$ (approximation valable à la limite du grand réservoir).
+Un système faiblement couplé à un grand réservoir : la probabilité d'un micro-état $x$ d'énergie $E=H(x)$ vérifie $\rho(x)\propto\Omega_R(E_{tot}-E)$. Or $\ln\Omega_R(E_{tot}-E)\approx\ln\Omega_R(E_{tot})-\beta E$, avec $\beta=\partial_E\ln\Omega_R=1/k_BT$. Donc $\rho\propto e^{-\beta H}$ (approximation valable à la limite du grand réservoir).
 
 ## 2. Fonction de partition
 $Z=\int e^{-\beta H}d\Gamma$, $F=-k_BT\ln Z$.

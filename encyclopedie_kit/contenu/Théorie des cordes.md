@@ -4,7 +4,7 @@
 $S=-\dfrac{1}{4\pi\alpha'}\displaystyle\int d^2\sigma\sqrt{-h}\,h^{ab}\partial_aX^\mu\partial_bX_\mu$. En jauge conforme, $X$ obéit à l'équation des [[Physique des ondes|ondes]] : modes de [[Séries de Fourier|Fourier]].
 
 ## 2. Dimension critique
-Annulation de l'anomalie conforme : $D=26$ (bosonique, avec tachyon), $D=10$ (supercordes). Heuristique : $\sum n$ « $=-1/12$ » (prolongement de $\zeta$) et un niveau 1 sans masse imposent $(D-2)/24=1$.
+Annulation de l'anomalie conforme : $D=26$ (bosonique, avec tachyon), $D=10$ (supercordes). Heuristique (corde bosonique) : $\sum n$ « $=-1/12$ » (prolongement de $\zeta$) et un niveau 1 sans masse imposent $(D-2)/24=1$.
 
 ## 3. Spectre
 La corde fermée contient un état sans masse de spin 2 : le graviton.

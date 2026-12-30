@@ -23,4 +23,4 @@ $u_j^{k+1}=u_j^k+r(u_{j+1}^k-2u_j^k+u_{j-1}^k)$, $r=D\Delta t/\Delta x^2$. Un mo
 ![[chaleur.gif]]
 
 ## 5. Cousin quantique
-$t\to it$ donne Schrödinger libre : mêmes modes, mais $|e^{-i\omega t}|=1$, donc pas de lissage ni d'irréversibilité.
+$t\to it$ donne Schrödinger libre : mêmes modes, mais $|e^{-i\omega t}|=1$ : les modes ne sont pas amortis, les normes $H^s$ se conservent et l'évolution est réversible.

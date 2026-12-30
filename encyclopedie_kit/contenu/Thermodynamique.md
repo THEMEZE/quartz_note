@@ -1,7 +1,7 @@
 Système simple, variables $(U,V,N)$. Convention : $W$ et $Q$ **reçus**.
 
 ## 1. Principes
-$\Delta U=W+Q$. Second principe : il existe une fonction d'état $S$, additive, avec $dS\ge\delta Q/T_{ext}$ (égalité si réversible). D'où, réversiblement,
+$\Delta U=W+Q$. Second principe : il existe une fonction d'état $S$, additive, avec $dS\ge\delta Q/T_{ext}$ (égalité si réversible). D'où, pour un système fermé en transformation réversible, $dU=T\,dS-P\,dV$ ; pour $N$ variable, on pose $\mu=(\partial U/\partial N)_{S,V}$, soit
 $$dU=T\,dS-P\,dV+\mu\,dN.$$
 
 ## 2. Carnot

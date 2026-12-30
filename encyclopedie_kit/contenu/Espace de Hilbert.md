@@ -15,7 +15,7 @@ Espace préhilbertien complet. Convention physique : $\langle x,y\rangle$ est li
 C'est la correspondance $|v\rangle\leftrightarrow\langle v|$ de Dirac.
 
 ## 4. Bases
-Dans un Hilbert séparable, il existe une base orthonormée dénombrable $(e_n)$ et $\|x\|^2=\sum|\langle e_n,x\rangle|^2$ (Parseval). Exemples : $\ell^2$, $L^2$ avec les exponentielles de Fourier ([[Séries de Fourier]]).
+Dans un Hilbert séparable, il existe une base orthonormée au plus dénombrable $(e_n)$ et $\|x\|^2=\sum|\langle e_n,x\rangle|^2$ (Parseval). Exemples : $\ell^2$, $L^2$ avec les exponentielles de Fourier ([[Séries de Fourier]]).
 
 ## 5. Théorème spectral (dimension finie)
 >[!tip]+ Un opérateur auto-adjoint a une base orthonormée de vecteurs propres, à valeurs propres réelles.

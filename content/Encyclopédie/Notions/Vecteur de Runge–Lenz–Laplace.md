@@ -56,7 +56,7 @@ $\vec A\cdot\vec r=Ar\cos\theta=\vec r\cdot(\vec p\times\vec L)-mkr=L^2-mkr$ (pr
 $$
 r(\theta)=\frac{L^2/(mk)}{1+e\cos\theta},\qquad e=\frac{A}{mk}=\sqrt{1+\frac{2HL^2}{mk^2}}.
 $$
-$\vec A$ pointe vers le **périhélie**, sa norme fixe l'excentricité. Les coniques sont fermées *parce que* $\vec A$ est conservé : $\vec A$ interdit la précession (voir [[Précession de Mercure]], où une perturbation en $1/r^3$ brise cette conservation).
+$\vec A$ pointe vers le **périhélie**, sa norme fixe l'excentricité. Les orbites liées sont des ellipses fermées *parce que* $\vec A$ est conservé : $\vec A$ interdit la précession (voir [[Précession de Mercure]], où une perturbation en $1/r^3$ brise cette conservation).
 
 ## 3. Pourquoi n'est-ce pas un Noether « ordinaire »
 

@@ -46,7 +46,7 @@ Conséquence : les équations $E^A=0$ ne sont **pas indépendantes** : elles ne 
 >$$
 >\partial_\nu E^\nu=\partial_\nu\partial_\mu F^{\mu\nu}\equiv0 .
 >$$
->Avec matière, $E^\nu=\partial_\mu F^{\mu\nu}-j^\nu$ et l'identité devient $\partial_\nu j^\nu=0$ sur la couche de masse : **conservation de la charge**.
+>Avec matière, $E^\nu=\partial_\mu F^{\mu\nu}+j^\nu$ ; l'identité de Noether relie $\partial_\nu E^\nu$ aux équations de la matière, d'où $\partial_\nu j^\nu=0$ quand celles-ci sont satisfaites : **conservation de la charge**.
 
 >[!example]+ Gravitation
 >$\delta g_{\mu\nu}=\nabla_\mu\xi_\nu+\nabla_\nu\xi_\mu$ (difféomorphismes) donne l'**identité de Bianchi contractée** $\nabla^\mu G_{\mu\nu}\equiv0$ et, avec matière, $\nabla^\mu T_{\mu\nu}=0$.

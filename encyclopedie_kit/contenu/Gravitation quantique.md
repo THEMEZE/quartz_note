@@ -11,6 +11,6 @@ $$S_{BH}=\frac{k_Bc^3A}{4G\hbar},\qquad T_H=\frac{\hbar c^3}{8\pi GMk_B}.$$
 >[!example]- Trou noir d'une masse solaire
 >$T_H\approx6\times10^{-8}$ K, $S/k_B\approx10^{77}$. L'entropie croît comme l'**aire**, non comme le volume.
 
-Ces formules découlent de la théorie des champs en espace courbe ; le rayonnement n'a pas été observé sur un trou noir astrophysique.
+$T_H$ découle de la théorie des champs en espace courbe ; $S_{BH}$ s'en déduit par la première loi $d(Mc^2)=T_H\,dS$ (dynamique d'Einstein). Le rayonnement n'a pas été observé sur un trou noir astrophysique.
 
 [[Équations d'Einstein]] · [[Entropie]] · [[Théorie des cordes]]

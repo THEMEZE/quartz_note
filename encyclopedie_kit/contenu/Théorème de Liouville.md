@@ -19,5 +19,5 @@ le « fluide » des points de phase est **incompressible**.
 ## Conséquences
 
 - **Équilibre** : $\rho=\rho(H)$ est stationnaire (fondement des [[Ensembles statistiques]]).
-- **Récurrence de Poincaré** : un flot conservant un volume fini revient arbitrairement près de tout état initial.
+- **Récurrence de Poincaré** : un flot autonome conservant un volume fini ramène presque tout état initial arbitrairement près de lui-même.
 - **Invariance par transformation ponctuelle** : $Q=Q(q)$, $P_\alpha=\frac{\partial q^\beta}{\partial Q^\alpha}p_\beta$ a une jacobienne triangulaire par blocs de déterminant 1 : la mesure $d^\ell q\,d^\ell p$ est intrinsèque.

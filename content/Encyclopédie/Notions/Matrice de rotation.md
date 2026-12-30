@@ -43,7 +43,7 @@ Convention **active** : $R$ tourne les vecteurs, base fixe, sens direct autour d
 $\mathrm{tr}R=1+2\cos\theta$ et, si $\sin\theta\ne0$, $K=(R-R^T)/(2\sin\theta)$. En $\theta=\pi$, $R=2nn^T-I$ donne $n$ au signe près.
 
 ## 3. Composition
-Non commutative en 3D : $R_xR_z\ne R_zR_x$. Au premier ordre, le défaut est le commutateur des générateurs.
+Non commutative en 3D : en général $R_x(\alpha)R_z(\beta)\ne R_z(\beta)R_x(\alpha)$. Au second ordre (le premier non nul), $R_x(\alpha)R_z(\beta)-R_z(\beta)R_x(\alpha)\simeq\alpha\beta\,[K_x,K_z]$.
 
 ![[rotation.gif]]
 

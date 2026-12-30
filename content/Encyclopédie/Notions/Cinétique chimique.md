@@ -48,7 +48,7 @@ $a+b+c$ est conservé.
 Si $k_2\gg k_1$, alors $b\approx k_1a/k_2$ après un court transitoire. C'est une **approximation**, et le système est alors raide (schéma implicite).
 
 ## 5. Lien avec l'équilibre
-Pour $A\rightleftharpoons B$ : $\dot a=-k_+a+k_-b$, d'où à l'équilibre $b/a=k_+/k_-=K$, atteint en un temps $1/(k_++k_-)$.
+Pour $A\rightleftharpoons B$ : $\dot a=-k_+a+k_-b$, d'où à l'équilibre $b/a=k_+/k_-=K$, approché exponentiellement, avec le temps caractéristique $1/(k_++k_-)$.
 
 [[Système différentiel linéaire]] · [[Schémas numériques pour les EDO]]
 

@@ -21,7 +21,7 @@ $j_1\otimes j_2=\bigoplus_{J=|j_1-j_2|}^{j_1+j_2}J$ (dimensions : $\sum(2J+1)=(2
 $L\cdot S=\tfrac12(J^2-L^2-S^2)$ est diagonal dans la base $|J,M\rangle$ : écart de structure fine.
 
 ## 5. Molécules : le rotateur rigide linéaire
-Modèle : $H=L^2/2I$, $E_J=\dfrac{\hbar^2}{2I}J(J+1)$, dégénérescence $2J+1$. Avec un moment dipolaire permanent, $\Delta J=\pm1$ : raies d'absorption régulièrement espacées de $\hbar^2/I$, qui donnent la longueur de liaison via $I=\mu r^2$.
+Modèle : $H=L^2/2I$, $E_J=\dfrac{\hbar^2}{2I}J(J+1)$, dégénérescence $2J+1$. Avec un moment dipolaire permanent, $\Delta J=\pm1$ : raies d'absorption régulièrement espacées de $\hbar^2/I$, qui donnent $I$, donc, pour une molécule diatomique, la longueur de liaison via $I=\mu r^2$.
 
 ## Liens
 [[Rotation en mécanique quantique]] · [[Vibrations moléculaires]] · [[Symétrie cachée SO(n+1)]]

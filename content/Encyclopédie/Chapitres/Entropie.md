@@ -47,8 +47,8 @@ Clausius $dS=\delta Q_{rev}/T$ ; Boltzmann $S=k_B\ln\Omega$ ; Gibbs ci-dessus. L
 L'entropie de Gibbs de la densité exacte est **constante** sous la dynamique hamiltonienne ([[Théorème de Liouville]]). La croissance observée concerne une entropie « à gros grains » (ou réduite à certaines variables) et des conditions initiales particulières.
 
 ## 5. Exemples
-- Détente de Joule : $\Delta S=nR\ln(V_2/V_1)$.
-- Mélange de deux gaz parfaits différents : $\Delta S=-R\sum n_i\ln x_i$. Pour des gaz identiques, $\Delta S=0$ : d'où le $N!$ (paradoxe de Gibbs).
+- Détente de Joule d'un gaz parfait : $\Delta S=nR\ln(V_2/V_1)$.
+- Mélange de deux gaz parfaits différents, initialement à mêmes $T$ et $P$ : $\Delta S=-R\sum n_i\ln x_i$. Pour des gaz identiques dans les mêmes conditions, $\Delta S=0$ : d'où le $N!$ (paradoxe de Gibbs).
 
 [[Thermodynamique de l'information]] · suite : [[Physique statistique classique]]
 

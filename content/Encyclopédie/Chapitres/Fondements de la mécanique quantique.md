@@ -34,7 +34,7 @@ tags:
 | Fait | Relation |
 |---|---|
 | Corps noir (Planck) | $E=h\nu$ |
-| Effet photoélectrique | $E_c=h\nu-W$ |
+| Effet photoélectrique | $E_{c,\max}=h\nu-W$ |
 | Diffraction des électrons | $\lambda=h/p$ |
 | Raies atomiques | $h\nu=E_i-E_f$ |
 | Stern–Gerlach | deux taches : spin $\tfrac12$ |

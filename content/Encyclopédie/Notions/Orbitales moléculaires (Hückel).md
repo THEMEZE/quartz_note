@@ -36,9 +36,9 @@ Ainsi $H=\alpha I+\beta\,\mathcal A$, où $\mathcal A$ est la matrice d'adjacenc
 ## 2. Cycle à $N$ atomes
 $H=\alpha I+\beta(S+S^{-1})$, diagonalisée par Fourier discret $c_n=e^{2\pi ikn/N}$ :
 $$E_k=\alpha+2\beta\cos\frac{2\pi k}N.$$
-Le niveau $k=0$ est seul, les suivants vont par paires : remplir des couches fermées demande $4m+2$ électrons (**règle de Hückel**, pour les monocycles).
+Le niveau $k=0$ est seul, les suivants vont par paires (sauf $k=N/2$ si $N$ est pair) : hors bande entièrement remplie, les couches fermées demandent $4m+2$ électrons (**règle de Hückel**, pour les monocycles).
 
-Benzène : énergie π $6\alpha+8\beta$, soit $2\beta$ de stabilisation face à trois doubles liaisons isolées.
+Benzène : énergie π $6\alpha+8\beta$, soit $2|\beta|$ de stabilisation face à trois doubles liaisons isolées.
 
 ## 3. Chaîne ouverte à $N$ atomes
 $c_n=\sin\dfrac{n\pi k}{N+1}$ vérifie les bords, d'où $E_k=\alpha+2\beta\cos\dfrac{k\pi}{N+1}$, $k=1,\dots,N$.

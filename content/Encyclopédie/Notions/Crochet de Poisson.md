@@ -45,9 +45,9 @@ $$
 >2. une **dérivation** : $\{f,gh\}=\{f,g\}h+g\{f,h\}$ (Leibniz) ;
 >3. de **Jacobi** : $\{f,\{g,h\}\}+\{g,\{h,f\}\}+\{h,\{f,g\}\}=0$.
 >
->Ainsi $(C^\infty(\Gamma),\{,\})$ est une [[Algèbre de Lie]] (de dimension infinie) et $f\mapsto\{\,\cdot\,,f\}$ en est une représentation par dérivations.
+>Ainsi $(C^\infty(\Gamma),\{,\})$ est une [[Algèbre de Lie]] (de dimension infinie) et $f\mapsto\{f,\cdot\,\}$ en est une représentation par dérivations.
 >
->*Démonstration de (3).* Le terme en dérivées d'ordre 2 d'un seul facteur s'annule par symétrie de Schwarz ; les termes restants se regroupent deux à deux avec signes opposés. De façon structurale : $X_{\{f,g\}}=\pm[X_f,X_g]$ au signe près selon la convention, et le crochet de Lie des champs de vecteurs satisfait Jacobi. $\square$
+>*Démonstration de (3).* Avec $D_f=\{\cdot,f\}$ : $\{f,\{g,h\}\}+\{g,\{h,f\}\}=[D_f,D_g]h$. Un commutateur de champs de vecteurs est d'ordre 1 (Schwarz), et $\{h,\{f,g\}\}$ ne contient pas non plus de dérivée seconde de $h$. Par permutation circulaire, le membre de gauche de Jacobi ne contient donc aucune dérivée seconde de $f$, $g$ ni $h$. Or chacun de ses termes en contient une : il est nul. $\square$
 
 ## 2. Dynamique
 

@@ -5,7 +5,7 @@ $\{f,g\}\to\dfrac1{i\hbar}[\hat f,\hat g]$, avec $\hat x\psi=x\psi$, $\hat p=-i\
 $xp$ classique ne fixe pas l'opérateur : $\hat x\hat p$ n'est pas symétrique. Weyl choisit $\tfrac12(\hat x\hat p+\hat p\hat x)$.
 
 ## 3. Obstruction (admise)
-**Groenewold–Van Hove** : aucune correspondance ne respecte exactement tous les crochets des polynômes.
+**Groenewold–Van Hove** : aucune application linéaire envoyant $1$ sur $I$ et $x,p$ sur les opérateurs $\hat x,\hat p$ ci-dessus ne respecte exactement tous les crochets des polynômes en $(x,p)$.
 
 ## 4. WKB (semi-classique)
 $\oint p\,dq=2\pi\hbar(n+\tfrac12)$ (deux points tournants simples).

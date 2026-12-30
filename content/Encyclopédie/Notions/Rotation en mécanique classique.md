@@ -37,7 +37,7 @@ tags:
 $R(t)\in SO(3)$ : en dérivant $RR^T=I$, $\dot RR^T$ est antisymétrique, donc égale à $[\omega]_\times$. D'où $\dot r=\omega\times r$ pour un point lié. En dimension $n$, $\Omega=\dot RR^T\in\mathfrak{so}(n)$ ; le « vecteur » est propre à $n=3$.
 
 ## 2. Dynamique
-$L_O=\sum m\,r\times\dot r=I_O\omega$ avec $I_O=\sum m(|r|^2I-rr^T)$, et $\dot L_O=M_O^{ext}$ ($O$ fixe, référentiel galiléen). En général $L$ n'est pas colinéaire à $\omega$.
+$L_O=\sum m\,r\times\dot r=I_O\omega$ avec $I_O=\sum m(|r|^2I-rr^T)$, et $\dot L_O=M_O^{ext}$ ($O$ point fixe du solide, référentiel galiléen). En général $L$ n'est pas colinéaire à $\omega$.
 
 ## 3. Équations d'Euler (axes principaux liés au solide)
 $$I_1\dot\omega_1-(I_2-I_3)\omega_2\omega_3=M_1\quad\text{(et permutations circulaires).}$$

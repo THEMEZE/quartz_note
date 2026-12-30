@@ -21,7 +21,7 @@ $$
 >$$
 >\frac{dS}{d\varepsilon}\Big|_0=\underbrace{\Big[\frac{\partial L}{\partial\dot q^\alpha}\eta^\alpha\Big]_{t_1}^{t_2}}_{=0}+\int_{t_1}^{t_2}\Big(\frac{\partial L}{\partial q^\alpha}-\frac{d}{dt}\frac{\partial L}{\partial\dot q^\alpha}\Big)\eta^\alpha\,dt .
 >$$
->Le crochet est nul car $\eta(t_{1,2})=0$. La fonction entre parenthèses, notée $E_\alpha$, est continue ; le **lemme fondamental** (si $\int E_\alpha\eta^\alpha=0$ pour tout $\eta\in C_c^\infty$, alors $E_\alpha\equiv0$ : sinon on prend $\eta=E_\alpha\chi$ avec $\chi\geq0$ une bosse supportée là où $E_\alpha\neq0$, et l'intégrale est $>0$) conclut. $\square$
+>Le crochet est nul car $\eta(t_{1,2})=0$. La fonction entre parenthèses, notée $E_\alpha$, est continue ; le **lemme fondamental** (si $\int E_\alpha\eta^\alpha=0$ pour tout $\eta\in C_c^\infty$, alors $E_\alpha\equiv0$ : sinon une composante $E_\beta$ garde un signe constant sur un intervalle $I\subset\,]t_1,t_2[$ (continuité) ; on prend $\eta^\beta=\chi\in C_c^\infty(I)$, $\chi\ge0$ non nulle, les autres composantes nulles, et $\int E_\beta\chi\,dt\ne0$) conclut. $\square$
 
 ## 3. Ce que le principe n'affirme pas
 

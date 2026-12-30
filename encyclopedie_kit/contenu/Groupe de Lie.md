@@ -13,7 +13,7 @@ Un groupe compact possède une mesure de Haar invariante de masse 1 (admis).
 >*Démonstration.* $(u,v)=\int_G\langle\rho(g)u,\rho(g)v\rangle\,dg$ est un produit scalaire invariant. Alors l'orthogonal d'un sous-espace stable est stable ; on conclut par récurrence sur la dimension. $\square$
 
 ## 4. Lemme de Schur
->[!tip]+ Sur $\mathbb C$, un opérateur $T$ commutant à une représentation irréductible est scalaire.
+>[!tip]+ Sur $\mathbb C$, un opérateur $T$ commutant à une représentation irréductible **de dimension finie** est scalaire.
 >*Démonstration.* $T$ a une valeur propre $\lambda$. $\ker(T-\lambda I)$ est non nul et stable, donc égal à tout l'espace. $\square$
 
 Conséquence : si $[H,U(g)]=0$, $H$ est constant sur chaque composante irréductible **de multiplicité 1** : c'est l'origine des dégénérescences.

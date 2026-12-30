@@ -50,7 +50,7 @@ Le lien général est le [[Théorème de Noether]].
 >[!tip]+ Fluide parfait, écoulement stationnaire incompressible : $P+\tfrac12\rho v^2+\rho gz$ est constant **le long d'une ligne de courant**.
 >*Démonstration.* $\vec v\cdot\nabla\vec v=\nabla(v^2/2)+(\nabla\times\vec v)\times\vec v$. On projette l'équation d'Euler sur $\vec v$ : le dernier terme disparaît. $\square$
 
-Si de plus $\nabla\times\vec v=0$, la constante est la même partout.
+Si de plus $\rho$ est uniforme et $\nabla\times\vec v=0$, la constante est la même dans tout le domaine (connexe).
 
 [[Mécanique des fluides]]
 

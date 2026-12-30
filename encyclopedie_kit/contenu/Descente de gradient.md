@@ -4,7 +4,7 @@ Références : [[IA 02 Optimisation et regression]]. $\theta_{k+1}=\theta_k-\eta
 >[!tip]+ $f(y)\le f(x)+\nabla f(x)^\top(y-x)+\frac L2\|y-x\|^2$. Donc, pour $\eta\le1/L$ : $f(\theta_{k+1})\le f(\theta_k)-\frac\eta2\|g_k\|^2$.
 >*Démonstration.* Intégrer $\nabla f(x+t(y-x))-\nabla f(x)$, de norme au plus $Lt\|y-x\|$. $\square$
 
-## 2. Cas convexe
+## 2. Cas convexe ($L$-lisse, minimum atteint en $\theta^\star$, $0<\eta\le1/L$)
 >[!tip]+ $f(\theta_k)-f^\star\le\dfrac{\|\theta_0-\theta^\star\|^2}{2\eta k}$.
 >*Démonstration.* Lemme et convexité : $f(\theta_{i+1})-f^\star\le\frac1{2\eta}\big(\|\theta_i-\theta^\star\|^2-\|\theta_{i+1}-\theta^\star\|^2\big)$. Sommer, et utiliser la décroissance de $f(\theta_i)$. $\square$
 
@@ -13,7 +13,7 @@ Références : [[IA 02 Optimisation et regression]]. $\theta_{k+1}=\theta_k-\eta
 >*Démonstration.* Développer $\|\theta_i-\eta g_i-\theta^\star\|^2$, minorer $g_i^\top(\theta_i-\theta^\star)$ par la forte convexité, puis utiliser $f(\theta_i)-f^\star\ge\|g_i\|^2/2L$. $\square$
 
 ## 4. Quadratique : analyse exacte
-$f=\frac12\theta^\top H\theta$, $H$ de valeurs propres dans $[\mu,L]$ : chaque mode est multiplié par $1-\eta\lambda$. Convergence ssi $\eta<2/L$ ; pas optimal $2/(\mu+L)$, facteur $\frac{\kappa-1}{\kappa+1}$ avec $\kappa=L/\mu$.
+$f=\frac12\theta^\top H\theta$, $H$ de plus petite valeur propre $\mu>0$ et de plus grande $L$ : chaque mode est multiplié par $1-\eta\lambda$. Convergence (pour tout $\theta_0$, avec $\eta>0$) ssi $\eta<2/L$ ; pas optimal $2/(\mu+L)$, facteur $\frac{\kappa-1}{\kappa+1}$ avec $\kappa=L/\mu$.
 
 ## 5. Lien avec les EDO
 C'est le schéma d'Euler de $\dot\theta=-\nabla f$, et la condition $\eta<2/L$ est sa stabilité ([[Schémas numériques pour les EDO]], [[Stabilité des équilibres]]).

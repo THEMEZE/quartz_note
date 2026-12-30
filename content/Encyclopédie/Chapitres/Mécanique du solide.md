@@ -38,7 +38,7 @@ tags:
 - [[Physique/Mécanique du Solide/IV - Dynamique des systèmes matériels — formulation tensorielle et métrique (nD , torseur)|IV - Dynamique des systèmes matériels — formulation ten]]
 
 ## 1. Champ des vitesses
-$\vec v_B=\vec v_A+\vec\omega\times\vec{AB}$ : conséquence de la conservation des distances (la dérivée d'une [[Matrice de rotation]] est antisymétrique).
+$\vec v_B=\vec v_A+\vec\omega\times\vec{AB}$ : conséquence de la conservation des distances (si $R(t)$ est une [[Matrice de rotation]], $\dot RR^T$ est antisymétrique).
 
 ## 2. Inertie
 $I_O=\sum m\big(|r|^2\mathbf 1-rr^T\big)$.

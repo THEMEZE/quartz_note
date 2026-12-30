@@ -27,7 +27,7 @@ pour une fonction $K(q,t)$ (**quasi-symétrie** si $K\neq0$).
 | Rotation $SO(n,g)$ | $\zeta^i=\Omega^i{}_jx^j$ | $\mathsf L^{ij}$ ; sinon TMC |
 | Translation de temps | $t\to t+\sigma$ | $H=\mathcal E_m$ ; sinon TEM, TEC |
 | Boost galiléen | $\zeta^i=tn^i$ | $m\overrightarrow{OG}-t\vec P$ (1re loi) |
-| Jauge globale $U(1)$ (champ complexe) | $\delta\psi=i\sigma\psi$ | $\int\lvert\psi\rvert^2$ |
+| Jauge globale $U(1)$ (champ complexe) | $\delta\psi=i\sigma\psi$ | $\int\lvert\psi\rvert^2$ (champ de Schrödinger) |
 | Dilatation (potentiel $\propto r^{-2}$) | $\zeta=x,\ t\to\lambda^2t$ | $D=\vec x\cdot\vec p-2tH$ |
 | Kepler ($-k/r$) | non ponctuelle | $\vec A$ (RLL) |
 
@@ -39,10 +39,10 @@ pour une fonction $K(q,t)$ (**quasi-symétrie** si $K\neq0$).
 
 ## 3. Version hamiltonienne et réciproque
 
-$\mathscr Q$ engendre le flot $\delta f=\sigma\{f,\mathscr Q\}$ ; $\{\mathscr Q,H\}=0$ s'écrit aussi « $H$ est invariant par ce flot ». En formulation hamiltonienne, **symétries et intégrales premières se correspondent exactement** (voir [[Crochet de Poisson]]). Le théorème de Noether lagrangien en est la version avec $L$.
+$\mathscr Q$ engendre le flot $\delta f=\sigma\{f,\mathscr Q\}$ ; si $\partial_t\mathscr Q=0$, $\{\mathscr Q,H\}=0$ s'écrit aussi « $H$ est invariant par ce flot » : **intégrales premières et symétries hamiltoniennes se correspondent** (sinon la condition est $\partial_t\mathscr Q+\{\mathscr Q,H\}=0$) (voir [[Crochet de Poisson]]). Le théorème de Noether lagrangien en est la version avec $L$.
 
 >[!warning]+ Limites
->- Seules les symétries **continues** donnent des charges (pas les symétries discrètes : parité, etc.).
+>- Le théorème de Noether ne concerne que les symétries **continues**.
 >- Une symétrie de l'**action** n'est pas toujours une symétrie ponctuelle de $q$ : $\vec A$ de Kepler agit sur l'espace des phases, voir [[Symétrie cachée SO(n+1)]].
 >- Pour une symétrie locale (dépendant de fonctions), voir [[Deuxième théorème de Noether]].
 

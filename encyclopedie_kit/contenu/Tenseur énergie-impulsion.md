@@ -2,9 +2,9 @@
 
 Des translations d'espace-temps ([[Théorème de Noether pour les champs]]) :
 $$
-T^\mu{}_\nu=\frac{\partial\mathscr L}{\partial(\partial_\mu\phi_A)}\partial_\nu\phi_A-\delta^\mu_\nu\mathscr L,\qquad\partial_\mu T^\mu{}_\nu=0 .
+T^\mu{}_\nu=-\frac{\partial\mathscr L}{\partial(\partial_\mu\phi_A)}\partial_\nu\phi_A+\delta^\mu_\nu\mathscr L,\qquad\partial_\mu T^\mu{}_\nu=0 .
 $$
-$\nu=0$ : énergie ($T^0{}_0=\pi\dot\phi-\mathscr L=\mathscr H$) ; $\nu=i$ : impulsion. Les charges sont $P_\nu=\int T^0{}_\nu\,d^nx$.
+Signature $-+++$. $\nu=0$ : énergie, $\mathscr H=\pi\dot\phi-\mathscr L=-T^0{}_0=T^{00}$ ; $\nu=i$ : impulsion. Les charges sont $P_\nu=\int T^0{}_\nu\,d^nx$, avec $P_0=-H$.
 
 >[!warning]+ Défauts du tenseur canonique
 >$T^{\mu\nu}$ n'est en général **ni symétrique ni invariant de jauge** (pour le champ électromagnétique). On l'améliore en ajoutant $\partial_\lambda B^{\lambda\mu\nu}$ avec $B$ antisymétrique en ses deux premiers indices : c'est le tenseur de **Belinfante**, qui laisse $P_\nu$ inchangé.

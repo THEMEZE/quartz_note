@@ -33,7 +33,7 @@ tags:
 La gravitation est décrite par la géométrie d'une métrique lorentzienne ($-+++$, $x^0=ct$).
 
 ## 1. Principes
-**Équivalence** : en chaque point on peut choisir des coordonnées où $g=\eta$ et $\Gamma=0$ ; la courbure, elle, ne s'annule pas. **Mouvement libre** : [[Géodésique]].
+**Équivalence** : en chaque point on peut choisir des coordonnées où $g=\eta$ et $\Gamma=0$ ; la courbure, elle, ne peut pas être annulée par un choix de coordonnées. **Mouvement libre** : [[Géodésique]].
 
 ## 2. Limite newtonienne
 Champ faible et statique, $g_{00}=-1-2\Phi/c^2$, vitesses $\ll c$. L'équation géodésique donne $\ddot x^i\simeq-\Gamma^i_{00}c^2$, avec $\Gamma^i_{00}=-\tfrac12\partial_ig_{00}=\partial_i\Phi/c^2$. Donc $\ddot{\vec x}=-\nabla\Phi$. $\square$

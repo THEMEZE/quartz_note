@@ -51,7 +51,7 @@ Les $L_i$ et $A_i$ commutent avec $H$ (voir [[Vecteur de Runge–Lenz–Laplace]
 >$$
 >\{L_i,L_j\}=\epsilon_{ijk}L_k,\ \ \{L_i,D_j\}=\epsilon_{ijk}D_k,\ \ \{D_i,D_j\}=\epsilon_{ijk}L_k ,
 >$$
->c'est l'algèbre $\mathfrak{so}(4)$. Pour $E>0$ on obtient $\mathfrak{so}(3,1)$ ($D_i=A_i/\sqrt{2mE}$, signe de $\{D,D\}$ opposé) ; pour $E=0$, l'algèbre euclidienne $\mathfrak e(3)$. En dimension $n$, $\mathfrak{so}(n+1)$.
+>c'est l'algèbre $\mathfrak{so}(4)$. Pour $E>0$ on obtient $\mathfrak{so}(3,1)$ ($D_i=A_i/\sqrt{2mE}$, signe de $\{D,D\}$ opposé) ; pour $E=0$, l'algèbre euclidienne $\mathfrak e(3)$. En dimension $n$ : $\mathfrak{so}(n+1)$, $\mathfrak{so}(n,1)$ ou $\mathfrak e(n)$ selon que $E<0$, $E>0$ ou $E=0$.
 >
 >*Démonstration.* Les deux premières relations expriment que $\vec A$ est un vecteur. Pour la troisième, $\{A_i,A_j\}$ se calcule par Leibniz à partir des crochets fondamentaux et donne $-2mH\epsilon_{ijk}L_k$ ; diviser par $-2mE$. $\square$
 
@@ -69,7 +69,7 @@ La dégénérescence est $(2j+1)^2=n^2$ : elle est expliquée **sans calcul radi
 
 ## 4. Interprétation géométrique
 
-La projection stéréographique de l'espace des impulsions sur la sphère $S^3$ (Fock, Moser) envoie le flot de Kepler à énergie fixée sur le **flot géodésique** de $S^3$, dont le groupe d'isométries est $SO(4)$. Les orbites de Kepler sont les grands cercles ; elles se ferment toutes, et $\vec A$ est le générateur des « rotations » qui les mêlent.
+La projection stéréographique de l'espace des impulsions sur la sphère $S^3$ (Fock, Moser) envoie, à énergie $E<0$ fixée, le flot de Kepler sur le **flot géodésique** de $S^3$ (après changement de temps et régularisation des collisions), dont le groupe d'isométries est $SO(4)$. Les trajectoires en impulsion deviennent des grands cercles ; les orbites liées se ferment toutes, et $\vec A$ est le générateur des « rotations » qui les mêlent.
 
 ## 5. Fil de Noether
 

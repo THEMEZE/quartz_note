@@ -41,7 +41,7 @@ $k\in\mathbb Z$ assure l'invariance par grandes transformations de jauge (groupe
 Les boucles de Wilson donnent des invariants de nœuds (Witten : polynôme de Jones pour $SU(2)$, argument de physicien).
 
 ## 4. Atiyah
-Une TQFT est un foncteur monoïdal des cobordismes vers les espaces vectoriels.
+Une TQFT est un foncteur monoïdal symétrique des cobordismes vers les espaces vectoriels.
 
 [[Cohomologie]] · [[Courbure]] · [[Connexion]]
 

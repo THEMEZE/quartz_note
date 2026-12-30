@@ -9,7 +9,7 @@ $f_\theta=A_N\circ\varphi\circ A_{N-1}\circ\dots\circ\varphi\circ A_1$, avec $A_
 En dimension supérieure : théorème d'approximation universelle (admis ; Leshno et al., 1993). Il ne dit **rien** sur la largeur nécessaire en pratique, l'apprentissage ou la généralisation.
 
 ## 2. Initialisation (He)
-Poids centrés indépendants de variance $\sigma^2$, biais nuls, entrées symétriques : $\mathbb E[z_l^2]=n\sigma^2\,\mathbb E[\mathrm{ReLU}(z_{l-1})^2]=\tfrac{n\sigma^2}2\mathbb E[z_{l-1}^2]$. La variance est conservée ssi $\sigma^2=2/n$.
+Poids indépendants, de loi symétrique, de variance $\sigma^2$, biais nuls : $\mathbb E[z_l^2]=n\sigma^2\,\mathbb E[\mathrm{ReLU}(z_{l-1})^2]=\tfrac{n\sigma^2}2\mathbb E[z_{l-1}^2]$. La variance est conservée ssi $\sigma^2=2/n$.
 
 ## 3. Sortie et perte
 | Tâche | Sortie | Perte |
