@@ -1,10 +1,17 @@
-## Shannon
-$H=-\sum p\log_2p$ bits : longueur moyenne minimale de codage (à moins d'un bit par symbole près).
-## Landauer
-Effacer un bit dissipe au moins $k_BT\ln2$ (environnement à $T$, bits initialement équiprobables).
-## Maxwell et Szilard
-Le démon extrait au plus $k_BT\ln2$ par bit mesuré ; l'effacement de sa mémoire paie la dette.
-## IA
-Entropie croisée $H(p,q)=H(p)+D(p\|q)$ : perte de classification.
-## Liens
+## 1. Shannon
+$H=-\sum p\log_2p$ bits.
+>[!tip]+ Tout code préfixe binaire a une longueur moyenne $L\ge H$.
+>*Démonstration.* Kraft : $Z=\sum2^{-l_i}\le1$. Avec $q_i=2^{-l_i}/Z$ : $L-H=D_2(p\|q)-\log_2Z\ge0$. $\square$
+
+On peut atteindre $L<H+1$.
+
+## 2. Landauer
+Effacer un bit équiprobable diminue son entropie de $k_B\ln2$ ; le second principe impose de céder au moins $k_BT\ln2$ de chaleur à l'environnement (environ $3\times10^{-21}$ J à 300 K).
+
+## 3. Démon de Maxwell (Szilard)
+Le démon extrait au plus $k_BT\ln2$ par bit mesuré ; effacer sa mémoire paie la dette.
+
+## 4. En IA
+Entropie croisée $H(p,q)=H(p)+D(p\|q)$ : la perte de classification.
+
 [[Entropie]] · [[Information quantique]] · [[Softmax et distribution de Boltzmann]]

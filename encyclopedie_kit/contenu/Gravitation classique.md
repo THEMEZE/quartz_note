@@ -1,9 +1,15 @@
-## Loi
-$\vec F=-\frac{Gm_1m_2}{r^2}\vec u_r$. Potentiel $\Phi$ : $\vec g=-\nabla\Phi$, $\Delta\Phi=4\pi G\rho$.
->[!tip]+ Théorème de Gauss. $\oint\vec g\cdot d\vec S=-4\pi GM_{int}$. Une sphère homogène agit à l'extérieur comme une masse ponctuelle.
-## Orbite circulaire
-$v^2=GM/r$, $T^2=4\pi^2r^3/(GM)$ ; libération $v=\sqrt{2GM/r}$.
-## Limite
-Instantanéité : remplacée par la [[Relativité générale]].
-## Liens
+## 1. Loi
+$\vec F=-\dfrac{Gm_1m_2}{r^2}\vec u_r$. Champ $\vec g=-\nabla\Phi$, avec $\Delta\Phi=4\pi G\rho$.
+
+## 2. Gauss
+$\oint\vec g\cdot d\vec S=-4\pi GM_{int}$.
+>[!tip]+ Une boule à symétrie sphérique agit à l'extérieur comme une masse ponctuelle ; l'intérieur d'une coquille est sans champ.
+>*Démonstration.* Par symétrie $\vec g=g(r)\vec u_r$, donc $4\pi r^2g=-4\pi GM(r)$. $\square$
+
+## 3. Orbites
+Circulaire : $v^2=GM/r$, $T^2=4\pi^2r^3/GM$. Libération : $\tfrac12v^2=GM/r$, soit $v=\sqrt{2GM/r}$ (environ $11{,}2$ km/s à la surface terrestre, sans atmosphère).
+
+## 4. Limites
+Interaction instantanée : remplacée par la [[Relativité générale]].
+
 [[Problème de Kepler]] · [[Électrostatique]] (même loi en $1/r^2$)

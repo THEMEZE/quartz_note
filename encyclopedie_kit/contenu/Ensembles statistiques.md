@@ -3,9 +3,16 @@
 | microcanonique | $E,V,N$ | uniforme sur la couche | $S=k\ln\Omega$ |
 | canonique | $T,V,N$ | $e^{-\beta E}$ | $F=-kT\ln Z$ |
 | grand-canonique | $T,V,\mu$ | $e^{-\beta(E-\mu N)}$ | $J=-kT\ln\Xi$ |
-## Fluctuations
-$\mathrm{Var}E=k_BT^2C_V$.
-## Justification
+
+## 1. Fluctuations
+En dérivant $\ln Z$ et $\ln\Xi$ :
+$$\mathrm{Var}E=k_BT^2C_V,\qquad\mathrm{Var}N=k_BT\,\frac{\partial\langle N\rangle}{\partial\mu}.$$
+Une variance est positive : $C_V\ge0$ dans l'ensemble canonique.
+
+## 2. Justification
 [[Théorème de Liouville]] rend stationnaire toute fonction de $H$ ; l'égalité des moyennes temporelles et d'ensemble est une **hypothèse** (ergodicité).
-## Équivalence
-Aux grands $N$, hors transitions et interactions à longue portée.
+
+## 3. Équivalence
+Aux grands $N$, hors transitions de phase et interactions à longue portée.
+
+[[Physique statistique classique]] · [[Softmax et distribution de Boltzmann]]

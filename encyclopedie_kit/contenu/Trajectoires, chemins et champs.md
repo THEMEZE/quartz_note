@@ -1,11 +1,17 @@
-## Trois objets
+## 1. Trois objets à ne pas confondre
 | Objet | Application | Exemple |
 |---|---|---|
 | chemin | $\gamma:[t_0,t_1]\to M$ | trajectoire $q(t)$ |
 | champ | $\phi:M\to V$ (ou section d'un fibré) | température, $A_\mu$ |
 | champ de vecteurs | $X:M\to TM$ | vitesse d'un fluide |
-Une **ligne de champ** vérifie $\dot\gamma=X(\gamma)$ ([[Théorème de Cauchy–Lipschitz]]).
-## Espaces
+
+Une courbe a une image (la trajectoire géométrique) et un paramétrage (l'horaire) : deux mouvements différents peuvent parcourir la même image.
+
+## 2. Lignes de champ
+$\dot\gamma=X(\gamma)$. Si $X$ est localement lipschitzien, il passe une seule ligne par chaque point ([[Théorème de Cauchy–Lipschitz]]) : deux lignes ne se croisent pas. Pour un champ **dépendant du temps**, trajectoires des particules et lignes de courant instantanées diffèrent.
+
+## 3. Espaces
 Configuration $Q\ni q$ ; états $TQ\ni(q,\dot q)$ ; phases $T^*Q\ni(q,p)$.
-## Action
-$S[\gamma]=\int L(\gamma,\dot\gamma,t)\,dt$, fonction d'un chemin. Un chemin est un champ sur une « variété de dimension 1 » : la [[Théorie lagrangienne des champs]] généralise en remplaçant $t$ par $x^\mu$.
+
+## 4. Vers les champs
+$S[\gamma]=\int L(\gamma,\dot\gamma,t)\,dt$ est une fonction d'un chemin. Un chemin est un champ sur une variété de dimension 1 : la [[Théorie lagrangienne des champs]] remplace $t$ par $x^\mu$.

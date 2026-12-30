@@ -1,11 +1,17 @@
-## Milieu linéaire isotrope
-$P=\varepsilon_0\chi(\omega)E$, $n^2(\omega)=1+\chi(\omega)$ (non magnétique).
-## Drude–Lorentz (modèle)
-$$\chi=\frac{\omega_p^2}{\omega_0^2-\omega^2-i\gamma\omega}$$
-(convention $e^{-i\omega t}$) : dispersion et absorption. La causalité impose les relations de Kramers–Kronig.
-## Fresnel en incidence normale
-$R=\big|\frac{n_1-n_2}{n_1+n_2}\big|^2$ ; verre/air : environ 4 %.
-## Brewster
-$\tan i_B=n_2/n_1$ (polarisation dans le plan d'incidence non réfléchie).
-## Liens
-[[Oscillateur harmonique]] · [[Optique non linéaire et solitons]]
+Convention $e^{-i\omega t}$.
+
+## 1. Milieu linéaire isotrope (non magnétique)
+$P=\varepsilon_0\chi(\omega)E$, $n^2(\omega)=1+\chi(\omega)$, $k=n\omega/c$. $\mathrm{Im}\,n>0$ : absorption.
+
+## 2. Drude–Lorentz (modèle)
+L'électron lié vérifie $\ddot x+\gamma\dot x+\omega_0^2x=-eE/m$ ([[Oscillateur harmonique]]), d'où
+$$\chi=\frac{\omega_p^2}{\omega_0^2-\omega^2-i\gamma\omega},\quad\omega_p^2=\frac{Ne^2}{m\varepsilon_0}.$$
+La causalité impose les relations de Kramers–Kronig (admises).
+
+## 3. Fresnel, incidence normale
+Continuité de $E$ et $B$ tangentiels : $1+r=t$ et $n_1(1-r)=n_2t$, donc $r=\dfrac{n_1-n_2}{n_1+n_2}$, $R=|r|^2$. Verre/air : environ 4 %.
+
+## 4. Brewster
+$\tan i_B=n_2/n_1$ : la polarisation dans le plan d'incidence n'est pas réfléchie.
+
+[[Optique ondulatoire]] · [[Optique non linéaire et solitons]]

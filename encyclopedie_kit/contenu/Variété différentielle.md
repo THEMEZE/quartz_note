@@ -1,10 +1,18 @@
-## Définition
-Espace topologique séparé, à base dénombrable, muni de cartes $\varphi_i:U_i\to\mathbb R^n$ dont les changements $\varphi_j\circ\varphi_i^{-1}$ sont lisses.
-## Vecteurs tangents
-Dérivations en $p$ : $X(fg)=X(f)g(p)+f(p)X(g)$. Base locale $\partial_\mu$, composantes $X'^\mu=\frac{\partial x'^\mu}{\partial x^\nu}X^\nu$.
-## Exemples
-$S^n$, tore, $SO(3)$, espace des configurations d'un solide $\mathbb R^3\times SO(3)$.
-## Crochet de Lie
-$[X,Y]=XY-YX$ est encore un champ de vecteurs : les termes du second ordre se compensent.
-## Liens
+## 1. Définition
+Espace topologique séparé, à base dénombrable, muni de cartes $\varphi_i:U_i\to\mathbb R^n$ dont les changements $\varphi_j\circ\varphi_i^{-1}$ sont lisses ([[Topologie]]).
+
+## 2. Exemple : la sphère $S^n$
+Deux projections stéréographiques, depuis les pôles nord et sud, la recouvrent. Sur l'intersection, le changement de carte est $u\mapsto u/|u|^2$, lisse pour $u\ne0$. Une seule carte est impossible : $S^n$ est compacte, pas un ouvert non vide de $\mathbb R^n$.
+
+Autres exemples : tore, $SO(3)$, espace des configurations d'un solide $\mathbb R^3\times SO(3)$.
+
+## 3. Vecteurs tangents
+Dérivations en $p$ : $X(fg)=X(f)g(p)+f(p)X(g)$. Base locale $\partial_\mu$ (lemme de Hadamard, admis), et $X'^\mu=\dfrac{\partial x'^\mu}{\partial x^\nu}X^\nu$.
+
+## 4. Crochet de Lie
+>[!tip]+ $[X,Y]=XY-YX$ est un champ de vecteurs, de composantes $X^\mu\partial_\mu Y^\nu-Y^\mu\partial_\mu X^\nu$.
+>*Démonstration.* Dans $X(Y^\nu\partial_\nu f)-Y(X^\nu\partial_\nu f)$, les termes en $X^\mu Y^\nu\partial_\mu\partial_\nu f$ se compensent (Schwarz). $\square$
+
+Il vérifie Jacobi : les champs forment une [[Algèbre de Lie]].
+
 [[Forme différentielle]] · [[Groupe de Lie]] · [[Fibré principal]]

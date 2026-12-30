@@ -30,16 +30,21 @@ tags:
 - [[Dynamique quantique]] (n3)
 - [[Mécanique hamiltonienne]] (n3)
 
-## Correspondance canonique
-$\{f,g\}\to\frac1{i\hbar}[\hat f,\hat g]$, avec $\hat x\psi=x\psi$, $\hat p=-i\hbar\partial_x$.
-## Obstruction
-**Groenewold–Van Hove** : aucune correspondance ne respecte exactement tous les crochets des polynômes ; l'ordre des opérateurs est un choix (Weyl, normal).
-## WKB
-$\oint p\,dq=2\pi\hbar(n+\tfrac12)$ (semi-classique, deux points tournants simples).
-## Autres voies
-[[Intégrale de chemin]], quantification géométrique ([[Géométrie symplectique]]).
-## Liens
-[[Seconde quantification]]
+## 1. Correspondance canonique
+$\{f,g\}\to\dfrac1{i\hbar}[\hat f,\hat g]$, avec $\hat x\psi=x\psi$, $\hat p=-i\hbar\partial_x$.
+
+## 2. Ambiguïté d'ordre
+$xp$ classique ne fixe pas l'opérateur : $\hat x\hat p$ n'est pas symétrique. Weyl choisit $\tfrac12(\hat x\hat p+\hat p\hat x)$.
+
+## 3. Obstruction (admise)
+**Groenewold–Van Hove** : aucune correspondance ne respecte exactement tous les crochets des polynômes.
+
+## 4. WKB (semi-classique)
+$\oint p\,dq=2\pi\hbar(n+\tfrac12)$ (deux points tournants simples).
+>[!example]- Oscillateur
+>L'ellipse $p^2/2m+m\omega^2q^2/2=E$ a pour aire $2\pi E/\omega$, d'où $E=\hbar\omega(n+\tfrac12)$, ici exact.
+
+[[Intégrale de chemin]] · [[Géométrie symplectique]] · [[Seconde quantification]]
 
 ## Pour continuer
 

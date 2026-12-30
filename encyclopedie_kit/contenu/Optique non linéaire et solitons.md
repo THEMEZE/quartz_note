@@ -1,9 +1,16 @@
-## Polarisation
-$P=\varepsilon_0(\chi^{(1)}E+\chi^{(2)}E^2+\chi^{(3)}E^3+\dots)$. $\chi^{(2)}$ (nul si centrosymétrie) : second harmonique. $\chi^{(3)}$ : effet Kerr, $n=n_0+n_2I$.
-## NLS (enveloppe lentement variable)
+## 1. Polarisation
+$P=\varepsilon_0(\chi^{(1)}E+\chi^{(2)}E^2+\chi^{(3)}E^3+\dots)$ (scalaire, instantanée).
+- $\chi^{(2)}$, nul si centrosymétrie : $\cos^2\omega t$ contient $2\omega$, second harmonique (efficace si accord de phase $k_{2\omega}=2k_\omega$).
+- $\chi^{(3)}$ : effet Kerr, $n=n_0+n_2I$.
+
+## 2. NLS (enveloppe lentement variable)
 $$i\partial_zA+\tfrac12\partial_t^2A+|A|^2A=0$$
 (forme adimensionnée, dispersion anomale).
-## Soliton
-$A=\mathrm{sech}(t)\,e^{iz/2}$ : dispersion et non-linéarité se compensent. *Vérification :* $\partial_t^2\mathrm{sech}=\mathrm{sech}-2\,\mathrm{sech}^3$.
-## Liens
+
+## 3. Soliton
+>[!tip]+ $A=\mathrm{sech}(t)\,e^{iz/2}$ est solution.
+>*Démonstration.* $i\partial_zA=-A/2$ ; $\partial_t^2\mathrm{sech}=\mathrm{sech}-2\,\mathrm{sech}^3$ ; la somme avec $|A|^2A$ est nulle. $\square$
+
+Dispersion et non-linéarité se compensent. La puissance $\int|A|^2dt$ se conserve.
+
 [[Fluides quantiques de lumière]] · [[Schémas numériques pour les EDO]]

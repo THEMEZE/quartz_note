@@ -1,10 +1,17 @@
-## Définition
+## 1. Définition
 Observables indépendantes de la métrique.
-## Chern–Simons (3D)
-$S=\frac{k}{4\pi}\int\mathrm{tr}\big(A\wedge dA+\tfrac23A\wedge A\wedge A\big)$ ; équations : $F=0$. $k\in\mathbb Z$ pour l'invariance par grandes transformations de jauge (groupe compact, normalisation adaptée).
-## Invariants
-Les boucles de Wilson donnent des invariants de nœuds (Witten : polynôme de Jones pour $SU(2)$, argument physique).
-## Atiyah
-Foncteur des cobordismes vers les espaces vectoriels.
-## Liens
-[[Cohomologie]] · [[Courbure]]
+
+## 2. Chern–Simons (3D)
+$S=\dfrac k{4\pi}\displaystyle\int\mathrm{tr}\big(A\wedge dA+\tfrac23A\wedge A\wedge A\big)$.
+>[!tip]+ Sur une variété fermée, les équations du mouvement sont $F=0$.
+>*Démonstration.* La cyclicité de la trace et une intégration par parties donnent $\delta S=\dfrac k{2\pi}\int\mathrm{tr}\big(\delta A\wedge(dA+A\wedge A)\big)$. $\square$
+
+$k\in\mathbb Z$ assure l'invariance par grandes transformations de jauge (groupe compact, normalisation adaptée ; admis).
+
+## 3. Invariants
+Les boucles de Wilson donnent des invariants de nœuds (Witten : polynôme de Jones pour $SU(2)$, argument de physicien).
+
+## 4. Atiyah
+Une TQFT est un foncteur monoïdal des cobordismes vers les espaces vectoriels.
+
+[[Cohomologie]] · [[Courbure]] · [[Connexion]]

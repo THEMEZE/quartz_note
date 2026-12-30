@@ -1,10 +1,17 @@
-## Champ libre scalaire
-$\hat\phi(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2\omega_p}}\big(a_pe^{ip\cdot x}+a_p^\dagger e^{-ip\cdot x}\big)$, $\omega_p=\sqrt{p^2+m^2}$.
-## Propagateur de Feynman ($-+++$)
-$\tilde D_F=\frac{-i}{p^2+m^2-i\epsilon}$.
-## Perturbation
-Dyson + Wick → diagrammes de Feynman ; la série est en général asymptotique.
-## Statut
+## 1. Champ libre scalaire
+$$\hat\phi(\vec x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2\omega_p}}\big(a_pe^{i\vec p\cdot\vec x}+a_p^\dagger e^{-i\vec p\cdot\vec x}\big),\quad\omega_p=\sqrt{p^2+m^2},$$
+avec $[a_p,a_q^\dagger]=(2\pi)^3\delta^3(p-q)$.
+
+## 2. Énergie et particules
+$H=\int\dfrac{d^3p}{(2\pi)^3}\,\omega_p\,a_p^\dagger a_p+E_0$, où $E_0$ (infini) est retiré par ordre normal tant que la gravité n'intervient pas. $a_p^\dagger|0\rangle$ est une particule d'impulsion $p$.
+
+## 3. Propagateur de Feynman ($-+++$)
+$\tilde D_F=\dfrac{-i}{p^2+m^2-i\epsilon}$.
+
+## 4. Perturbation
+Série de Dyson et théorème de Wick → diagrammes de Feynman. La série est en général **asymptotique**, pas convergente. Les boucles divergent : [[Renormalisation]].
+
+## 5. Statut
 Construction rigoureuse connue en basse dimension ; les théories réalistes en 4D sont traitées perturbativement ou sur réseau.
-## Liens
-[[Seconde quantification]] · [[Renormalisation]] · [[Intégrale de chemin]]
+
+[[Seconde quantification]] · [[Intégrale de chemin]]
