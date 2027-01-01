@@ -175,7 +175,7 @@ write('Rapport de cohérence.md', '\n'.join(rp) + '\n')
 
 # ---------- explorateur interactif ----------
 slug = lambda s: re.sub(r'[?#]', '', s.replace('&', '-and-').replace(' ', '-'))
-SH = dict(M='Maths', C='Méca. classique', O='Ondes & EM', T='Thermo & stat', Q='Quantique', R='Relativité', F='Champs', A='Avancée', K='Chimie', I='Info & IA')
+SH = dict(M='Maths', C='Méca. classique', O='Ondes & EM', T='Thermo & stat', Q='Quantique', R='Relativité', F='Champs', A='Avancée', K='Chimie', I='Info & IA', G='Agrég. physique', H='Agrég. chimie')
 data = dict(dom=[dict(k=k, n=v, s=SH.get(k, k)) for k, v in doms], niv=NIV,
             nodes=[dict(t=t, ty=n['ty'], d=n['d'], n=n['n'], p=n['p'], r=n['r'], s=n['s'], st=n['st'], u=slug(f'Encyclopédie/{n["dir"]}/{n["file"]}')) for t, n in ((t, nodes[t]) for t in order)],
             par=[dict(k=p['k'], n=p['n'], o=p['o'], s=p['s'], u=slug(f'Encyclopédie/Parcours/{p["fname"]}')) for p in paths])

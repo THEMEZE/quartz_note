@@ -13,6 +13,7 @@ sources: []
 paths:
   - "[[Parcours A]]"
   - "[[Parcours C]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -52,8 +53,11 @@ Suite : [[Physique des ondes]] · [[Vibrations moléculaires]]
 ## Pour continuer
 
 - [[Physique des ondes]]
+- [[Électrocinétique et systèmes bouclés]]
+- [[Phonons et capacités thermiques]]
 
 ## Parcours
 
 - [[Parcours A]] — Physique générale
 - [[Parcours C]] — De l'optique à l'optique quantique
+- [[Parcours N]] — Physique pour l'agrégation

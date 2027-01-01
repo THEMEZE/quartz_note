@@ -51,7 +51,7 @@ Quand $N$ croît, les niveaux forment une bande de largeur $4|\beta|$, comme la 
 
 ## Pour continuer
 
-- (fin de branche)
+- [[Orbitales et liaison chimique]]
 
 ## Parcours
 

@@ -16,6 +16,7 @@ sources:
 paths:
   - "[[Parcours A]]"
   - "[[Parcours C]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -65,6 +66,8 @@ Suite : [[Optique géométrique]] · [[Électromagnétisme]]
 - [[Optique ondulatoire]]
 - [[Électromagnétisme]]
 - [[Fondements de la mécanique quantique]]
+- [[Rayonnement dipolaire et propagation guidée]]
+- [[Milieux matériels, conducteurs et plasmas]]
 
 ## Notions liées
 
@@ -74,3 +77,4 @@ Suite : [[Optique géométrique]] · [[Électromagnétisme]]
 
 - [[Parcours A]] — Physique générale
 - [[Parcours C]] — De l'optique à l'optique quantique
+- [[Parcours N]] — Physique pour l'agrégation

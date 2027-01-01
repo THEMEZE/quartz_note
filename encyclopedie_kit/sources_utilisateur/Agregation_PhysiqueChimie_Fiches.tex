@@ -1,0 +1,197 @@
+\documentclass[7pt,a4paper,landscape]{extarticle}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans Condensed}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+\usepackage[margin=0.8cm,top=0.8cm,bottom=0.9cm]{geometry}
+\usepackage{amsmath,amssymb,multicol,enumitem,xcolor,mhchem}
+\definecolor{acc}{HTML}{1B6B5A}
+\setlength{\columnsep}{9pt}
+\setlength{\columnseprule}{0.2pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\setlist[itemize]{label=\textbullet,leftmargin=0.9em,nosep,itemsep=0.6pt,topsep=1pt,parsep=0pt}
+\pagestyle{empty}
+\newcommand{\R}{\mathbb{R}}\newcommand{\C}{\mathbb{C}}\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\Q}{\mathbb{Q}}\newcommand{\K}{\mathbb{K}}
+\newcommand{\F}{\mathbb{F}}\newcommand{\E}{\mathbb{E}}\renewcommand{\P}{\mathbb{P}}
+\DeclareMathOperator{\tr}{tr}\DeclareMathOperator{\rg}{rg}\DeclareMathOperator{\Id}{Id}
+\DeclareMathOperator{\Gal}{Gal}\DeclareMathOperator{\Var}{Var}\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\Ind}{Ind}\DeclareMathOperator{\sinc}{sinc}
+\newcommand{\dd}{\mathrm{d}}\newcommand{\vect}[1]{\overrightarrow{#1}}
+\newcommand{\fiche}[1]{\par\vspace{3pt}\noindent\colorbox{acc}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{white}\bfseries\footnotesize #1}}\par\vspace{1.5pt}}
+\newcommand{\sect}[1]{\par\vspace{4pt}\noindent{\color{acc}\rule{\linewidth}{1.2pt}}\par\noindent{\color{acc}\bfseries\small #1}\par\vspace{1pt}}
+\begin{document}
+\begin{center}{\color{acc}\bfseries\Large Agrégation de physique-chimie — Fiches de cours compactes}\\[1pt]{\footnotesize Rappels essentiels par chapitre : formules, lois, méthodes, ordres de grandeur}\end{center}
+\vspace{-4pt}
+\begin{multicols}{3}
+\sect{PHYSIQUE}
+\fiche{P1. Thermodynamique et physique statistique}
+\begin{itemize}
+\item \textbf{Principes} : $\dd U=\delta W+\delta Q$ ; $\dd S=\delta S_e+\delta S_c$, $\delta S_e=\delta Q/T_{ext}$, $\delta S_c\ge0$.
+\item \textbf{Potentiels} : $H=U+PV$, $F=U-TS$, $G=H-TS$ ; $\dd U=T\dd S-P\dd V$, $\dd F=-S\dd T-P\dd V$, $\dd G=-S\dd T+V\dd P$ ; relations de Maxwell. À $T,P$ imposés, $G$ décroît.
+\item \textbf{Gaz parfait} : $PV=nRT$, $C_P-C_V=nR$, $\gamma=C_P/C_V$ ; adiabatique réversible $PV^\gamma=$ cte.
+\item \textbf{Machines} : moteur $\eta\le1-T_f/T_c$ ; frigo $e\le\frac{T_f}{T_c-T_f}$ ; pompe à chaleur $\le\frac{T_c}{T_c-T_f}$.
+\item \textbf{Changement de phase} : Clapeyron $\frac{\dd P}{\dd T}=\frac{L}{T\Delta v}$ ; $\mu_i=(\partial G/\partial n_i)_{T,P}$ ; Gibbs-Duhem ; Van der Waals $(P+\frac{a}{v^2})(v-b)=RT$.
+\item \textbf{Canonique} : $p_i=e^{-\beta E_i}/Z$, $\beta=\frac1{k_BT}$ ; $F=-k_BT\ln Z$ ; $\langle E\rangle=-\partial_\beta\ln Z$ ; $S=k_B\ln\Omega$ (microcanonique). Équipartition : $\frac12k_BT$ par terme quadratique.
+\item \textbf{Corps noir} : $u(\nu)=\frac{8\pi h\nu^3}{c^3}\frac1{e^{h\nu/k_BT}-1}$ ; Stefan $\varphi=\sigma T^4$ ; Wien $\lambda_mT=2{,}898\cdot10^{-3}$ m\,K.
+\item \textbf{Quantique} : Bose $\frac1{e^{(\epsilon-\mu)/k_BT}-1}$, Fermi $\frac1{e^{(\epsilon-\mu)/k_BT}+1}$ ; $E_F=\frac{\hbar^2}{2m}(3\pi^2n)^{2/3}$ ; $C_V\propto T^3$ (Debye), Dulong-Petit $3R$.
+\item \textbf{Diffusion thermique} : $\vec j=-\lambda\nabla T$ ; $\rho c\,\partial_tT=\lambda\Delta T$ ; $\tau\sim L^2/D$, $D=\frac\lambda{\rho c}$ ; $R_{th}=\frac e{\lambda S}$ ; Newton $\varphi=h(T_s-T_f)$.
+\end{itemize}
+\fiche{P2. Mécanique}
+\begin{itemize}
+\item \textbf{Newton} : $m\vec a=\sum\vec F$ ; $\Delta E_c=W$ ; $\vec F=-\nabla E_p$ si conservative ; TMC $\frac{\dd\vec L_O}{\dd t}=\vect{OM}\wedge\vec F$.
+\item \textbf{Force centrale} : $\vec L$ conservé, loi des aires, $E_{p,eff}=\frac{L^2}{2mr^2}+E_p$ ; \textbf{Kepler} : $\frac{T^2}{a^3}=\frac{4\pi^2}{GM}$, $E=-\frac{GMm}{2a}$.
+\item \textbf{Non galiléen} : $\vec F_{ie}=-m\vec a_e$, $\vec F_{ic}=-2m\vec\Omega\wedge\vec v_r$ ; Foucault, marées.
+\item \textbf{Solide} : $J\dot\omega=\Gamma$ ; $E_c=\frac12J\omega^2$ ; Huygens $J=J_G+md^2$ ; roulement sans glissement $\vec v_I=\vec0$.
+\item \textbf{Lagrange} : $\frac{\dd}{\dd t}\frac{\partial L}{\partial\dot q}-\frac{\partial L}{\partial q}=0$, $L=T-V$ ; Hamilton $\dot q=\frac{\partial H}{\partial p}$, $\dot p=-\frac{\partial H}{\partial q}$ ; Noether.
+\item \textbf{Oscillateur amorti} : $\ddot x+\frac{\omega_0}Q\dot x+\omega_0^2x=0$ ; pseudo-périodique si $Q>\frac12$ ; résonance. Petits mouvements : $E_p''>0$ stable.
+\item Collisions, centre de masse, masse réduite $\mu=\frac{m_1m_2}{m_1+m_2}$ ; modes propres d'oscillateurs couplés.
+\end{itemize}
+\fiche{P3. Électromagnétisme}
+\begin{itemize}
+\item \textbf{Maxwell} : $\nabla\!\cdot\!\vec E=\frac\rho{\varepsilon_0}$, $\nabla\!\cdot\!\vec B=0$, $\nabla\!\times\!\vec E=-\partial_t\vec B$, $\nabla\!\times\!\vec B=\mu_0\vec j+\mu_0\varepsilon_0\partial_t\vec E$ ; $c=\frac1{\sqrt{\mu_0\varepsilon_0}}$.
+\item Potentiels $\vec E=-\nabla V-\partial_t\vec A$, $\vec B=\nabla\!\times\!\vec A$. Coulomb $\vec E=\frac q{4\pi\varepsilon_0r^2}\vec u_r$ ; Gauss ; Ampère.
+\item \textbf{Énergie} : $u=\frac{\varepsilon_0E^2}2+\frac{B^2}{2\mu_0}$ ; Poynting $\vec\Pi=\frac{\vec E\wedge\vec B}{\mu_0}$ ; $\partial_tu+\nabla\!\cdot\!\vec\Pi=-\vec j\!\cdot\!\vec E$.
+\item \textbf{Dipôle} : $V=\frac{\vec p\cdot\vec r}{4\pi\varepsilon_0r^3}$, énergie $-\vec p\cdot\vec E$ ; $\vec m=IS\vec n$.
+\item \textbf{Lorentz} : $q(\vec E+\vec v\wedge\vec B)$ ; cyclotron $\omega_c=\frac{qB}m$ ; Faraday $e=-\frac{\dd\Phi}{\dd t}$ ; $E=\frac12LI^2$.
+\item \textbf{Passage} : $\vec E_t$ continu, $E_{n2}-E_{n1}=\frac\sigma{\varepsilon_0}$ ; $B_n$ continu, $\vec B_{t2}-\vec B_{t1}=\mu_0\vec j_s\wedge\vec n$.
+\item \textbf{Ondes} : d'Alembert $\Delta\vec E=\frac1{c^2}\partial_t^2\vec E$ ; OPPH $k=\omega/c$, transverse, $\vec B=\frac{\vec k\wedge\vec E}\omega$ ; $Z_0=\mu_0c\approx377\,\Omega$ ; Fresnel normal $r=\frac{n_1-n_2}{n_1+n_2}$, $R=r^2$.
+\item \textbf{Milieux} : $\vec P=\varepsilon_0\chi\vec E$, $n=\sqrt{\varepsilon_r}$ ; conducteur $\vec j=\gamma\vec E$, peau $\delta=\sqrt{\frac2{\mu_0\gamma\omega}}$ ; plasma $\omega_p^2=\frac{ne^2}{m\varepsilon_0}$, $k^2=\frac{\omega^2-\omega_p^2}{c^2}$.
+\item \textbf{Rayonnement} dipolaire : $P=\frac{\mu_0\ddot p^2}{6\pi c}\propto\omega^4$ (Rayleigh), $\propto\sin^2\theta$. Ligne : $Z_c=\sqrt{L/C}$ ; guides, coupure.
+\end{itemize}
+\fiche{P4. Optique et ondes}
+\begin{itemize}
+\item \textbf{Snell} $n_1\sin i_1=n_2\sin i_2$ ; limite $\sin i_c=\frac{n_2}{n_1}$ ; lentille $\frac1{\overline{OA'}}-\frac1{\overline{OA}}=\frac1{f'}$ ; $\gamma=\frac{\overline{OA'}}{\overline{OA}}$. Fermat, chemin optique $\int n\,\dd s$, Malus.
+\item \textbf{Interférences} : $I=I_1+I_2+2\sqrt{I_1I_2}\cos\Delta\varphi$, $\Delta\varphi=\frac{2\pi\delta}\lambda$ ; Young $i=\frac{\lambda D}a$ ; contraste $\frac{I_{max}-I_{min}}{I_{max}+I_{min}}$ ; $L_c\approx\frac{\lambda^2}{\Delta\lambda}$.
+\item \textbf{Michelson} : lame d'air $\delta=2e\cos i$ ; coin d'air. \textbf{Fabry-Perot} : Airy $\frac{I_0}{1+m\sin^2(\Delta\varphi/2)}$, finesse. \textbf{Réseau} : $\sin\theta_p-\sin\theta_i=\frac{p\lambda}a$, $R=pN$.
+\item \textbf{Fraunhofer} : amplitude $\propto$ TF de la transmittance ; fente $I\propto\sinc^2(\frac{\pi a\sin\theta}\lambda)$, zéro à $\frac\lambda a$ ; Airy $1{,}22\frac\lambda D$ ; Babinet.
+\item \textbf{Polarisation} : Malus $I=I_0\cos^2\theta$ ; lames $\frac\lambda4,\frac\lambda2$ ; Brewster $\tan i_B=\frac{n_2}{n_1}$ ; biréfringence ; Jones.
+\item \textbf{Laser} : émission stimulée, inversion de population, cavité, seuil, coefficients d'Einstein. Fibre : $ON=\sqrt{n_c^2-n_g^2}$.
+\item \textbf{Ondes} : $\partial_t^2\psi=c^2\partial_x^2\psi$ ; $v_\varphi=\frac\omega k$, $v_g=\frac{\dd\omega}{\dd k}$ ; stationnaires ; acoustique $I=\frac{p^2}{2Z}$, $Z=\rho c$, $L=10\log\frac I{I_0}$ ; Doppler.
+\end{itemize}
+\fiche{P5. Fluides et transferts}
+\begin{itemize}
+\item $\frac{D\vec v}{Dt}=\partial_t\vec v+(\vec v\!\cdot\!\nabla)\vec v$ ; masse $\partial_t\rho+\nabla\!\cdot\!(\rho\vec v)=0$ ; incompressible $\nabla\!\cdot\!\vec v=0$.
+\item \textbf{Navier-Stokes} : $\rho\frac{D\vec v}{Dt}=-\nabla P+\eta\Delta\vec v+\rho\vec g$ ; Euler si $\eta=0$.
+\item \textbf{Bernoulli} (parfait, stationnaire, incompressible, ligne de courant) : $P+\frac12\rho v^2+\rho gz=$ cte ; Torricelli.
+\item \textbf{Reynolds} $Re=\frac{\rho UL}\eta$ ; Poiseuille $Q=\frac{\pi R^4\Delta P}{8\eta L}$ ; Stokes $F=6\pi\eta Rv$ ; couche limite $\delta\sim\frac L{\sqrt{Re}}$ ; traînée $\frac12C_x\rho SU^2$.
+\item \textbf{Statique} : $\nabla P=\rho\vec g$ ; Archimède. \textbf{Capillarité} : Laplace $\Delta P=\frac{2\gamma}R$ ; Jurin ; longueur capillaire $\sqrt{\gamma/\rho g}$.
+\item \textbf{Chaleur} : conduction, convection ($Nu$, $Pr$), rayonnement $\sigma T^4$ ; ailette ; $D=\frac\lambda{\rho c}$.
+\end{itemize}
+\fiche{P6. Électronique, signal, instrumentation}
+\begin{itemize}
+\item $\underline Z_C=\frac1{jC\omega}$, $\underline Z_L=jL\omega$ ; RC $\tau=RC$ ; RLC $\omega_0=\frac1{\sqrt{LC}}$, facteur $Q$.
+\item \textbf{ALI idéal} : $i^\pm=0$ ; linéaire si rétroaction sur $V_-$ et $V_+=V_-$ ; saturation $\pm V_{sat}$ ; comparateur, Schmitt. Inverseur $-\frac{R_2}{R_1}$, non-inverseur $1+\frac{R_2}{R_1}$, intégrateur ; $f_c=\frac{GBP}{G}$.
+\item \textbf{Filtres} : $G_{dB}=20\log|\underline H|$ ; passe-bas 1\textsuperscript{er} ordre $\frac1{1+j\omega/\omega_c}$ ($-20$ dB/déc.) ; 2\textsuperscript{e} ordre $\frac{H_0}{1+\frac{j\omega}{Q\omega_0}-\frac{\omega^2}{\omega_0^2}}$ ; bande à $-3$ dB.
+\item \textbf{Numérisation} : Shannon $f_e>2f_{max}$ ; repliement, filtre anti-repliement ; pas $q=\frac{V_{pp}}{2^N}$ ; FFT $\Delta f=\frac1{T_{acq}}$ ; fenêtrage.
+\item \textbf{Bruit} : Johnson $\langle v^2\rangle=4k_BTR\Delta f$ ; grenaille ; $1/f$ ; RSB ; moyennage en $\sqrt N$ ; détection synchrone.
+\item \textbf{Incertitudes} : type A $u=\frac s{\sqrt N}$ ; type B rectangulaire $\frac{r}{\sqrt3}$ ($r$ = résolution) ; $E_n=\frac{|x-x_{ref}|}{u(x-x_{ref})}<2$ compatible ; régression linéaire.
+\item \textbf{Boucles} : stabilité (Bode/Nyquist, marge de phase) ; oscillateurs de Wien, à relaxation ; modulations AM/FM, PLL.
+\end{itemize}
+\fiche{P7. Quantique, relativité, solide, astro}
+\begin{itemize}
+\item \textbf{Postulats} : $i\hbar\partial_t\psi=\hat H\psi$ ; $[\hat x,\hat p]=i\hbar$ ; $\Delta x\Delta p\ge\frac\hbar2$ ; probabilité $|\langle a|\psi\rangle|^2$ ; Ehrenfest.
+\item \textbf{Puits infini} $E_n=\frac{n^2\pi^2\hbar^2}{2mL^2}$ ; \textbf{tunnel} $T\sim e^{-2\kappa a}$, $\kappa=\frac{\sqrt{2m(V_0-E)}}\hbar$ ; \textbf{oscillateur} $E_n=\hbar\omega(n+\frac12)$, $a,a^\dagger$.
+\item \textbf{Moment cinétique} : $[J_x,J_y]=i\hbar J_z$ ; $J^2\to\hbar^2j(j+1)$ ; spin $\frac12$ : Pauli ; Larmor $\omega_L=-\gamma B$ ; Stern-Gerlach, RMN.
+\item \textbf{Hydrogène} : $E_n=-\frac{13{,}6\text{ eV}}{n^2}$ ; $a_0=\frac{4\pi\varepsilon_0\hbar^2}{me^2}=0{,}529$ \AA ; dégénérescence $n^2$ ; sélection $\Delta\ell=\pm1$ ; structure fine, Zeeman.
+\item \textbf{Perturbations} : $\delta E_n=\langle n|W|n\rangle$ ; dégénéré : diagonaliser $W$ ; Fermi $\Gamma=\frac{2\pi}\hbar|\langle f|W|i\rangle|^2\rho$ ; variationnel $E_0\le\langle H\rangle$ ; Rabi. Fermions/bosons, Pauli, Hund.
+\item \textbf{Relativité} : $\gamma=\frac1{\sqrt{1-v^2/c^2}}$ ; dilatation, contraction ; $E=\gamma mc^2$, $E^2=p^2c^2+m^2c^4$ ; Compton $\Delta\lambda=\frac h{mc}(1-\cos\theta)$.
+\item \textbf{Solide} : Drude $\sigma=\frac{ne^2\tau}m$ ; bandes de Bloch, gap ; SC dopés n/p ; jonction PN $I=I_s(e^{eV/k_BT}-1)$ ; phonons.
+\item \textbf{Astro} : $v=H_0d$ ; $L=4\pi R^2\sigma T^4$ ; équilibre hydrostatique ; fusion.
+\end{itemize}
+\sect{CHIMIE}
+\fiche{C1. Atomistique et liaison chimique}
+\begin{itemize}
+\item \textbf{Remplissage} : Pauli, Hund, Klechkowski ; $Z_{eff}$ (Slater) ; rayon, $E_i$, électronégativité (Pauling, Mulliken).
+\item \textbf{VSEPR} : AX$_2$ 180\textdegree, AX$_3$ 120\textdegree, AX$_4$ 109,5\textdegree, AX$_2$E coudée ; hybridation sp, sp$^2$, sp$^3$.
+\item \textbf{OM} (LCAO) : ordre de liaison $\frac12(n_{liant}-n_{antiliant})$ ; inversion $\sigma/\pi$ pour $Z<8$ ; HOMO/LUMO ; \ce{O2} paramagnétique ; interaction $\propto\frac{S^2}{\Delta E}$.
+\item \textbf{Liaisons faibles} : Keesom, Debye, London ; liaison hydrogène ; moment dipolaire ; solvants polaires/protiques.
+\item \textbf{Champ cristallin} : octaédrique $t_{2g}/e_g$, $\Delta_o$ ; haut/bas spin ; série spectrochimique ; Jahn-Teller. Symétrie ($C_{2v}$, $D_{3h}$, $O_h$) ; chiralité : pas d'axe impropre.
+\end{itemize}
+\fiche{C2. Thermochimie et équilibres}
+\begin{itemize}
+\item $\Delta_rG=\Delta_rG^\circ+RT\ln Q$ ; $\Delta_rG^\circ=-RT\ln K^\circ=\Delta_rH^\circ-T\Delta_rS^\circ$ ; Hess ; Kirchhoff.
+\item \textbf{Van't Hoff} : $\frac{\dd\ln K^\circ}{\dd T}=\frac{\Delta_rH^\circ}{RT^2}$ ; Le Chatelier ; variance $v=c+2-\varphi$ ; rupture d'équilibre.
+\item \textbf{Activités} : soluté $\frac c{c^\circ}$, gaz $\frac P{P^\circ}$, solide/solvant 1 ; $\mu_i=\mu_i^\circ+RT\ln a_i$ ; $I=\frac12\sum c_iz_i^2$ (Debye-Hückel).
+\item \textbf{Binaires} : liquide-vapeur (fuseau, azéotrope, distillation), solide-liquide (eutectique) ; Raoult, Henry ; cryométrie ; \textbf{Ellingham} $\Delta_rG^\circ(T)$, métallurgie.
+\end{itemize}
+\fiche{C3. Acide-base et complexation}
+\begin{itemize}
+\item $pK_a=-\log K_a$ ; $pH=pK_a+\log\frac{[A^-]}{[HA]}$ ; $pK_e=14$ (25\textdegree C).
+\item Acide faible $pH=\frac12(pK_a-\log c)$ ; base faible $7+\frac12(pK_a+\log c)$ ; ampholyte $\frac12(pK_{a1}+pK_{a2})$. Méthode de la réaction prépondérante.
+\item \textbf{Tampon} : $pK_a\pm1$ ; titrage : demi-équivalence $pH=pK_a$, saut de $pH$, indicateurs ($pK_{ind}\pm1$), conductimétrie.
+\item \textbf{Complexes} : $\beta_n$, $K_d$ ; EDTA, NET ; chélate ; HSAB (Pearson).
+\end{itemize}
+\fiche{C4. Précipitation, redox, dosages}
+\begin{itemize}
+\item $K_s$ ; \ce{AgCl} : $s=\sqrt{K_s}$ ; précipite si $Q>K_s$ ; ion commun ; $pH$ et hydroxydes amphotères ; la complexation augmente $s$. Mohr, Fajans.
+\item \textbf{Nernst} (25\textdegree C) : $E=E^\circ+\frac{0{,}059}n\log\frac{a_{ox}}{a_{red}}$ ; $\Delta_rG=-nFE$ ; $K^\circ=10^{n\Delta E^\circ/0{,}059}$. Dismutation, médiamutation.
+\item \textbf{Dosages redox} : \ce{MnO4-}/\ce{Mn^2+}, iodométrie (\ce{I2}/\ce{I-} + thiosulfate), Winkler.
+\item \textbf{Pile} : $E=E_+-E_-$ ; anode (oxydation, $-$), cathode (réduction, $+$) ; Kohlrausch $\sigma=\sum\lambda_ic_i$.
+\end{itemize}
+\fiche{C5. Électrochimie}
+\begin{itemize}
+\item \textbf{E-pH} : eau \ce{O2}/\ce{H2O} $E=1{,}23-0{,}06\,pH$ ; \ce{H+}/\ce{H2} $E=-0{,}06\,pH$ ; immunité, corrosion, passivation.
+\item \textbf{Courbes $i$-$E$} : surtension, Butler-Volmer ; $i_{lim}$ de diffusion (agitation) ; systèmes rapides/lents ; mur du solvant ; potentiel mixte $E_{corr}$.
+\item \textbf{Corrosion} : uniforme, différentielle (Evans), galvanique ; protection : anode sacrificielle, courant imposé, galvanisation, passivation.
+\item \textbf{Piles et accumulateurs} : Daniell, Leclanché, pile à combustible, Pb, Li-ion ($\approx3{,}7$ V) ; capacité $Q=It$ ; \textbf{Faraday} $m=\frac{MIt}{nF}$ ; électrolyse (eau, chlore-soude, Hall-Héroult).
+\end{itemize}
+\fiche{C6. Cinétique chimique}
+\begin{itemize}
+\item $v=\frac1{\nu_i}\frac{\dd[A_i]}{\dd t}=k[A]^\alpha[B]^\beta$. Ordre 0 : $[A]_0-kt$ ; ordre 1 : $[A]_0e^{-kt}$, $t_{1/2}=\frac{\ln2}k$ ; ordre 2 : $\frac1{[A]}=\frac1{[A]_0}+kt$. Dégénérescence de l'ordre.
+\item \textbf{Arrhenius} $k=Ae^{-E_a/RT}$ ; \textbf{Eyring} $k=\frac{k_BT}he^{-\Delta^\ddagger G/RT}$.
+\item \textbf{Mécanismes} : acte élémentaire (Van't Hoff) ; AEQS, étape cinétiquement déterminante, pré-équilibre rapide ; consécutives, parallèles ; chaînes radicalaires (initiation, propagation, terminaison).
+\item \textbf{Catalyse} : abaisse $E_a$, pas la thermodynamique ; Langmuir $\theta=\frac{KP}{1+KP}$ ; Michaelis-Menten $v=\frac{V_{max}[S]}{K_M+[S]}$ ; contrôle cinétique/thermodynamique.
+\end{itemize}
+\fiche{C7. Cristallographie et chimie du solide}
+\begin{itemize}
+\item \textbf{Populations} : CS 1, CC 2, CFC 4, HC 2. \textbf{Compacité} $\tau=\frac{N\frac43\pi r^3}{a^3}$ : CFC $\frac\pi{3\sqrt2}=0{,}74$, CC $\frac{\sqrt3\pi}8=0{,}68$, CS $\frac\pi6=0{,}52$. $\rho=\frac{NM}{\mathcal N_Aa^3}$. Contact CFC $4r=a\sqrt2$, CC $4r=a\sqrt3$.
+\item \textbf{Sites CFC} : 4 octaédriques ($r_O=0{,}414\,r$), 8 tétraédriques ($r_T=0{,}225\,r$). Alliages de substitution / insertion.
+\item \textbf{Ioniques} : NaCl, CsCl, ZnS blende, \ce{CaF2} ; rapport $r_+/r_-$ ; Born-Haber. Covalents (diamant, graphite), moléculaires, métalliques (bandes).
+\item \textbf{Bragg} : $2d\sin\theta=n\lambda$ ; extinctions CFC (indices de même parité). Semi-conducteurs, gap, dopage.
+\end{itemize}
+\fiche{C8. Chimie organique I : réactivité et stéréochimie}
+\begin{itemize}
+\item \textbf{Stéréochimie} : CIP (R/S), Z/E, énantiomères, diastéréoisomères, méso ; $[\alpha]$, $ee$ ; cyclohexane chaise, axial/équatorial.
+\item \textbf{Effets électroniques} : $\pm I$, $\pm M$ ; aromaticité (Hückel $4n+2$) ; nucléophilie/électrophilie.
+\item \textbf{SN2} : $v=k[RX][Nu]$, inversion de Walden, aprotique, primaire. \textbf{SN1} : $v=k[RX]$, carbocation, racémisation, tertiaire, protique. Groupes partants : I$>$Br$>$Cl, tosylate.
+\item \textbf{E2} : anti-périplanaire, Zaïtsev (Hofmann si base encombrée) ; E1 ; compétition SN/E (température, base).
+\item \textbf{Alcènes} : HX (Markovnikov), époxydation (mCPBA), hydroboration (anti-Markovnikov, syn), OsO$_4$ (syn), ozonolyse, hydrogénation (syn).
+\end{itemize}
+\fiche{C9. Organique II : carbonyles et énolates}
+\begin{itemize}
+\item \textbf{Additions} sur C=O : hydrate, acétal (protection), imine, cyanhydrine ; \ce{NaBH4} (aldéhyde, cétone), \ce{LiAlH4} (esters, acides, amides), DIBAL (ester$\to$aldéhyde) ; Wittig ; Baeyer-Villiger.
+\item \textbf{Dérivés d'acides} : chlorure $>$ anhydride $>$ ester $>$ amide (addition-élimination) ; Fischer (équilibre, Dean-Stark) ; saponification ; DCC/EDC.
+\item \textbf{Énolates} : $pK_a$ $\approx$ 19-20 (cétone), 25 (ester), 9-11 ($\beta$-dicétone) ; LDA ($-78$\textdegree C, cinétique) vs NaOEt (thermodynamique).
+\item \textbf{Réactions} : alkylation, aldolisation/crotonisation, Claisen, Dieckmann, Knoevenagel, Michael (1,4), Robinson, Mannich ; malonique, acétylacétique ; décarboxylation des $\beta$-cétoacides.
+\item \textbf{$\alpha,\beta$-insaturés} : RLi, RMgX $\to$ 1,2 ; cuprates $\to$ 1,4.
+\end{itemize}
+\fiche{C10. Organique III : organométalliques, aromatiques, synthèse}
+\begin{itemize}
+\item \textbf{RMgX} (éther anhydre) : aldéhyde $\to$ alcool II, cétone $\to$ III, ester (2 éq.) $\to$ III, \ce{CO2} $\to$ acide, époxyde ; base forte (incompatible avec OH, NH, \ce{CO2H}) ; cuprates.
+\item \textbf{Couplages Pd} : Suzuki, Heck, Sonogashira, Stille, Negishi ; cycle : addition oxydante, transmétallation, élimination réductrice. Métathèse (Grubbs).
+\item \textbf{SEAr} : nitration, halogénation, sulfonation, Friedel-Crafts (alkylation avec transpositions, acylation) ; donneurs $o/p$, attracteurs méta, halogènes $o/p$ désactivants ; SNAr (Meisenheimer) ; Sandmeyer.
+\item \textbf{Protection} : alcool (TBS, THP, Bn), amine (Boc, Cbz, Fmoc), carbonyle (acétal) ; orthogonalité.
+\item \textbf{Diels-Alder} : diène s-cis + diénophile, endo, stéréospécifique, HOMO/LUMO ; Woodward-Hoffmann.
+\item \textbf{Chimie verte} : économie d'atomes $=\frac{M_{prod}}{\sum M_{react}}$ ; facteur E ; 12 principes. Rétrosynthèse : déconnexions, synthons.
+\end{itemize}
+\fiche{C11. Spectroscopies et analyse}
+\begin{itemize}
+\item \textbf{IR} (cm$^{-1}$) : O-H 3200-3600 large ; N-H 3300-3500 ; C-H 2850-3100 ; C$\equiv$N 2200-2260 ; C=O 1650-1800 (cétone 1715, ester 1735, amide 1650, chlorure 1800) ; C=C 1620-1680. $\bar\nu=\frac1{2\pi c}\sqrt{\frac k\mu}$.
+\item \textbf{RMN $^1$H} ($\delta$ ppm) : alkyle 0,9-1,7 ; $\alpha$ C=O 2-2,7 ; CH-O 3,3-4,5 ; vinyle 4,5-6,5 ; aromatique 6,5-8,5 ; aldéhyde 9-10 ; acide 10-13 ; règle $n+1$ ; $J$ trans 12-18 Hz, cis 6-12 Hz ; OH échangeable (D$_2$O).
+\item \textbf{RMN $^{13}$C} : C=O 160-220 ; Ar 110-160 ; alcène 100-150 ; C-O 50-90 ; alkyle 0-50. 2D : COSY, HSQC, HMBC. $\nu=\frac{\gamma B_0}{2\pi}$.
+\item \textbf{UV-vis} : Beer-Lambert $A=\varepsilon\ell c$ ; $\pi\to\pi^*$, $n\to\pi^*$ ; conjugaison $\Rightarrow\lambda_{max}\uparrow$ ; d-d.
+\item \textbf{Masse} : $M^{+\bullet}$, isotopes (Cl 3:1, Br 1:1), règle de l'azote, fragmentation ; DBE $=\frac{2C+2+N-H-X}2$.
+\item \textbf{Chromatographie} : CCM ($R_f$), CPG, HPLC ; étalonnage, incertitudes.
+\end{itemize}
+\fiche{C12. Coordination et chimie inorganique}
+\begin{itemize}
+\item \textbf{Complexes} : $N_c=4$ (tétraédrique, plan carré), 6 (octaédrique) ; règle des 18 e$^-$ ; ligands ($\pi$-accepteurs CO, phosphines) ; isomérie cis/trans, fac/mer, $\Delta/\Lambda$ ; CFSE ; $\mu=\sqrt{n(n+2)}\,\mu_B$ ; labile vs inerte.
+\item \textbf{Étapes organométalliques} : addition oxydante, insertion migratoire, $\beta$-H élimination, élimination réductrice.
+\item \textbf{Procédés} : Haber-Bosch (\ce{N2 + 3H2 <=> 2NH3}, Fe, 400-500\textdegree C, 200 bar), Ostwald, Solvay, contact (\ce{H2SO4}), chlore-soude, Hall-Héroult, haut-fourneau.
+\item \textbf{Éléments} : alcalins, halogènes (oxydants), chalcogènes, pnictogènes, Si, métaux d (Fe, Cu, Mn, Cr) ; acidité des cations $[M(H_2O)_6]^{n+}$.
+\item \textbf{Polymères} : polycondensation/polyaddition, Carothers, $\overline{M_n}$, indice de polydispersité.
+\end{itemize}
+\end{multicols}
+\end{document}

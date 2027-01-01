@@ -56,6 +56,7 @@ L'entropie de Gibbs de la densité exacte est **constante** sous la dynamique ha
 
 - [[Physique statistique classique]]
 - [[Thermodynamique de l'information]]
+- [[Thermodynamique chimique et équilibres]]
 
 ## Notions liées
 

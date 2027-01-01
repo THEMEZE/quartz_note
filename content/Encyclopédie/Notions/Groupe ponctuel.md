@@ -56,6 +56,8 @@ Une intégrale $\int f$ sur la molécule est nulle si $f$ ne contient pas la rep
 
 - [[Vibrations moléculaires]]
 - [[Orbitales moléculaires (Hückel)]]
+- [[Cristallographie et diffraction]]
+- [[Stéréochimie]]
 
 ## Parcours
 

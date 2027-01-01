@@ -14,6 +14,7 @@ sources: []
 paths:
   - "[[Parcours A]]"
   - "[[Parcours D]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -52,8 +53,10 @@ Aux grands $N$, hors transitions de phase et interactions à longue portée.
 
 - [[Transitions de phase]]
 - [[Statistique quantique]]
+- [[Magnétisme de la matière]]
 
 ## Parcours
 
 - [[Parcours A]] — Physique générale
 - [[Parcours D]] — De la thermodynamique aux gaz quantiques
+- [[Parcours N]] — Physique pour l'agrégation

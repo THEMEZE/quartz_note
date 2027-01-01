@@ -16,6 +16,7 @@ sources: []
 paths:
   - "[[Parcours A]]"
   - "[[Parcours C]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -55,6 +56,8 @@ Suite : [[Électrodynamique relativiste]] · [[Physique des ondes]]
 - [[Optique quantique]]
 - [[Électrodynamique relativiste]]
 - [[Champs classiques]]
+- [[Rayonnement dipolaire et propagation guidée]]
+- [[Milieux matériels, conducteurs et plasmas]]
 
 ## Notions liées
 
@@ -65,3 +68,4 @@ Suite : [[Électrodynamique relativiste]] · [[Physique des ondes]]
 
 - [[Parcours A]] — Physique générale
 - [[Parcours C]] — De l'optique à l'optique quantique
+- [[Parcours N]] — Physique pour l'agrégation

@@ -16,6 +16,7 @@ sources:
 paths:
   - "[[Parcours G]]"
   - "[[Parcours H]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -68,3 +69,4 @@ Pour la gravitation, $\mu/k=1/G(m_1+m_2)$ : la « constante » dépend un peu de
 
 - [[Parcours G]] — Le fil de Noether
 - [[Parcours H]] — Déjà rédigé : Mécanique du Solide I → VIII
+- [[Parcours N]] — Physique pour l'agrégation

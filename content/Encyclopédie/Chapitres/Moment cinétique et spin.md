@@ -11,7 +11,8 @@ prerequisites:
   - "[[Algèbre de Lie]]"
 related: []
 sources: []
-paths: []
+paths:
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -57,4 +58,9 @@ Modèle : $H=L^2/2I$, $E_J=\dfrac{\hbar^2}{2I}J(J+1)$, dégénérescence $2J+1$.
 
 ## Pour continuer
 
-- (fin de branche)
+- [[Atome d'hydrogène, structure fine et effet Zeeman]]
+- [[Systèmes à deux niveaux et résonance]]
+
+## Parcours
+
+- [[Parcours N]] — Physique pour l'agrégation

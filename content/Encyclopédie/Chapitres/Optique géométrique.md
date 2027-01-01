@@ -13,6 +13,7 @@ sources:
   - "[[Physique/IPSA/ipsa-tp/index|index]]"
 paths:
   - "[[Parcours C]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -61,3 +62,4 @@ Suite : [[Optique ondulatoire]]
 ## Parcours
 
 - [[Parcours C]] — De l'optique à l'optique quantique
+- [[Parcours N]] — Physique pour l'agrégation

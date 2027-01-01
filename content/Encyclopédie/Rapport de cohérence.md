@@ -5,8 +5,8 @@ generated: true
 
 # Rapport de cohérence
 
-131 nœuds (66 chapitres, 65 notions), 212 arêtes de prérequis, 13 parcours.
-Déjà couverts (partiel) : 131 · à rédiger : 0.
+168 nœuds (72 chapitres, 96 notions), 267 arêtes de prérequis, 15 parcours.
+Déjà couverts (partiel) : 168 · à rédiger : 0.
 
 ## Avertissements
 

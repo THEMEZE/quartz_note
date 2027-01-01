@@ -13,6 +13,7 @@ related: []
 sources: []
 paths:
   - "[[Parcours D]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -47,8 +48,10 @@ $\mu=0$ : $u(\nu)=\dfrac{8\pi h\nu^3}{c^3}\dfrac1{e^{h\nu/k_BT}-1}$ (Planck).
 
 ## Pour continuer
 
-- (fin de branche)
+- [[Phonons et capacités thermiques]]
+- [[Électrons dans les solides]]
 
 ## Parcours
 
 - [[Parcours D]] — De la thermodynamique aux gaz quantiques
+- [[Parcours N]] — Physique pour l'agrégation

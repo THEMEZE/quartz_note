@@ -1,0 +1,123 @@
+\documentclass[9.5pt,a4paper]{extarticle}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+\usepackage[margin=1.7cm,top=1.5cm,bottom=1.7cm]{geometry}
+\usepackage{amsmath,amssymb,xcolor,booktabs,enumitem,titlesec,mhchem,array,longtable}
+\definecolor{acc}{HTML}{B35A1F}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\titleformat{\section}{\color{acc}\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+\titleformat{\subsection}{\bfseries\normalsize}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\pagestyle{plain}
+\newcommand{\R}{\mathbb{R}}\newcommand{\C}{\mathbb{C}}\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\Q}{\mathbb{Q}}\newcommand{\K}{\mathbb{K}}
+\DeclareMathOperator{\tr}{tr}\DeclareMathOperator{\rg}{rg}\DeclareMathOperator{\Id}{Id}
+\DeclareMathOperator{\Vect}{Vect}\DeclareMathOperator{\Sp}{Sp}\DeclareMathOperator{\com}{com}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\corr}{\par\smallskip\noindent{\color{acc}\bfseries Correction.}\ }
+\newcommand{\enonce}{\textbf{Énoncé.}\ }
+\newcommand{\exo}[2]{\subsection*{Exercice #1 — #2}}
+\newcommand{\fiche}[1]{\subsection*{\color{acc}#1}}
+\begin{document}
+\begin{center}{\color{acc}\bfseries\LARGE Agrégation de physique-chimie : roadmap physique orientée oral}\\[2pt]{\small\color{gray}Leçons, montages, entretien · 16 semaines du 26 octobre 2026 au 14 février 2027}\end{center}
+\vspace{2pt}
+\section{1. Point de départ et objectif}
+Vous passez les écrits à chaque session, mais les oraux bloquent. Cette feuille de route remplace donc la partie « physique » du plan général : on ne retravaille plus le cours en profondeur, on prépare des \textbf{leçons, des montages et l'entretien}, avec un peu d'apprentissage ciblé.
+\begin{itemize}
+\item \textbf{Hypothèse de travail} : vous avez le niveau scientifique, mais l'oral est une épreuve de pédagogie, de gestion du temps, de manipulation et de réactivité face aux questions. On s'entraîne comme pour un sport : régulièrement, en conditions réelles, avec retour critique.
+\item \textbf{Volume} : environ 8 h par semaine pour la physique ; à ajuster selon vos autres matières.
+\item \textbf{Avant de commencer} : récupérez vos \textbf{notes par épreuve} et, si possible, les \textbf{commentaires du jury} des sessions précédentes (rapport individuel, souvent demandé). Dites-moi lesquelles ont été faibles (leçon de physique, leçon de chimie, montage, entretien) : on pondérera le planning.
+\item \textbf{Format officiel} : vérifiez dans l'arrêté et le dernier rapport du jury les durées de préparation, d'exposé et d'entretien, ainsi que la liste des titres de leçons et de montages de la session. Je donne ci-dessous des durées de travail (exposé de 40 minutes) à ajuster.
+\end{itemize}
+
+\section{2. Causes fréquentes d'échec à l'oral (à tester sur vous)}
+\begin{center}\small
+\begin{tabular}{@{}p{5cm}p{11cm}@{}}
+\toprule\textbf{Symptôme} & \textbf{Action corrective dans ce plan}\\\midrule
+Exposé trop long ou trop court, conclusion bâclée & Chronométrer chaque oral blanc ; viser 38-40 min ; conclusion écrite à l'avance.\\
+Niveau mal choisi, trop formel ou trop vague & Fixer niveau et prérequis dès l'introduction ; relire les programmes lycée et CPGE.\\
+Expériences uniquement illustratives ou ratées & Une manip qualitative + une quantitative par leçon, testée au moins 2 fois en laboratoire.\\
+Exploitation des mesures sans incertitudes & Systématiser type A/B, régression, $E_n$ ; écrire les incertitudes sur le transparent.\\
+Fragilité sur les bases pendant l'entretien & Fiche de 10 questions-pièges par leçon ; réponses courtes et structurées.\\
+Réactions défensives aux questions & S'entraîner à dire « je ne sais pas, mais je peux raisonner ainsi » et à reformuler.\\
+Tableau désorganisé, peu lisible & Plan du tableau figé dans la fiche ; écrire gros ; garder le plan visible.\\
+Épreuve « agir en fonctionnaire » négligée & Quatre séances dédiées (S4, S8, S12, S16).\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{3. La séance type pour chaque thème (≈ 8 h)}
+\begin{center}\small
+\begin{tabular}{@{}p{1.8cm}p{1.8cm}p{12.5cm}@{}}
+\toprule\textbf{Bloc} & \textbf{Durée} & \textbf{Contenu}\\\midrule
+Construire & 2 h & Plan de la leçon (3 parties), niveau, prérequis, schéma du tableau, 2 exercices d'application. Sources : un manuel de CPGE, un manuel de L2, un article de BUP.\\
+Manipuler & 3 h & En laboratoire (ou vidéo et simulation en secours) : monter la manip qualitative et la quantitative, mesurer, calculer les incertitudes, noter les pièges.\\
+Questions & 1 h & Rédiger 10 questions-pièges et leurs réponses ; une fiche mémo d'une page (formules, ordres de grandeur, valeurs).\\
+Oral blanc & 2 h & Exposé filmé de 40 minutes, puis 20 minutes de questions par un ami ou un collègue ; auto-évaluation avec la grille de la section 6.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{4. Planning sur 16 semaines}
+\footnotesize
+\begin{longtable}{@{}p{1.3cm}p{2.3cm}p{3.9cm}p{3.9cm}p{3.9cm}@{}}
+\toprule\textbf{Sem.} & \textbf{Thème} & \textbf{Leçon à construire} & \textbf{Montage associé} & \textbf{À apprendre, livrable}\\\midrule\endhead
+S1 26/10 & Thermodynamique & Principes de la thermodynamique ; machines thermiques & Calorimétrie, changements d'état & Valeurs numériques, bilans (dossier fourni)\\\midrule
+S2 02/11 & Mécanique du point & Mouvement dans un champ central ; référentiels non galiléens & Mesure de $g$, pendules, chute & Kepler, forces d'inertie\\\midrule
+S3 09/11 & Oscillateurs & Oscillateurs, résonance, portraits de phase & Oscillateurs mécaniques et électriques & $Q$, régimes, énergie\\\midrule
+S4 16/11 & Ondes & Propagation, dispersion, ondes stationnaires & Corde, ultrasons, cuve à ondes & $v_\varphi$, $v_g$, Doppler ; « agir en fonctionnaire » (1)\\\midrule
+S5 23/11 & Induction & Induction électromagnétique, applications & Induction, transformateur, courants de Foucault & Faraday, Lenz, énergie\\\midrule
+S6 30/11 & Ondes EM & Ondes électromagnétiques, polarisation & Ondes centimétriques, polarisation & Maxwell, Fresnel\\\midrule
+S7 07/12 & Optique géométrique & Instruments d'optique, aberrations & Focométrie, lunette, microscope & Formation d'image, grossissement\\\midrule
+S8 14/12 & Interférences & Interférences, cohérence & Young, Michelson & Contraste, cohérence ; « agir en fonctionnaire » (2)\\\midrule
+S9 21/12 & Diffraction & Diffraction, réseaux, spectroscopie & Spectrométrie à réseau, diffraction & Résolution, dispersion\\\midrule
+S10 28/12 & Électronique (allégé) & Amplificateur opérationnel, filtrage & Filtres, ALI, oscillateurs & Bode, GBP\\\midrule
+S11 04/01 & Signal & Numérisation, analyse spectrale, bruit & Échantillonnage, FFT, bruit & Shannon, résolution spectrale\\\midrule
+S12 11/01 & Physique moderne & Effet photoélectrique, laser, interaction lumière-matière & Effet photoélectrique, laser & Quantification ; « agir en fonctionnaire » (3)\\\midrule
+S13 18/01 & Matière condensée & Semi-conducteurs, jonction PN, conduction & Diode, photovoltaïque, effet Hall & Bandes, dopage\\\midrule
+S14 25/01 & Fluides & Écoulements, viscosité, Reynolds & Viscosité, Stokes, Poiseuille & Nombres sans dimension\\\midrule
+S15 01/02 & Tirages réels & Deux leçons tirées au sort en conditions réelles de préparation & Un montage en conditions réelles & Oral blanc devant un jury d'amis\\\midrule
+S16 08/02 & Jury blanc & Leçon, montage, entretien, « agir en fonctionnaire » & --- & Bilan et plan des semaines suivantes\\\bottomrule
+\end{longtable}
+\normalsize
+\textbf{Après S16} : couvrir les titres restants de la liste officielle (rayonnement thermique et transferts, mécanique du solide, magnétostatique, mécanique quantique, physique statistique) avec le même rythme, en commençant par ceux qui tombent le plus souvent d'après le rapport du jury.
+
+\section{5. Règles d'or pour le jour de l'oral}
+\begin{itemize}
+\item \textbf{Introduction (3 min)} : contexte, niveau, prérequis, annonce du plan. \textbf{Plan} : trois parties, une manip par partie au maximum.
+\item \textbf{Chronométrage} : 5 min de marge ; si vous êtes en retard, sauter une démonstration, pas la conclusion. Noter les horaires cibles en haut du tableau.
+\item \textbf{Tableau} : un tiers pour le plan et les définitions, un tiers pour les calculs, un tiers pour les résultats. Écrire gros.
+\item \textbf{Expériences} : annoncer l'objectif, le protocole, la mesure, les incertitudes ; comparer au résultat de référence ; discuter les sources d'écart.
+\item \textbf{Entretien} : écouter la question jusqu'au bout, reformuler, raisonner à voix haute ; si le jury indique une erreur, la corriger calmement sans se défendre.
+\item \textbf{Ressources à emporter} : fiche mémo de chaque leçon (une page), valeurs numériques, liste des manips testées, références (Quaranta, Duffait, Sextant pour l'optique, BUP, Perez).
+\end{itemize}
+
+\section{6. Grille d'auto-évaluation d'un oral blanc (0 à 4)}
+\begin{center}\small
+\begin{tabular}{@{}p{8cm}p{1.4cm}p{6.2cm}@{}}
+\toprule\textbf{Critère} & \textbf{Note} & \textbf{Commentaire}\\\midrule
+Respect du temps et de la structure & & \\
+Niveau et pédagogie (clarté, exemples) & & \\
+Rigueur scientifique (définitions, démonstrations) & & \\
+Expérience qualitative réussie et commentée & & \\
+Mesure quantitative avec incertitudes & & \\
+Qualité du tableau et des schémas & & \\
+Réponses aux questions (justesse, réactivité) & & \\
+Conclusion et ouverture & & \\
+\bottomrule
+\end{tabular}
+\end{center}
+Objectif : 3 ou plus à chaque critère à partir de S12.
+
+\section{7. Ouvrages et ressources}
+\begin{itemize}
+\item \textbf{Cours} : Perez (physique de CPGE), Dunod \textit{Tout-en-un} ; Diu pour la physique statistique ; Hecht pour l'optique.
+\item \textbf{Expérimental} : Quaranta \textit{Dictionnaire de physique expérimentale}, Duffait \textit{Expériences de physique}, Sextant \textit{Optique expérimentale}, Bulletin de l'Union des Physiciens (BUP).
+\item \textbf{Officiel} : rapports du jury, liste des leçons et montages de la session, programme de l'agrégation.
+\end{itemize}
+\end{document}

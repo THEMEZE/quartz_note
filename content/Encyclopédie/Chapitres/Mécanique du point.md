@@ -18,6 +18,7 @@ paths:
   - "[[Parcours A]]"
   - "[[Parcours B]]"
   - "[[Parcours H]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -78,3 +79,4 @@ $m\dot v=mg-\gamma v$, $v(0)=0$ : $v(t)=\dfrac{mg}{\gamma}\big(1-e^{-\gamma t/m}
 - [[Parcours A]] — Physique générale
 - [[Parcours B]] — De la mécanique classique à la théorie des champs
 - [[Parcours H]] — Déjà rédigé : Mécanique du Solide I → VIII
+- [[Parcours N]] — Physique pour l'agrégation

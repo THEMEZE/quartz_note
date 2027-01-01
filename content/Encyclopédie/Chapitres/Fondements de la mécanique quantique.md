@@ -15,6 +15,7 @@ paths:
   - "[[Parcours A]]"
   - "[[Parcours C]]"
   - "[[Parcours D]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -59,9 +60,11 @@ Suite : [[Espace de Hilbert]] · [[Physique des ondes]]
 ## Pour continuer
 
 - [[Formalisme quantique]]
+- [[Potentiels carrés, effet tunnel et WKB]]
 
 ## Parcours
 
 - [[Parcours A]] — Physique générale
 - [[Parcours C]] — De l'optique à l'optique quantique
 - [[Parcours D]] — De la thermodynamique aux gaz quantiques
+- [[Parcours N]] — Physique pour l'agrégation

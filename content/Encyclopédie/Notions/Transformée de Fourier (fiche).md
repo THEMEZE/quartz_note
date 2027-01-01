@@ -74,6 +74,8 @@ Ensuite $\mathcal F^2f(x)=f(-x)$, donc $\mathcal F^4=I$ : le spectre est dans $\
 - [[Distributions tempérées]]
 - [[Spectroscopie infrarouge FTIR]]
 - [[Transformée de Fourier discrète et FFT]]
+- [[Optique de Fourier et cohérence]]
+- [[Cristallographie et diffraction]]
 
 ## Parcours
 

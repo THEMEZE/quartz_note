@@ -19,6 +19,7 @@ paths:
   - "[[Parcours B]]"
   - "[[Parcours G]]"
   - "[[Parcours H]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -100,3 +101,4 @@ Une coordonnée **cyclique** ($\partial L/\partial q^\alpha=0$) donne $\dot p_\a
 - [[Parcours B]] — De la mécanique classique à la théorie des champs
 - [[Parcours G]] — Le fil de Noether
 - [[Parcours H]] — Déjà rédigé : Mécanique du Solide I → VIII
+- [[Parcours N]] — Physique pour l'agrégation

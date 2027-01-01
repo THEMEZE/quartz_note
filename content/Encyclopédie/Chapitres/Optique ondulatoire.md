@@ -13,6 +13,7 @@ related: []
 sources: []
 paths:
   - "[[Parcours C]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -54,7 +55,9 @@ Suite : [[Optique électromagnétique]] · [[Spectroscopie infrarouge FTIR]]
 ## Pour continuer
 
 - [[Optique électromagnétique]]
+- [[Optique de Fourier et cohérence]]
 
 ## Parcours
 
 - [[Parcours C]] — De l'optique à l'optique quantique
+- [[Parcours N]] — Physique pour l'agrégation

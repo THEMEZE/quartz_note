@@ -58,7 +58,7 @@ La régularité globale en 3D est un problème du millénaire. **Statut au 30 d�
 
 ## Pour continuer
 
-- (fin de branche)
+- [[Fluides, viscosité et capillarité]]
 
 ## Notions liées
 

@@ -54,7 +54,8 @@ Pour $A\rightleftharpoons B$ : $\dot a=-k_+a+k_-b$, d'où à l'équilibre $b/a=k
 
 ## Pour continuer
 
-- (fin de branche)
+- [[Cinétique électrochimique et corrosion]]
+- [[Cinétique homogène et catalyse]]
 
 ## Parcours
 

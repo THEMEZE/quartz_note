@@ -15,6 +15,7 @@ sources:
   - "[[Physique/Mécanique du Solide/VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace, symétrie $SO(n+1)$, version quantique, précession de Mercure, exercices corrigés|VI - Problème de Kepler, vecteur de Runge–Lenz–Laplace,]]"
 paths:
   - "[[Parcours H]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -63,3 +64,4 @@ Dans $R'$ : $m\vec a_{R'}=\vec F-m\vec a_e-2m\vec\omega\times\vec v_{R'}$. La fo
 ## Parcours
 
 - [[Parcours H]] — Déjà rédigé : Mécanique du Solide I → VIII
+- [[Parcours N]] — Physique pour l'agrégation

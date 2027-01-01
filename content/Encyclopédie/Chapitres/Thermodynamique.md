@@ -18,6 +18,7 @@ sources:
 paths:
   - "[[Parcours A]]"
   - "[[Parcours D]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -71,6 +72,9 @@ Suite : [[Entropie]]
 ## Pour continuer
 
 - [[Entropie]]
+- [[Calorimétrie et principes de la thermodynamique]]
+- [[Gaz réels, machines et bilans thermiques]]
+- [[Thermodynamique chimique et équilibres]]
 
 ## Notions liées
 
@@ -80,3 +84,4 @@ Suite : [[Entropie]]
 
 - [[Parcours A]] — Physique générale
 - [[Parcours D]] — De la thermodynamique aux gaz quantiques
+- [[Parcours N]] — Physique pour l'agrégation

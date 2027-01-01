@@ -1,0 +1,232 @@
+\documentclass[9.5pt,a4paper]{extarticle}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+\usepackage[margin=1.7cm,top=1.5cm,bottom=1.7cm]{geometry}
+\usepackage{amsmath,amssymb,xcolor,booktabs,enumitem,titlesec,mhchem,array}
+\definecolor{acc}{HTML}{1B6B5A}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\titleformat{\section}{\color{acc}\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+\titleformat{\subsection}{\bfseries\normalsize}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\pagestyle{plain}
+\newcommand{\R}{\mathbb{R}}\newcommand{\C}{\mathbb{C}}\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\Q}{\mathbb{Q}}\newcommand{\K}{\mathbb{K}}
+\DeclareMathOperator{\tr}{tr}\DeclareMathOperator{\rg}{rg}\DeclareMathOperator{\Id}{Id}
+\DeclareMathOperator{\Vect}{Vect}\DeclareMathOperator{\Sp}{Sp}\DeclareMathOperator{\com}{com}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\corr}{\par\smallskip\noindent{\color{acc}\bfseries Correction.}\ }
+\newcommand{\enonce}{\textbf{Énoncé.}\ }
+\newcommand{\exo}[2]{\subsection*{Exercice #1 — #2}}
+\newcommand{\fiche}[1]{\subsection*{\color{acc}#1}}
+\begin{document}
+\begin{center}{\color{acc}\bfseries\LARGE Semaine 1 — Atomistique et liaison chimique}\\[2pt]{\small\color{gray}Agrégation de physique-chimie · Travail corrigé et livrable détaillé · Semaine du 26 octobre 2026}\end{center}
+\vspace{2pt}
+\section{1. Planning de la semaine (≈ 8 h)}
+\begin{center}\small
+\begin{tabular}{@{}p{1.6cm}p{1.6cm}p{13.2cm}@{}}
+\toprule\textbf{Jour} & \textbf{Durée} & \textbf{Contenu}\\\midrule
+Lundi & 2 h & Fiches 1 à 3 (atome, polyélectronique, périodicité). Exercices 1 à 4.\\
+Mardi & 2 h & Fiche 4 (Lewis, VSEPR). Exercices 5 à 7.\\
+Jeudi & 2 h & Fiches 5 et 6 (OM, polyatomiques, liaisons faibles). Exercices 8 à 10.\\
+Samedi & 2 h & Exercices 11 et 12. Livrable : leçon type (section 4), à présenter en 40 minutes.\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Constantes utiles} : $E_n=-13{,}6\,Z^2/n^2$ eV ; $hc=1239{,}84$ eV\,nm ; $1$ D $=3{,}336\cdot10^{-30}$ C\,m ; $e=1{,}602\cdot10^{-19}$ C.
+
+\section{2. Les 6 fiches de cours}
+\fiche{Fiche 1 — Atome hydrogénoïde}
+\begin{itemize}
+\item \textbf{Nombres quantiques} : $n\ge1$, $0\le\ell\le n-1$, $-\ell\le m_\ell\le\ell$, $m_s=\pm\frac12$. Sous-couche $\ell=0,1,2,3\to s,p,d,f$ ; $2\ell+1$ orbitales ; $n^2$ orbitales par couche.
+\item \textbf{Énergie} : $E_n=-13{,}6\frac{Z^2}{n^2}$ eV (dépend de $n$ seul pour un hydrogénoïde). Ionisation de l'état fondamental : $13{,}6\,Z^2$ eV.
+\item \textbf{Transitions} : $\frac1\lambda=R_HZ^2\left(\frac1{n_1^2}-\frac1{n_2^2}\right)$, $R_H=1{,}097\cdot10^7$ m$^{-1}$. Séries : Lyman ($n_1=1$, UV), Balmer ($n_1=2$, visible), Paschen ($n_1=3$, IR).
+\item \textbf{Orbitales} : nœuds radiaux $n-\ell-1$, nœuds angulaires $\ell$ ; $s$ sphérique ; $p$ à deux lobes ; densité de probabilité $|\psi|^2$ ; rayon de Bohr $a_0=52{,}9$ pm.
+\item \textbf{Règle de sélection} (émission/absorption dipolaire) : $\Delta\ell=\pm1$.
+\end{itemize}
+\fiche{Fiche 2 — Atomes polyélectroniques}
+\begin{itemize}
+\item \textbf{Remplissage} : Pauli (deux électrons de spins opposés par orbitale), Hund (spins parallèles dans des orbitales dégénérées), Klechkowski ($n+\ell$ croissant, puis $n$ croissant) : 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d\dots
+\item \textbf{Exceptions} : Cr $[\text{Ar}]3d^54s^1$, Cu $[\text{Ar}]3d^{10}4s^1$. Pour les cations de transition, on retire d'abord les électrons $4s$ (Fe$^{2+}$ : $[\text{Ar}]3d^6$).
+\item \textbf{Écrantage} : $Z^*=Z-S$ (Slater). Groupes (1s)(2s2p)(3s3p)(3d)(4s4p). Contribution à $S$ : même groupe 0,35 (0,30 pour 1s) ; couche $n-1$ : 0,85 ; couches $n-2$ et plus : 1,00 ; pour un électron $d$ ou $f$, tous les groupes inférieurs : 1,00.
+\item \textbf{Conséquence} : l'énergie dépend de $n$ \emph{et} de $\ell$ (pénétration : $s>p>d$) ; $E_{ns}<E_{np}$.
+\item \textbf{Électrons de valence} : couche $n$ la plus externe (et $(n-1)d$ pour les métaux de transition).
+\end{itemize}
+\fiche{Fiche 3 — Périodicité}
+\begin{itemize}
+\item \textbf{Rayon atomique} : décroît dans une période (croissance de $Z^*$), croît dans une colonne ($n$). Rayon ionique : cation $<$ atome $<$ anion.
+\item \textbf{Énergie d'ionisation} $E_i$ : croît dans une période, décroît dans une colonne ; irrégularités : Be $>$ B (2p moins liée que 2s), N $>$ O (répulsion de la paire).
+\item \textbf{Affinité électronique} $A_e$ : énergie libérée par $\text{X}+e^-\to\text{X}^-$ ; maximale pour Cl (pas F : forte répulsion dans la petite couche 2p).
+\item \textbf{Électronégativité} : Pauling (énergies de liaison), Mulliken $\chi_M=\frac12(E_i+A_e)$, Allred-Rochow ($Z^*/r^2$). Croît vers F ; $\Delta\chi>1{,}7$ environ : liaison à fort caractère ionique.
+\item \textbf{Familles} : alcalins, alcalino-terreux, halogènes, gaz nobles ; blocs s, p, d, f.
+\end{itemize}
+\fiche{Fiche 4 — Lewis et VSEPR}
+\begin{itemize}
+\item \textbf{Lewis} : $N_{val}$ électrons, doublets liants et non liants ; octet (duet pour H) ; \textbf{charge formelle} $=N_{val}(\text{atome})-N_{nl}-\frac12N_l$ ; mésomérie quand plusieurs formules limites. Hypervalence (période $\ge3$) : S, P, Cl, I et gaz nobles ; interprétée par des liaisons à trois centres et quatre électrons plutôt que par des orbitales $d$.
+\item \textbf{VSEPR} (AX$_n$E$_m$) : les $n+m$ domaines électroniques se repoussent ; les doublets non liants occupent plus d'espace : $\text{NL-NL}>\text{NL-L}>\text{L-L}$. Un domaine multiple compte comme un seul.
+\end{itemize}
+\begin{center}\small
+\begin{tabular}{@{}cll@{}}
+\toprule\textbf{$n+m$} & \textbf{Arrangement} & \textbf{Géométries (AX$_n$E$_m$)}\\\midrule
+2 & linéaire & AX$_2$ linéaire\\
+3 & trigonal plan (120\textdegree) & AX$_3$ trigonale plane ; AX$_2$E coudée\\
+4 & tétraédrique (109,5\textdegree) & AX$_4$ ; AX$_3$E pyramide ; AX$_2$E$_2$ coudée\\
+5 & bipyramide trigonale & AX$_5$ ; AX$_4$E balançoire ; AX$_3$E$_2$ en T ; AX$_2$E$_3$ linéaire\\
+6 & octaédrique & AX$_6$ ; AX$_5$E pyramide carrée ; AX$_4$E$_2$ carré plan\\
+\bottomrule
+\end{tabular}
+\end{center}
+\fiche{Fiche 5 — Orbitales moléculaires diatomiques}
+\begin{itemize}
+\item \textbf{LCAO} : $\psi=c_A\phi_A+c_B\phi_B$ ; combinaison en phase $\to$ liante, en opposition $\to$ antiliante. L'interaction est forte si le \textbf{recouvrement} $S$ est grand et l'écart d'énergie $\Delta E$ petit ($\Delta E_{stab}\propto S^2/\Delta E$).
+\item \textbf{Symétrie} : $\sigma$ (axe), $\pi$ (plan nodal contenant l'axe) ; $g/u$ pour les homonucléaires.
+\item \textbf{Ordre} des OM : $Z\ge8$ (O$_2$, F$_2$) : $\sigma_{2s}<\sigma^*_{2s}<\sigma_{2p}<\pi_{2p}<\pi^*_{2p}<\sigma^*_{2p}$. $Z\le7$ (B$_2$, C$_2$, N$_2$) : $\pi_{2p}$ sous $\sigma_{2p}$ (mélange $s$-$p$).
+\item \textbf{Ordre de liaison} $=\frac12(n_{liants}-n_{antiliants})$ ; grand ordre $\Rightarrow$ liaison courte et forte. Paramagnétisme : électrons célibataires.
+\item \textbf{Hétéronucléaires} : l'OM liante ressemble à l'orbitale de l'atome le plus électronégatif, l'antiliante à l'autre ; HOMO/LUMO gouvernent la réactivité.
+\end{itemize}
+\fiche{Fiche 6 — Polyatomiques, hybridation, liaisons faibles}
+\begin{itemize}
+\item \textbf{Fragments} : on combine les orbitales de fragments de même symétrie (diagrammes de type \ce{H2O}, \ce{CH4}) ; les OM sont délocalisées, l'hybridation est une description localisée équivalente.
+\item \textbf{Hybridation} : sp (180\textdegree), sp$^2$ (120\textdegree), sp$^3$ (109,5\textdegree) ; liaison $\sigma$ (recouvrement axial), $\pi$ (latéral).
+\item \textbf{Moment dipolaire} : $\vec\mu=\sum q_i\vec r_i$ ; 1 D $=3{,}336\cdot10^{-30}$ C\,m ; caractère ionique $=\mu_{exp}/(e\,d)$.
+\item \textbf{Hückel} (systèmes $\pi$) : $E=\alpha+x\beta$ avec $x$ valeur propre de la matrice d'adjacence ; $\beta<0$.
+\item \textbf{Ordres de grandeur} (kJ\,mol$^{-1}$) : covalente 150-1000 ; liaison hydrogène 10-40 ; Keesom, Debye, London 0,1-10 ; ion-dipôle 40-600.
+\end{itemize}
+
+\section{3. Les 12 exercices corrigés}
+\exo{1}{Configurations électroniques}
+\enonce Écrire les configurations de Fe ($Z=26$), Fe$^{2+}$, Fe$^{3+}$, Cr ($Z=24$), Cu ($Z=29$) et donner le nombre d'électrons célibataires.
+\corr Fe : $[\text{Ar}]3d^64s^2$ (4 célibataires) ; Fe$^{2+}$ : $[\text{Ar}]3d^6$ (4) ; Fe$^{3+}$ : $[\text{Ar}]3d^5$ (5, couche à demi remplie, stable) ; Cr : $[\text{Ar}]3d^54s^1$ (6, exception) ; Cu : $[\text{Ar}]3d^{10}4s^1$ (1, exception). On retire d'abord les électrons $4s$.
+
+\exo{2}{Charge nucléaire effective de Slater}
+\enonce Calculer $Z^*$ pour l'électron de valence de Na ($Z=11$), Cl ($Z=17$) et K ($Z=19$). Conclure sur les rayons.
+\corr \textbf{Na} ($3s^1$) : $S=8\times0{,}85+2\times1=8{,}8$, $Z^*=2{,}2$. \textbf{Cl} ($3s^23p^5$) : $S=6\times0{,}35+8\times0{,}85+2\times1=10{,}9$, $Z^*=6{,}1$. \textbf{K} ($4s^1$) : $S=8\times0{,}85+10\times1=16{,}8$, $Z^*=2{,}2$. De Na à Cl, $Z^*$ passe de 2,2 à 6,1 pour le même $n$ : le rayon diminue et $E_i$ augmente. Na et K ont le même $Z^*$ mais K a $n=4$ : son rayon est plus grand.
+
+\exo{3}{Hydrogénoïdes}
+\enonce (a) Longueur d'onde de la transition $n=2\to1$ de He$^+$. (b) Énergie d'ionisation de Li$^{2+}$. (c) Longueur d'onde de la raie H$_\alpha$ de l'hydrogène ($3\to2$).
+\corr (a) $\Delta E=13{,}6\times4\times(1-\frac14)=40{,}8$ eV, $\lambda=\frac{1239{,}84}{40{,}8}=30{,}4$ nm (UV). (b) $13{,}6\times9=122{,}4$ eV. (c) $\Delta E=13{,}6(\frac14-\frac19)=1{,}889$ eV, $\lambda=\frac{1239{,}84}{1{,}889}=656$ nm (rouge).
+
+\exo{4}{Irrégularités des énergies d'ionisation}
+\enonce Expliquer que $E_i(\text{Be})=9{,}32$ eV $>E_i(\text{B})=8{,}30$ eV et $E_i(\text{N})=14{,}53$ eV $>E_i(\text{O})=13{,}62$ eV.
+\corr B : l'électron arraché est un $2p$, moins pénétrant et écranté par les $2s^2$ : moins lié qu'un $2s$ de Be. O : $2p^4$ contient une paire dans une même orbitale ; la répulsion électronique facilite le départ de cet électron, alors que N a $2p^3$ (spins parallèles, demi-couche stable).
+
+\exo{5}{Lewis et VSEPR}
+\enonce Donner la géométrie et la polarité de \ce{CO2}, \ce{SO2}, \ce{BF3}, \ce{NH3}, \ce{H2O}, \ce{SF4}, \ce{ClF3}, \ce{XeF4}, \ce{I3-}.
+\corr
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule\textbf{Espèce} & \textbf{AXE} & \textbf{Géométrie} & \textbf{Polaire ?}\\\midrule
+\ce{CO2} & AX$_2$ & linéaire (180\textdegree) & non\\
+\ce{SO2} & AX$_2$E & coudée ($\approx119$\textdegree) & oui\\
+\ce{BF3} & AX$_3$ & trigonale plane & non\\
+\ce{NH3} & AX$_3$E & pyramide (107\textdegree) & oui\\
+\ce{H2O} & AX$_2$E$_2$ & coudée (104,5\textdegree) & oui\\
+\ce{SF4} & AX$_4$E & balançoire & oui\\
+\ce{ClF3} & AX$_3$E$_2$ & en T & oui\\
+\ce{XeF4} & AX$_4$E$_2$ & carré plan & non\\
+\ce{I3-} & AX$_2$E$_3$ & linéaire & non (symétrique)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Les doublets non liants se placent en position équatoriale dans la bipyramide (moins de répulsions à 90\textdegree). \ce{BF3} est lacunaire (6 électrons autour de B).
+
+\exo{6}{Hybridation}
+\enonce Pour \ce{C2H6}, \ce{C2H4}, \ce{C2H2} : hybridation du carbone, nombres de liaisons $\sigma$ et $\pi$, angles et longueurs C-C.
+\corr \ce{C2H6} : sp$^3$, 7 $\sigma$, angles 109,5\textdegree, C-C $\approx154$ pm. \ce{C2H4} : sp$^2$, 5 $\sigma$ et 1 $\pi$, 120\textdegree, C=C $\approx134$ pm. \ce{C2H2} : sp, 3 $\sigma$ et 2 $\pi$, 180\textdegree, C$\equiv$C $\approx120$ pm. La longueur diminue quand l'ordre de liaison augmente.
+
+\exo{7}{Caractère ionique de HCl}
+\enonce $\mu(\text{HCl})=1{,}08$ D et $d=127{,}4$ pm. Calculer le pourcentage de caractère ionique.
+\corr Dipôle ionique pur : $\mu_{ion}=ed=1{,}602\cdot10^{-19}\times127{,}4\cdot10^{-12}=2{,}04\cdot10^{-29}$ C\,m $=6{,}12$ D. Donc $\frac{1{,}08}{6{,}12}=17{,}6\,\%$ : liaison covalente polarisée.
+
+\exo{8}{OM des diatomiques homonucléaires}
+\enonce Pour \ce{B2}, \ce{N2}, \ce{N2+}, \ce{O2}, \ce{O2+}, \ce{O2-}, \ce{O2^2-}, \ce{F2} : configuration, ordre de liaison, magnétisme. Comparer \ce{N2}$\to$\ce{N2+} et \ce{O2}$\to$\ce{O2+}.
+\corr
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule\textbf{Espèce} & \textbf{Valence} & \textbf{Ordre} & \textbf{Magnétisme, $d$ (pm)}\\\midrule
+\ce{B2} & $\sigma_{2s}^2\sigma_{2s}^{*2}\pi_{2p}^2$ & 1 & para ($\pi$ dégénérées, Hund)\\
+\ce{N2} & $\dots\pi_{2p}^4\sigma_{2p}^2$ & 3 & dia, $\approx110$\\
+\ce{N2+} & $\dots\pi_{2p}^4\sigma_{2p}^1$ & 2,5 & para\\
+\ce{O2} & $\dots\sigma_{2p}^2\pi_{2p}^4\pi_{2p}^{*2}$ & 2 & para (2 célibataires), $\approx121$\\
+\ce{O2+} & $\dots\pi_{2p}^{*1}$ & 2,5 & para, $\approx112$\\
+\ce{O2-} & $\dots\pi_{2p}^{*3}$ & 1,5 & para, $\approx134$\\
+\ce{O2^2-} & $\dots\pi_{2p}^{*4}$ & 1 & dia, $\approx149$\\
+\ce{F2} & $\dots\pi_{2p}^{*4}$ & 1 & dia, $\approx141$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\ce{N2}$\to$\ce{N2+} retire un électron \emph{liant} : ordre 3 $\to$ 2,5, la liaison s'allonge. \ce{O2}$\to$\ce{O2+} retire un électron \emph{antiliant} : ordre 2 $\to$ 2,5, la liaison se raccourcit. Le paramagnétisme de \ce{O2} (liquide attiré par un aimant) est une preuve expérimentale du modèle OM, que Lewis ne prévoit pas. Le paramagnétisme de \ce{B2} confirme l'inversion $\pi/\sigma$.
+
+\exo{9}{Le monoxyde de carbone}
+\enonce Expliquer pourquoi \ce{CO} se lie aux métaux par l'atome de carbone, bien que O soit plus électronégatif.
+\corr \ce{CO} a 10 électrons de valence comme \ce{N2} : ordre 3. L'OM la plus haute occupée (HOMO, $3\sigma$) est presque non liante et localisée sur C ; l'OM vacante la plus basse ($2\pi^*$) a un gros coefficient sur C. C donne donc un doublet $\sigma$ au métal et accepte une rétrodonation $d\to\pi^*$. Cette rétrodonation peuple une orbitale antiliante et abaisse $\nu(\text{CO})$ : 2143 cm$^{-1}$ pour \ce{CO} libre, environ 2000 cm$^{-1}$ dans \ce{Cr(CO)6}. Le moment dipolaire de \ce{CO} est très faible (0,11 D) car les effets de polarisation $\sigma$ et $\pi$ se compensent presque.
+
+\exo{10}{OM de l'eau}
+\enonce Construire qualitativement le diagramme OM de \ce{H2O} (groupe $C_{2v}$). Quelles sont les OM occupées ?
+\corr Orbitales de O : $2s$ ($a_1$), $2p_z$ ($a_1$), $2p_y$ ($b_2$), $2p_x$ ($b_1$, perpendiculaire au plan). Combinaisons des $1s$ de H : $\phi_a+\phi_b$ ($a_1$) et $\phi_a-\phi_b$ ($b_2$). Interactions : trois orbitales $a_1$ donnent $1a_1$ (quasi $2s$ de O), $2a_1$ (liante OH) et $3a_1^*$ ; deux $b_2$ donnent $1b_2$ (liante) et $2b_2^*$ ; $2p_x$ ($1b_1$) reste non liante. Les 8 électrons occupent $(1a_1)^2(1b_2)^2(2a_1)^2(1b_1)^2$ ; la HOMO $1b_1$ est le doublet non liant pur de O (première ionisation 12,6 eV). Les deux doublets non liants ne sont donc pas équivalents, contrairement à la représentation de Lewis.
+
+\exo{11}{Méthode de Hückel : butadiène et benzène}
+\enonce Calculer l'énergie $\pi$ du butadiène et du benzène et l'énergie de délocalisation.
+\corr \textbf{Butadiène} : les valeurs propres de la matrice d'adjacence de la chaîne à 4 atomes sont $x=\pm1{,}618,\pm0{,}618$. Quatre électrons occupent les deux plus basses : $E_\pi=2(\alpha+1{,}618\beta)+2(\alpha+0{,}618\beta)=4\alpha+4{,}472\beta$. Deux éthylènes isolés : $4\alpha+4\beta$. Délocalisation $=0{,}472|\beta|$. Écart HOMO-LUMO $=1{,}236|\beta|<2|\beta|$ (éthylène) : $\lambda_{max}$ augmente avec la conjugaison. \textbf{Benzène} : $x=2,1,1,-1,-1,-2$ ; six électrons : $E_\pi=2(\alpha+2\beta)+4(\alpha+\beta)=6\alpha+8\beta$, contre $6\alpha+6\beta$ pour trois éthylènes. Délocalisation $=2|\beta|$ (énergie de résonance, aromaticité).
+
+\exo{12}{Liaisons faibles et température d'ébullition}
+\enonce Expliquer les températures d'ébullition : \ce{CH4} 112 K, \ce{H2S} 213 K, \ce{NH3} 240 K, \ce{HF} 293 K, \ce{H2O} 373 K. Pourquoi NaCl se dissout-il dans l'eau ?
+\corr Dans la série \ce{CH4}$<$\ce{SiH4}$<\dots$, la température augmente avec la polarisabilité (London). Pour N, O, F, la liaison hydrogène (10-40 kJ\,mol$^{-1}$) fait monter fortement la température. \ce{H2O} est le plus élevé car chaque molécule peut former en moyenne quatre liaisons H (deux donneuses, deux acceptrices) alors que HF en forme deux et \ce{NH3} environ une (limité par le nombre de H ou de doublets). \ce{H2S}, peu polaire et peu apte à la liaison H, reste bas. NaCl se dissout parce que l'interaction ion-dipôle (hydratation) compense l'énergie réticulaire et que la constante diélectrique de l'eau ($\varepsilon_r=78$) divise par 78 la force de Coulomb entre les ions.
+
+\section{4. Livrable : leçon type et expériences}
+\fiche{Leçon : « Structure électronique et géométrie des molécules »}
+\textbf{Niveau} : L3 ou CPGE. \textbf{Durée} : 40 minutes. \textbf{Prérequis} : mécanique quantique élémentaire, classification périodique.
+
+\textbf{Plan détaillé.}
+\begin{enumerate}[label=\Roman*.]
+\item \textbf{Structure électronique de l'atome} (8 min)
+\begin{itemize}
+\item Hydrogénoïde : niveaux d'énergie, orbitales, nombres quantiques. Expérience : spectre de Balmer.
+\item Polyélectronique : Pauli, Hund, Klechkowski ; écrantage de Slater ; périodicité de $E_i$ et du rayon.
+\end{itemize}
+\item \textbf{Modèles de Lewis et VSEPR} (8 min)
+\begin{itemize}
+\item Doublets, charges formelles, mésomérie. Géométries AXE (tableau). Limites : hypervalence, paramagnétisme de \ce{O2}.
+\end{itemize}
+\item \textbf{Orbitales moléculaires} (14 min)
+\begin{itemize}
+\item LCAO, recouvrement, écart énergétique. Diatomiques homonucléaires : \ce{N2}, \ce{O2} et ordre de liaison ; inversion $\sigma/\pi$.
+\item Hétéronucléaires : \ce{CO}, HOMO/LUMO. Polyatomiques : \ce{H2O} (fragments). Hückel : butadiène, benzène.
+\end{itemize}
+\item \textbf{Propriétés et grandeurs mesurables} (6 min)
+\begin{itemize}
+\item Longueurs de liaison, moment dipolaire (\ce{HCl}), spectroscopie photoélectronique de \ce{H2O}, couleur et conjugaison. Liaisons faibles.
+\end{itemize}
+\item \textbf{Conclusion} (2 min) : complémentarité des modèles ; ouverture vers la chimie de coordination et la réactivité (frontières HOMO/LUMO).
+\end{enumerate}
+\textbf{Expériences proposées.}
+\begin{itemize}
+\item \textbf{Spectre de Balmer} : lampe à hydrogène, spectromètre à réseau. Mesurer H$_\alpha$ (656), H$_\beta$ (486), H$_\gamma$ (434), H$_\delta$ (410 nm). Régression $\frac1\lambda=R_H\left(\frac14-\frac1{n^2}\right)$ : on attend $R_H\approx1{,}097\cdot10^7$ m$^{-1}$. Incertitudes : étalonnage du réseau, lecture des angles.
+\item \textbf{Paramagnétisme de \ce{O2} liquide} : attraction par un aimant puissant (azote liquide contre oxygène liquide). Illustre les OM. Précautions : lunettes, gants, pas de matière organique.
+\item \textbf{Conjugaison et couleur} : spectres UV-visible de colorants ou de polyènes ; $\lambda_{max}$ en fonction de la longueur de conjugaison, à confronter à Hückel.
+\item \textbf{Polarité} : déviation d'un filet de liquide (eau, cyclohexane) par une baguette électrisée ; lien avec VSEPR.
+\end{itemize}
+\textbf{Questions possibles du jury.} Pourquoi l'énergie d'une orbitale dépend-elle de $\ell$ en polyélectronique ? Limites de VSEPR (\ce{CaF2}, \ce{SrF2} coudées ?). Pourquoi \ce{O2} est-il paramagnétique ? Pourquoi $\pi_{2p}$ est-il sous $\sigma_{2p}$ pour \ce{N2} ? Que valent HOMO et LUMO de \ce{CO} et que prévoient-elles ? Comment mesure-t-on une énergie d'ionisation ?
+
+\textbf{Erreurs classiques à éviter.} Mélanger niveau d'énergie d'un hydrogénoïde et polyélectronique ; oublier la charge formelle ; oublier que les doublets non liants se placent à l'équatorial ; dire que « l'hybridation explique » la géométrie (elle la décrit).
+
+\section{5. Bilan et auto-évaluation}
+\begin{center}\small
+\begin{tabular}{@{}p{12.5cm}p{3cm}@{}}
+\toprule\textbf{Critère} & \textbf{Acquis (oui/non)}\\\midrule
+Je calcule $E_n$, $\lambda$ d'une transition et $Z^*$ de Slater. &\\
+Je déduis la géométrie VSEPR et la polarité d'une molécule. &\\
+Je construis le diagramme OM de \ce{N2}, \ce{O2} et de leurs ions. &\\
+Je sais justifier le paramagnétisme de \ce{O2} et l'inversion $\sigma/\pi$. &\\
+Je sais commenter HOMO/LUMO de \ce{CO} et le diagramme de \ce{H2O}. &\\
+Je calcule l'énergie $\pi$ de Hückel du butadiène et du benzène. &\\
+Je peux présenter la leçon en 40 minutes avec une expérience. &\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Si vous avez moins de 5 réponses « oui »} : refaites les exercices 2, 8, 10, 11 avant de passer à la semaine 2 (thermochimie et équilibres).
+\end{document}

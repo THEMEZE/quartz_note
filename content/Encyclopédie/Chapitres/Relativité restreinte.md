@@ -18,6 +18,7 @@ paths:
   - "[[Parcours A]]"
   - "[[Parcours B]]"
   - "[[Parcours E]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -78,3 +79,4 @@ Suite : [[Mécanique relativiste]] · [[Géodésique]]
 - [[Parcours A]] — Physique générale
 - [[Parcours B]] — De la mécanique classique à la théorie des champs
 - [[Parcours E]] — De la géométrie à la relativité générale
+- [[Parcours N]] — Physique pour l'agrégation

@@ -42,6 +42,7 @@ Avec $\tau=\mathrm{tr}A$, $\delta=\det A$ : $\delta<0$ col ; $\delta>0,\tau<0$ s
 ## Pour continuer
 
 - [[Stabilité des équilibres]]
+- [[Électrocinétique et systèmes bouclés]]
 
 ## Parcours
 

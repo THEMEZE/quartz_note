@@ -15,6 +15,7 @@ sources:
 paths:
   - "[[Parcours G]]"
   - "[[Parcours H]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -66,3 +67,4 @@ Si de plus $\rho$ est uniforme et $\nabla\times\vec v=0$, la constante est la m�
 
 - [[Parcours G]] — Le fil de Noether
 - [[Parcours H]] — Déjà rédigé : Mécanique du Solide I → VIII
+- [[Parcours N]] — Physique pour l'agrégation

@@ -13,6 +13,7 @@ sources:
   - "[[Aggregation Physique-Chimie/LP/L.P. 15 - T2 - Transitions de phase|L.P. 15 - T2 - Transitions de phase]]"
 paths:
   - "[[Parcours D]]"
+  - "[[Parcours N]]"
 tags:
   - encyclopedie
   - chapitre
@@ -55,8 +56,9 @@ $F=F_0+a(T-T_c)m^2+bm^4$ : mêmes exposants de champ moyen. Les fluctuations dev
 
 ## Pour continuer
 
-- (fin de branche)
+- [[Corps purs et mélanges binaires]]
 
 ## Parcours
 
 - [[Parcours D]] — De la thermodynamique aux gaz quantiques
+- [[Parcours N]] — Physique pour l'agrégation

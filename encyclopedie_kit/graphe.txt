@@ -156,3 +156,44 @@ P|J|Les équations différentielles, langage des sciences|Fil transversal entre 
 P|K|Fourier, de la corde à la molécule|Fil transversal entre disciplines|Séries de Fourier;Labo — Fourier;Transformée de Fourier;Convolution;Distributions tempérées;Inégalité de Heisenberg;Transformée de Fourier discrète et FFT;Équation de la chaleur;Vibrations moléculaires;Spectroscopie infrarouge FTIR
 P|L|De la variation à l'intelligence artificielle|Fil transversal entre disciplines|Calcul des variations;Principe de moindre action;Descente de gradient;Labo — Descente de gradient;Rétropropagation;Réseaux de neurones;Softmax et distribution de Boltzmann;Méthode de Monte-Carlo;Réseaux informés par la physique (PINN)
 P|M|Mathématiques et chimie|Fil transversal entre disciplines|Groupe spécial orthogonal;Symétrie et invariance;Groupe ponctuel;Oscillateur harmonique;Vibrations moléculaires;Spectroscopie infrarouge FTIR;Orbitales moléculaires (Hückel);Cinétique chimique
+@ G|Agrégation de physique
+C|Agrégation de physique, épreuves et méthode|1||Agrégation de chimie, épreuves et méthode;Feuille de route sur 16 semaines||Épreuves, voie docteurs, correspondance leçons-fiches, méthode
+N|Calorimétrie et principes de la thermodynamique|2|Thermodynamique|Gaz réels, machines et bilans thermiques|L.P. 12;L.P. 13|Vos 12 exercices corrigés, montage calorimétrie, leçon
+N|Gaz réels, machines et bilans thermiques|2|Thermodynamique|Transitions de phase|L.P. 11;L.P. 14;L.P. 17;L.P. 19|Van der Waals, Joule-Thomson, Curzon-Ahlborn, corps noir
+N|Fluides, viscosité et capillarité|3|Mécanique des fluides||L.P. 08;L.P. 09;L.P. 10|Poiseuille, Stokes, Bernoulli, Laplace, couche limite
+N|Électrocinétique et systèmes bouclés|2|Oscillateurs;Système différentiel linéaire|Analyse de Fourier||Fonctions de transfert, ALI, stabilité, Wien, Van der Pol
+N|Rayonnement dipolaire et propagation guidée|3|Électromagnétisme;Physique des ondes|||Larmor, guides d'ondes, cavités, lignes, diffusion
+N|Milieux matériels, conducteurs et plasmas|3|Électromagnétisme;Physique des ondes|||Drude, effet de peau, plasma, ionosphère
+N|Optique de Fourier et cohérence|3|Optique ondulatoire;Transformée de Fourier|||Abbe, filtrage, Van Cittert-Zernike, cohérence
+N|Atome d'hydrogène, structure fine et effet Zeeman|3|Moment cinétique et spin|Symétrie cachée SO(n+1)||Bohr, structure fine, hyperfin, Landé, Zeeman
+N|Potentiels carrés, effet tunnel et WKB|3|Fondements de la mécanique quantique|||Barrières, WKB, Gamow, STM
+N|Systèmes à deux niveaux et résonance|3|Dynamique quantique;Moment cinétique et spin|||Rabi, RMN, écho de spin, Landau-Zener
+N|Cristallographie et diffraction|3|Transformée de Fourier;Groupe ponctuel|||Réseaux, Bragg, facteur de structure, poudres
+N|Phonons et capacités thermiques|4|Oscillateurs;Statistique quantique|Gaz réels, machines et bilans thermiques||Chaîne diatomique, Einstein, Debye
+N|Électrons dans les solides|4|Statistique quantique;Cristallographie et diffraction|Milieux matériels, conducteurs et plasmas||Drude-Sommerfeld, bandes, semi-conducteurs
+N|Magnétisme de la matière|3|Ensembles statistiques;Atome d'hydrogène, structure fine et effet Zeeman|Transitions de phase||Curie, Weiss, Bohr-van Leeuwen
+N|Noyaux et particules|3|Potentiels carrés, effet tunnel et WKB|Atome d'hydrogène, structure fine et effet Zeeman;Théories de jauge||Weizsäcker, fission, fusion, pic de Gamow
+C|Aide-mémoire de physique pour l'agrégation|1||Aide-mémoire de chimie pour l'agrégation||Formules à connaître, reliées aux fiches
+C|Feuille de route sur 16 semaines|1||Préparer les oraux, leçons, montages et entretien||Votre planning, relié aux fiches de l'atlas
+C|Préparer les oraux, leçons, montages et entretien|1||Feuille de route sur 16 semaines||Leçons, montages, entretien, grille d'auto-évaluation
+@ H|Agrégation de chimie
+C|Agrégation de chimie, épreuves et méthode|1||Agrégation de physique, épreuves et méthode||Épreuves, correspondance L.C.-fiches, données, docteurs
+N|Atomistique, périodicité et géométrie des molécules|3|Atome d'hydrogène, structure fine et effet Zeeman|Groupe ponctuel||Vos exercices : Slater, VSEPR, OM de l'eau
+N|Orbitales et liaison chimique|3|Atomistique, périodicité et géométrie des molécules;Orbitales moléculaires (Hückel)|Groupe ponctuel||LCAO, O2, CO, Hückel, frontières, Woodward-Hoffmann
+N|Thermodynamique chimique et équilibres|2|Thermodynamique;Entropie|Calorimétrie et principes de la thermodynamique||Van't Hoff, Ellingham, variance, Haber-Bosch
+N|Acides et bases en solution|2|Thermodynamique chimique et équilibres|||pH, tampons, polyacides, pouvoir tampon
+N|Précipitation et complexation|2|Acides et bases en solution|||Solubilité, EDTA, Mohr, séparation du fer
+N|Oxydoréduction et diagrammes potentiel-pH|2|Précipitation et complexation|||Nernst, dismutation, dosage, diagramme du fer
+N|Cinétique électrochimique et corrosion|3|Oxydoréduction et diagrammes potentiel-pH;Cinétique chimique|||Butler-Volmer, Tafel, Evans, protection
+N|Cinétique homogène et catalyse|3|Cinétique chimique;Thermodynamique chimique et équilibres|||Ordres, AEQS, Michaelis-Menten, Lindemann
+N|Corps purs et mélanges binaires|3|Thermodynamique chimique et équilibres;Transitions de phase|||Raoult, azéotrope, lacune de miscibilité
+N|Solides cristallins et énergie réticulaire|3|Cristallographie et diffraction;Thermodynamique chimique et équilibres|||Born-Haber, rayons critiques, acier
+N|Complexes et organométallique|4|Orbitales et liaison chimique;Précipitation et complexation;Cinétique homogène et catalyse|||Champ cristallin, 18 électrons, Wilkinson
+N|Mécanismes et sélectivité en chimie organique|3|Orbitales et liaison chimique;Cinétique homogène et catalyse|Stéréochimie||SN/E, Hammond, Curtin-Hammett
+N|Stéréochimie|3|Atomistique, périodicité et géométrie des molécules;Groupe ponctuel|Mécanismes et sélectivité en chimie organique||CIP, ee, diastéréoisomères, catalyse asymétrique
+N|Spectroscopies et analyse structurale|3|Spectroscopie infrarouge FTIR;Systèmes à deux niveaux et résonance|||IR, RMN, UV, masse, étalonnage
+N|Dosages, incertitudes et métrologie|2|Acides et bases en solution;Précipitation et complexation;Oxydoréduction et diagrammes potentiel-pH;Probabilités|||Type A et B, Student, régression
+N|Stratégie de synthèse et chimie durable|4|Mécanismes et sélectivité en chimie organique;Stéréochimie|Complexes et organométallique||Rétrosynthèse, économie d'atomes, facteur E
+C|Aide-mémoire de chimie pour l'agrégation|1||Aide-mémoire de physique pour l'agrégation||Formules et données à connaître, reliées aux fiches
+P|N|Physique pour l'agrégation|Cours, exercices et méthode : de la calorimétrie au noyau, voie docteurs incluse|Agrégation de physique, épreuves et méthode;Feuille de route sur 16 semaines;Thermodynamique;Calorimétrie et principes de la thermodynamique;Gaz réels, machines et bilans thermiques;Ensembles statistiques;Transitions de phase;Fluides, viscosité et capillarité;Mécanique du point;Référentiels et forces d'inertie;Lois de conservation en dynamique;Problème de Kepler;Mécanique lagrangienne;Oscillateurs;Électrocinétique et systèmes bouclés;Physique des ondes;Électromagnétisme;Milieux matériels, conducteurs et plasmas;Rayonnement dipolaire et propagation guidée;Optique géométrique;Optique ondulatoire;Optique de Fourier et cohérence;Cristallographie et diffraction;Fondements de la mécanique quantique;Potentiels carrés, effet tunnel et WKB;Moment cinétique et spin;Atome d'hydrogène, structure fine et effet Zeeman;Systèmes à deux niveaux et résonance;Statistique quantique;Phonons et capacités thermiques;Électrons dans les solides;Magnétisme de la matière;Relativité restreinte;Noyaux et particules;Aide-mémoire de physique pour l'agrégation;Préparer les oraux, leçons, montages et entretien
+P|O|Chimie pour l'agrégation|Cours, exercices et méthode : équilibres, électrochimie, organique, solides, voie docteurs incluse|Agrégation de chimie, épreuves et méthode;Atomistique, périodicité et géométrie des molécules;Orbitales et liaison chimique;Thermodynamique chimique et équilibres;Acides et bases en solution;Précipitation et complexation;Oxydoréduction et diagrammes potentiel-pH;Dosages, incertitudes et métrologie;Cinétique électrochimique et corrosion;Cinétique homogène et catalyse;Corps purs et mélanges binaires;Cristallographie et diffraction;Solides cristallins et énergie réticulaire;Complexes et organométallique;Mécanismes et sélectivité en chimie organique;Stéréochimie;Spectroscopies et analyse structurale;Stratégie de synthèse et chimie durable;Aide-mémoire de chimie pour l'agrégation;Préparer les oraux, leçons, montages et entretien

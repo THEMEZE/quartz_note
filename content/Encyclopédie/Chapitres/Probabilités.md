@@ -59,6 +59,7 @@ Suite : [[Méthode de Monte-Carlo]] · [[Entropie]]
 - [[Réseaux de neurones]]
 - [[Softmax et distribution de Boltzmann]]
 - [[Méthode de Monte-Carlo]]
+- [[Dosages, incertitudes et métrologie]]
 
 ## Parcours
 

@@ -1,0 +1,180 @@
+\documentclass[9.5pt,a4paper]{extarticle}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+\usepackage[margin=1.7cm,top=1.5cm,bottom=1.7cm]{geometry}
+\usepackage{amsmath,amssymb,xcolor,booktabs,enumitem,titlesec,mhchem,array,longtable}
+\definecolor{acc}{HTML}{B35A1F}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\titleformat{\section}{\color{acc}\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+\titleformat{\subsection}{\bfseries\normalsize}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\pagestyle{plain}
+\newcommand{\R}{\mathbb{R}}\newcommand{\C}{\mathbb{C}}\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}\newcommand{\Q}{\mathbb{Q}}\newcommand{\K}{\mathbb{K}}
+\DeclareMathOperator{\tr}{tr}\DeclareMathOperator{\rg}{rg}\DeclareMathOperator{\Id}{Id}
+\DeclareMathOperator{\Vect}{Vect}\DeclareMathOperator{\Sp}{Sp}\DeclareMathOperator{\com}{com}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\corr}{\par\smallskip\noindent{\color{acc}\bfseries Correction.}\ }
+\newcommand{\enonce}{\textbf{Énoncé.}\ }
+\newcommand{\exo}[2]{\subsection*{Exercice #1 — #2}}
+\newcommand{\fiche}[1]{\subsection*{\color{acc}#1}}
+\begin{document}
+\begin{center}{\color{acc}\bfseries\LARGE Semaine 1 — Thermodynamique et calorimétrie}\\[2pt]{\small\color{gray}Agrégation de physique-chimie · Travail corrigé, montage et leçon · Semaine du 26 octobre 2026}\end{center}
+\vspace{2pt}
+\section{1. Planning de la semaine (≈ 8 h)}
+\begin{center}\small
+\begin{tabular}{@{}p{1.8cm}p{1.6cm}p{13.2cm}@{}}
+\toprule\textbf{Jour} & \textbf{Durée} & \textbf{Contenu}\\\midrule
+Lundi & 2 h & Fiche de cours (section 2), valeurs à connaître. Exercices 1 à 6.\\
+Mardi & 3 h & Laboratoire : montage « calorimétrie » (section 4). Exercices 7 et 8 en parallèle des mesures.\\
+Jeudi & 1 h & Exercices 9 à 12. Questions-pièges de la section 5.\\
+Samedi & 2 h & Oral blanc filmé de la leçon (40 min) puis 20 min de questions. Grille d'auto-évaluation.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{2. Fiche de cours : principes et applications}
+\begin{itemize}
+\item \textbf{1\textsuperscript{er} principe} : $\dd U=\delta W+\delta Q$ ; $\Delta E_c+\Delta U=W+Q$ pour un système en mouvement. \textbf{Enthalpie} $H=U+PV$ : $\Delta H=Q_P$ pour une transformation monobare avec seul travail des forces de pression.
+\item \textbf{2\textsuperscript{e} principe} : $\dd S=\delta S_e+\delta S_c$, $\delta S_e=\frac{\delta Q}{T_{ext}}$, $\delta S_c\ge0$ ($=0$ réversible). Sur un cycle ditherme : $\frac{Q_c}{T_c}+\frac{Q_f}{T_f}\le0$.
+\item \textbf{Gaz parfait} : $PV=nRT$, $U$ et $H$ ne dépendent que de $T$, $C_V=\frac{nR}{\gamma-1}$, $C_P=\frac{\gamma nR}{\gamma-1}$, $\gamma=1{,}40$ (air) ; $\Delta S=nC_V\ln\frac{T_2}{T_1}+nR\ln\frac{V_2}{V_1}$. Adiabatique réversible : $PV^\gamma$, $TV^{\gamma-1}$, $T^\gamma P^{1-\gamma}$ constants.
+\item \textbf{Potentiels} : $F=U-TS$, $G=H-TS$ ; $\dd F=-S\dd T-P\dd V$, $\dd G=-S\dd T+V\dd P$ ; Maxwell $(\partial S/\partial V)_T=(\partial P/\partial T)_V$. À $T,P$ extérieurs imposés, $G$ ne peut que décroître.
+\item \textbf{Machines dithermes} : moteur $\eta=\frac{|W|}{Q_c}\le1-\frac{T_f}{T_c}$ ; réfrigérateur $e=\frac{Q_f}{W}\le\frac{T_f}{T_c-T_f}$ ; pompe à chaleur $e=\frac{|Q_c|}{W}\le\frac{T_c}{T_c-T_f}$. Cycle d'Otto : $\eta=1-a^{1-\gamma}$ ($a$ taux de compression).
+\item \textbf{Changements d'état} : $L=T\Delta s=\Delta h$ ; \textbf{Clapeyron} $\frac{\dd P}{\dd T}=\frac{L}{T\Delta v}$ ; équilibre $\Leftrightarrow\mu_\alpha=\mu_\beta$.
+\item \textbf{Calorimétrie} : $Q=mc\Delta T$ ; valeur en eau $\mu$ du calorimètre (masse d'eau équivalente) ; méthode des mélanges : $\sum Q_i=0$ en système isolé.
+\end{itemize}
+\fiche{Valeurs à connaître par cœur}
+\begin{center}\small
+\begin{tabular}{@{}ll@{\qquad}ll@{}}
+\toprule\textbf{Grandeur} & \textbf{Valeur} & \textbf{Grandeur} & \textbf{Valeur}\\\midrule
+$c_{eau}$ (liquide) & 4,18 J\,g$^{-1}$K$^{-1}$ & $L_f$ (glace) & 334 J\,g$^{-1}$\\
+$c_{glace}$ & 2,1 J\,g$^{-1}$K$^{-1}$ & $L_v$ (eau, 100\textdegree C) & 2257 J\,g$^{-1}$\\
+$c_{Cu}$ & 385 J\,kg$^{-1}$K$^{-1}$ & $c_{Al}$ & 900 J\,kg$^{-1}$K$^{-1}$\\
+$c_{Fe}$ & 450 J\,kg$^{-1}$K$^{-1}$ & $\gamma_{air}$ & 1,40\\
+$R$ & 8,314 J\,mol$^{-1}$K$^{-1}$ & $k_B$ & $1{,}38\cdot10^{-23}$ J\,K$^{-1}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{3. Les 12 exercices corrigés}
+\exo{1}{Détente de Joule-Gay-Lussac}
+\enonce $n$ moles de gaz parfait, enceinte adiabatique, le volume passe de $V$ à $2V$ par rupture d'une paroi (détente dans le vide). Calculer $\Delta T$, $\Delta S$ et l'entropie créée.
+\corr Pas de travail et pas de chaleur : $\Delta U=0$, donc $\Delta T=0$ (gaz parfait). $S$ est une fonction d'état : on calcule sur un chemin réversible isotherme de $V$ à $2V$, d'où $\Delta S=nR\ln2$ ($5{,}76$ J\,K$^{-1}$ pour $n=1$). Comme $\delta S_e=0$ (adiabatique), $S_c=\Delta S=nR\ln2>0$ : la transformation est irréversible.
+
+\exo{2}{Compression adiabatique réversible de l'air}
+\enonce 1 mol d'air ($\gamma=1{,}4$) à 293 K et 1 bar est comprimé adiabatiquement et réversiblement jusqu'à un volume divisé par 10. Calculer $T_2$, $P_2$ et le travail.
+\corr $T_2=T_1\cdot10^{\gamma-1}=293\times10^{0{,}4}=293\times2{,}512=736$ K. $P_2=P_1\cdot10^{\gamma}=25{,}1$ bar. $W=\Delta U=nC_V\Delta T$ avec $C_V=\frac52R=20{,}8$ J\,K$^{-1}$ : $W=20{,}8\times443=9{,}2$ kJ. La température dépasse l'auto-inflammation du gazole (environ 250\textdegree C) : principe du moteur Diesel.
+
+\exo{3}{Cycle de Carnot}
+\enonce Moteur de Carnot entre $T_c=600$ K et $T_f=300$ K, recevant $Q_c=1000$ J. Calculer $\eta$, $W$, $Q_f$ et l'entropie créée.
+\corr $\eta=1-\frac{300}{600}=0{,}5$, $W=500$ J, $Q_f=-500$ J. Sur le cycle, $\Delta S=0$, $\frac{Q_c}{T_c}+\frac{Q_f}{T_f}=1{,}667-1{,}667=0$ : $S_c=0$, cycle réversible, rendement maximal.
+
+\exo{4}{Cycle d'Otto}
+\enonce Calculer le rendement d'un cycle d'Otto de taux de compression 10 pour l'air, puis comparer à un cycle de Carnot entre 300 K et 2000 K.
+\corr $\eta_{Otto}=1-10^{-0{,}4}=1-0{,}398=0{,}60$. Carnot : $1-\frac{300}{2000}=0{,}85$. Le moteur réel est plus bas (frottements, pertes thermiques, combustion non idéale) : de l'ordre de 0,3.
+
+\exo{5}{Pompe à chaleur}
+\enonce Une PAC puise de la chaleur à l'extérieur à 273 K et chauffe une maison à 313 K. Calculer l'efficacité maximale. Avec un rendement égal à la moitié du rendement idéal, quelle énergie thermique par kWh électrique ?
+\corr $e_{max}=\frac{T_c}{T_c-T_f}=\frac{313}{40}=7{,}8$. Avec la moitié : $e\approx3{,}9$, soit 3,9 kWh de chaleur par kWh électrique. L'efficacité diminue quand l'écart de température augmente.
+
+\exo{6}{Mélange d'eau et entropie créée}
+\enonce On mélange $200$ g d'eau à $80$ \textdegree C et $300$ g d'eau à $20$ \textdegree C dans un calorimètre parfait. Calculer $T_f$ et l'entropie créée.
+\corr $T_f=\frac{200\times80+300\times20}{500}=44$ \textdegree C, soit $317{,}15$ K. $S_c=\Delta S=c\left[m_1\ln\frac{T_f}{T_1}+m_2\ln\frac{T_f}{T_2}\right]$ avec $T_1=353{,}15$ K et $T_2=293{,}15$ K : $4{,}18\times[200\times(-0{,}1075)+300\times0{,}0787]=4{,}18\times2{,}10=8{,}8$ J\,K$^{-1}>0$ : le mélange est irréversible.
+
+\exo{7}{Valeur en eau du calorimètre}
+\enonce Un calorimètre contient $250$ g d'eau à $20{,}0$ \textdegree C. On ajoute $100$ g d'eau à $80{,}0$ \textdegree C ; la température finale est $35{,}8$ \textdegree C. Calculer la valeur en eau $\mu$ du calorimètre. Quelle grandeur domine l'incertitude ?
+\corr Conservation de l'énergie : $(250+\mu)(35{,}8-20{,}0)=100\times(80{,}0-35{,}8)$, donc $250+\mu=\frac{4420}{15{,}8}=279{,}7$ et $\mu\approx30$ g. L'incertitude est dominée par la mesure de $T_f$ et de l'écart $T_f-T_i$ : avec $u(T)=0{,}1$ K, $\Delta(T_f-T_i)/(T_f-T_i)\approx1\,\%$, soit environ 3 g sur $\mu$, et $\mu$ est petit devant $250$ g : sa valeur absolue n'est pas critique pour la suite.
+
+\exo{8}{Chaleur latente de fusion de la glace}
+\enonce Dans le calorimètre précédent ($\mu=30$ g), contenant $300$ g d'eau à $25$ \textdegree C, on ajoute $50$ g de glace à $0$ \textdegree C. Calculer la température finale. ($L_f=334$ J\,g$^{-1}$.)
+\corr Vérification : toute la glace fond-elle ? Chaleur disponible en refroidissant jusqu'à 0 \textdegree C : $330\times4{,}18\times25=34{,}5$ kJ $>50\times334=16{,}7$ kJ : oui. Bilan : $330\times4{,}18\,(25-T_f)=50\times334+50\times4{,}18\,T_f$, donc $34\,485-1379{,}4T_f=16\,700+209T_f$ et $T_f=\frac{17\,785}{1588{,}4}=11{,}2$ \textdegree C. \emph{Dans une mesure réelle} : $L_f=\frac{(m+\mu)c(T_i-T_f)-m_gcT_f}{m_g}$ ; essuyer la glace pour ne pas apporter d'eau à 0 \textdegree C.
+
+\exo{9}{Formule de Clapeyron}
+\enonce Calculer $\frac{\dd P}{\dd T}$ à 100 \textdegree C pour la vaporisation de l'eau ($L_v=2{,}257\cdot10^6$ J\,kg$^{-1}$, $v_{vap}=1{,}673$ m$^3$\,kg$^{-1}$). Pourquoi la pente de la courbe de fusion de l'eau est-elle négative ?
+\corr $\frac{\dd P}{\dd T}=\frac{L_v}{T\Delta v}=\frac{2{,}257\cdot10^6}{373{,}15\times1{,}673}=3{,}6$ kPa\,K$^{-1}$ (la pression de vapeur passe de 101,3 à environ 105 kPa entre 100 et 101 \textdegree C). Pour la fusion à 0 \textdegree C : $L_f=334$ kJ\,kg$^{-1}$, $\Delta v=1{,}000-1{,}091\cdot10^{-3}=-9{,}1\cdot10^{-5}$ m$^3$\,kg$^{-1}$ (la glace est moins dense que l'eau), d'où $\frac{\dd P}{\dd T}\approx-13{,}4$ MPa\,K$^{-1}$ : augmenter la pression abaisse la température de fusion.
+
+\exo{10}{Relation de Maxwell et gaz parfait}
+\enonce Montrer que $(\partial S/\partial V)_T=(\partial P/\partial T)_V$ et en déduire $\Delta S$ lors d'une détente isotherme de gaz parfait. Calculer $\Delta G$ pour la même transformation, réversible.
+\corr De $\dd F=-S\dd T-P\dd V$ et de l'égalité des dérivées croisées, $-\partial_V S|_T=-\partial_T P|_V$. Pour un gaz parfait, $P=nRT/V$, donc $(\partial P/\partial T)_V=nR/V$ et $\Delta S=nR\ln\frac{V_2}{V_1}$. À $T$ constant, $\dd G=V\dd P$, donc $\Delta G=nRT\ln\frac{P_2}{P_1}=-nRT\ln\frac{V_2}{V_1}=-T\Delta S$ (car $\Delta H=0$).
+
+\exo{11}{Entropie de mélange}
+\enonce On mélange à $T$ et $P$ constants 1 mol de \ce{N2} et 1 mol de \ce{O2} (gaz parfaits, initialement séparés). Calculer $\Delta S$ et $\Delta G$.
+\corr Chaque gaz double son volume : $\Delta S=-n_{tot}R\sum x_i\ln x_i=2R\ln2=11{,}5$ J\,K$^{-1}$ et $\Delta G=-T\Delta S=-3{,}4$ kJ à 298 K. Cette valeur est la même pour deux gaz discernables, quelle que soit la nature des gaz ; pour deux échantillons du même gaz elle serait nulle (paradoxe de Gibbs, résolu par l'indiscernabilité).
+
+\exo{12}{Transfert thermique irréversible et travail perdu}
+\enonce Un transfert de $Q=1000$ J est effectué d'un corps à $400$ K vers un corps à $300$ K (thermostats). Calculer l'entropie créée et le travail qu'on aurait pu récupérer en utilisant une machine de Carnot.
+\corr $S_c=Q\left(\frac1{300}-\frac1{400}\right)=0{,}83$ J\,K$^{-1}$. Une machine de Carnot entre 400 K et 300 K aurait produit $W=Q\left(1-\frac{300}{400}\right)=250$ J $=T_0S_c$ avec $T_0=300$ K : le travail perdu égale $T_0S_c$ (théorème de Gouy-Stodola).
+
+\section{4. Montage : « Mesures calorimétriques »}
+\fiche{Objectif et organisation}
+\textbf{Durée visée} : 40 minutes d'exposé et 4 manipulations préparées, dont 2 présentées en direct. \textbf{Matériel} : calorimètre (vase de Dewar), thermomètre ou sonde au 0,1 K, balance au 0,1 g, résistance chauffante, alimentation stabilisée, wattmètre, agitateur, glace pilée, métaux (Cu, Al).
+\fiche{Manipulation 1 — Valeur en eau du calorimètre}
+\begin{itemize}
+\item \textbf{Méthode des mélanges} (exercice 7) ; \textbf{méthode électrique} : chauffer par effet Joule avec $P=UI$ pendant $t$ : $UIt=(m_{eau}c+\mu c)\Delta T$.
+\item Comparer les deux méthodes : $\mu\approx30$ g attendu (dépend du calorimètre).
+\item \textbf{Corrections} : tracer $T(t)$ avant et après ; extrapoler pour corriger les pertes. Agiter doucement.
+\end{itemize}
+\fiche{Manipulation 2 — Capacité thermique massique d'un métal}
+\begin{itemize}
+\item Chauffer un cylindre de cuivre dans l'eau bouillante (100 \textdegree C), le plonger dans le calorimètre : $m_cc_m(T_{eb}-T_f)=(m_ec_e+\mu c_e)(T_f-T_i)$.
+\item \textbf{Attendu} : $c_{Cu}\approx385$ J\,kg$^{-1}$K$^{-1}$ ; loi de Dulong-Petit : $C_m\approx3R=25$ J\,mol$^{-1}$K$^{-1}$ ($63{,}5$ g\,mol$^{-1}$ pour Cu : $24{,}5$).
+\item \textbf{Pièges} : température réelle du métal au transfert, transfert rapide, masse d'eau entraînée.
+\end{itemize}
+\fiche{Manipulation 3 — Chaleur latente de fusion de la glace}
+\begin{itemize}
+\item Exercice 8 : essuyer la glace, la peser dans le calorimètre. \textbf{Attendu} $L_f=334$ J\,g$^{-1}$ ; les erreurs usuelles sont de l'ordre de 5 à 10 \%.
+\item \textbf{Incertitudes} : $u(L_f)$ par propagation (masse de glace, $\Delta T$, $\mu$) ; la masse de glace et $\Delta T$ dominent.
+\end{itemize}
+\fiche{Manipulation 4 — Rapport $\gamma$ (Clément-Désormes)}
+\begin{itemize}
+\item Un grand ballon contient de l'air légèrement surpressé ($P_1=P_0+h_1$, $h_1$ lu au manomètre en eau). On ouvre brièvement : détente adiabatique quasi réversible jusqu'à $P_0$ ; on referme ; l'air se réchauffe à volume constant jusqu'à $P_2=P_0+h_2$.
+\item $\gamma=\frac{\ln(P_1/P_0)}{\ln(P_1/P_2)}\approx\frac{h_1}{h_1-h_2}$ pour de petites surpressions. \textbf{Attendu} : $\gamma\approx1{,}40$.
+\item \textbf{Pièges} : durée de l'ouverture (trop longue $\Rightarrow$ retour partiel à $T_0$), fuites.
+\end{itemize}
+\fiche{Traitement des incertitudes (à afficher sur le transparent)}
+\begin{itemize}
+\item \textbf{Type B} : $u=\frac{\text{résolution}}{\sqrt{12}}$ pour une lecture numérique ($0{,}1$ K $\to0{,}03$ K) ; ou $\frac{\text{demi-intervalle}}{\sqrt3}$ pour un appareil tolérance $\pm a$.
+\item \textbf{Propagation} : $\left(\frac{u(f)}{f}\right)^2=\sum\left(\frac{\partial\ln f}{\partial x_i}\right)^2u(x_i)^2$ pour un produit de puissances.
+\item \textbf{Comparaison} : $E_n=\frac{|x-x_{ref}|}{u(x-x_{ref})}$ ; $E_n<2$ compatible.
+\end{itemize}
+
+\section{5. Livrable : plan détaillé de leçon et questions}
+\fiche{Leçon : « Premier et deuxième principes de la thermodynamique »}
+\textbf{Niveau} : L2 ou CPGE (PCSI/PC). \textbf{Prérequis} : variables d'état, gaz parfait, calcul différentiel.
+\begin{enumerate}[label=\Roman*.]
+\item \textbf{Premier principe} (10 min) : énergie interne, travail, chaleur, enthalpie ; bilan d'énergie sur un système en écoulement ou fermé. \emph{Expérience qualitative} : chauffage électrique d'une masse d'eau ($UIt=mc\Delta T$) ou compression rapide d'une seringue.
+\item \textbf{Deuxième principe} (12 min) : irréversibilité, entropie, entropie créée ; exemples : détente de Joule, mélange (exercices 1 et 6), transfert thermique (exercice 12). \emph{Expérience} : mélange d'eaux à températures différentes avec suivi de $T(t)$.
+\item \textbf{Applications} (13 min) : machines dithermes, théorème de Carnot ; cycle d'Otto (exercice 4) ; pompe à chaleur (exercice 5). Bilan énergétique d'un réfrigérateur ou d'une PAC (si disponible) : mesure de $P_{\mathrm{el}}$ et du flux de chaleur.
+\item \textbf{Conclusion} (3 min) : potentiels thermodynamiques, évolution spontanée, lien avec les équilibres chimiques et les changements de phase ; ouverture vers la physique statistique.
+\end{enumerate}
+\textbf{Questions-pièges possibles.}
+\begin{itemize}
+\item Pourquoi $\Delta S\ne\int\delta Q/T$ pour une transformation irréversible ? (il faut $T_{ext}$ et ajouter $S_c$.)
+\item Une transformation adiabatique est-elle isentropique ? (seulement si réversible.)
+\item Différence entre $C_P$ et $C_V$ ; que vaut $C_P-C_V$ pour un liquide ? (très faible.)
+\item Pourquoi l'entropie d'un système isolé ne peut-elle que croître, et qu'en est-il d'un être vivant ?
+\item Que devient $\eta_{Carnot}$ si $T_f\to0$ ? Lien avec le troisième principe.
+\item Valeur de $L_v$ de l'eau ; ordre de grandeur de la chaleur massique de l'air.
+\end{itemize}
+\textbf{Erreurs classiques} : confondre chaleur et température ; oublier le signe d'un transfert (convention « reçu positif ») ; utiliser $\gamma$ sans préciser les hypothèses (GP, réversible, adiabatique) ; présenter les incertitudes sans loi de propagation.
+
+\section{6. Bilan et auto-évaluation}
+\begin{center}\small
+\begin{tabular}{@{}p{12.5cm}p{3cm}@{}}
+\toprule\textbf{Critère} & \textbf{Acquis (oui/non)}\\\midrule
+Je connais les valeurs de la section 2 sans notes. &\\
+Je calcule $S_c$ pour un mélange, une détente et un transfert thermique. &\\
+Je sais démontrer $\eta_{Carnot}$ et l'inégalité de Clausius. &\\
+J'ai réalisé deux manipulations de calorimétrie avec incertitudes. &\\
+Je tiens l'exposé en 40 minutes, tableau organisé. &\\
+Je réponds sans hésiter aux six questions-pièges. &\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Si vous avez moins de 4 réponses « oui »} : refaites les exercices 3, 6, 8 et l'oral blanc avant la semaine 2 (mécanique).
+\end{document}

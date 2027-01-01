@@ -25,6 +25,8 @@ generated: true
 - [[Parcours K|K — Fourier, de la corde à la molécule]] (10 étapes)
 - [[Parcours L|L — De la variation à l'intelligence artificielle]] (9 étapes)
 - [[Parcours M|M — Mathématiques et chimie]] (8 étapes)
+- [[Parcours N|N — Physique pour l'agrégation]] (36 étapes)
+- [[Parcours O|O — Chimie pour l'agrégation]] (20 étapes)
 
 ## Par domaine
 
@@ -38,6 +40,8 @@ generated: true
 - [[Physique théorique avancée]]
 - [[Chimie et molécules]]
 - [[Informatique et IA]]
+- [[Agrégation de physique]]
+- [[Agrégation de chimie]]
 
 ## Niveaux
 
